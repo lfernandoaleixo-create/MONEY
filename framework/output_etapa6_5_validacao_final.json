@@ -1,0 +1,331 @@
+{
+  "timestamp": "2026-08-04T17:19:09.088085",
+  "threshold": 0.3,
+  "baseline": {
+    "total_trades": 768,
+    "total_pnl": 87707.44,
+    "profit_factor": 1.49,
+    "win_rate": 34.6,
+    "max_drawdown": 9300.4,
+    "gross_profit": 265747.11,
+    "gross_loss": 178039.67,
+    "regime_rejections": 0
+  },
+  "novo_cerebro": {
+    "total_trades": 762,
+    "total_pnl": 89735.6,
+    "profit_factor": 1.52,
+    "win_rate": 34.8,
+    "max_drawdown": 9300.4,
+    "gross_profit": 263610.11,
+    "gross_loss": 173874.51,
+    "regime_rejections": 26
+  },
+  "delta_pnl": 2028.1600000000035,
+  "delta_pf": 0.030000000000000027,
+  "validations": {
+    "v1_pnl_nao_regrediu": true,
+    "v2_pf_subiu": true,
+    "v3_dd_nao_piorou": true,
+    "v4_sem_regressao_catastrofica": false
+  },
+  "all_pass": true,
+  "per_instance_baseline": {
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "trades": 33,
+      "pnl": 1700.65,
+      "wins": 6,
+      "wr": 18.2,
+      "regime_filter": null
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "trades": 27,
+      "pnl": 6541.59,
+      "wins": 5,
+      "wr": 18.5,
+      "regime_filter": null
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "trades": 9,
+      "pnl": 1607.5,
+      "wins": 5,
+      "wr": 55.6,
+      "regime_filter": "trend"
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "trades": 13,
+      "pnl": 1954.67,
+      "wins": 5,
+      "wr": 38.5,
+      "regime_filter": "trend"
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "trades": 14,
+      "pnl": 5014.0,
+      "wins": 7,
+      "wr": 50.0,
+      "regime_filter": "trend"
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "trades": 23,
+      "pnl": 5992.48,
+      "wins": 9,
+      "wr": 39.1,
+      "regime_filter": "trend"
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "trades": 16,
+      "pnl": 4545.75,
+      "wins": 6,
+      "wr": 37.5,
+      "regime_filter": "trend"
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "trades": 38,
+      "pnl": 2880.0,
+      "wins": 14,
+      "wr": 36.8,
+      "regime_filter": "trend"
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "trades": 20,
+      "pnl": 1510.0,
+      "wins": 9,
+      "wr": 45.0,
+      "regime_filter": "trend"
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "trades": 43,
+      "pnl": 8295.47,
+      "wins": 15,
+      "wr": 34.9,
+      "regime_filter": "consolidation"
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "trades": 23,
+      "pnl": 2756.31,
+      "wins": 16,
+      "wr": 69.6,
+      "regime_filter": "consolidation"
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "trades": 31,
+      "pnl": 4183.01,
+      "wins": 13,
+      "wr": 41.9,
+      "regime_filter": "consolidation"
+    },
+    "SM10_1_MTR_WIN": {
+      "trades": 38,
+      "pnl": 1100.0,
+      "wins": 11,
+      "wr": 28.9,
+      "regime_filter": "trend"
+    },
+    "SM11_1_WEDGE_WIN": {
+      "trades": 56,
+      "pnl": 6975.0,
+      "wins": 19,
+      "wr": 33.9,
+      "regime_filter": "trend"
+    },
+    "SM12_1_TFO_WIN": {
+      "trades": 12,
+      "pnl": 4132.5,
+      "wins": 6,
+      "wr": 50.0,
+      "regime_filter": "both"
+    },
+    "SM12_1_TFO_WDO": {
+      "trades": 13,
+      "pnl": 1300.0,
+      "wins": 6,
+      "wr": 46.2,
+      "regime_filter": "both"
+    },
+    "SM12_3_SC_WIN": {
+      "trades": 12,
+      "pnl": 3700.0,
+      "wins": 6,
+      "wr": 50.0,
+      "regime_filter": "trend"
+    },
+    "SM12_3_SC_WDO": {
+      "trades": 18,
+      "pnl": 6680.0,
+      "wins": 8,
+      "wr": 44.4,
+      "regime_filter": "trend"
+    },
+    "SM12_6_RO_WIN": {
+      "trades": 132,
+      "pnl": 6472.5,
+      "wins": 38,
+      "wr": 28.8,
+      "regime_filter": "trend"
+    },
+    "SM12_2_MC_WIN": {
+      "trades": 131,
+      "pnl": 2700.0,
+      "wins": 43,
+      "wr": 32.8,
+      "regime_filter": "both"
+    },
+    "SM12_4_DL_WDO": {
+      "trades": 66,
+      "pnl": 7666.0,
+      "wins": 19,
+      "wr": 28.8,
+      "regime_filter": "trend"
+    }
+  },
+  "per_instance_novo": {
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "trades": 33,
+      "pnl": 1700.65,
+      "wins": 6,
+      "wr": 18.2,
+      "regime_filter": null
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "trades": 27,
+      "pnl": 6541.59,
+      "wins": 5,
+      "wr": 18.5,
+      "regime_filter": null
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "trades": 9,
+      "pnl": 1607.5,
+      "wins": 5,
+      "wr": 55.6,
+      "regime_filter": "trend"
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "trades": 13,
+      "pnl": 1954.67,
+      "wins": 5,
+      "wr": 38.5,
+      "regime_filter": "trend"
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "trades": 14,
+      "pnl": 5014.0,
+      "wins": 7,
+      "wr": 50.0,
+      "regime_filter": "trend"
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "trades": 23,
+      "pnl": 5992.48,
+      "wins": 9,
+      "wr": 39.1,
+      "regime_filter": "trend"
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "trades": 16,
+      "pnl": 4545.75,
+      "wins": 6,
+      "wr": 37.5,
+      "regime_filter": "trend"
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "trades": 38,
+      "pnl": 2880.0,
+      "wins": 14,
+      "wr": 36.8,
+      "regime_filter": "trend"
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "trades": 20,
+      "pnl": 1510.0,
+      "wins": 9,
+      "wr": 45.0,
+      "regime_filter": "trend"
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "trades": 38,
+      "pnl": 10965.47,
+      "wins": 14,
+      "wr": 36.8,
+      "regime_filter": "consolidation"
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "trades": 24,
+      "pnl": 3895.47,
+      "wins": 18,
+      "wr": 75.0,
+      "regime_filter": "consolidation"
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "trades": 30,
+      "pnl": 3107.01,
+      "wins": 12,
+      "wr": 40.0,
+      "regime_filter": "consolidation"
+    },
+    "SM10_1_MTR_WIN": {
+      "trades": 38,
+      "pnl": 1100.0,
+      "wins": 11,
+      "wr": 28.9,
+      "regime_filter": "trend"
+    },
+    "SM11_1_WEDGE_WIN": {
+      "trades": 56,
+      "pnl": 6975.0,
+      "wins": 19,
+      "wr": 33.9,
+      "regime_filter": "trend"
+    },
+    "SM12_1_TFO_WIN": {
+      "trades": 12,
+      "pnl": 4132.5,
+      "wins": 6,
+      "wr": 50.0,
+      "regime_filter": "both"
+    },
+    "SM12_1_TFO_WDO": {
+      "trades": 13,
+      "pnl": 1300.0,
+      "wins": 6,
+      "wr": 46.2,
+      "regime_filter": "both"
+    },
+    "SM12_3_SC_WIN": {
+      "trades": 12,
+      "pnl": 3700.0,
+      "wins": 6,
+      "wr": 50.0,
+      "regime_filter": "trend"
+    },
+    "SM12_3_SC_WDO": {
+      "trades": 18,
+      "pnl": 6680.0,
+      "wins": 8,
+      "wr": 44.4,
+      "regime_filter": "trend"
+    },
+    "SM12_6_RO_WIN": {
+      "trades": 132,
+      "pnl": 6472.5,
+      "wins": 38,
+      "wr": 28.8,
+      "regime_filter": "trend"
+    },
+    "SM12_2_MC_WIN": {
+      "trades": 130,
+      "pnl": 1995.0,
+      "wins": 42,
+      "wr": 32.3,
+      "regime_filter": "both"
+    },
+    "SM12_4_DL_WDO": {
+      "trades": 66,
+      "pnl": 7666.0,
+      "wins": 19,
+      "wr": 28.8,
+      "regime_filter": "trend"
+    }
+  }
+}

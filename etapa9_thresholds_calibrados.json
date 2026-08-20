@@ -1,0 +1,28 @@
+{
+  "TIGHT_TR": {
+    "overlap_pct_min": 0.8947,
+    "amplitude_atr_max": 3.6221,
+    "abs_slope_max": 0.6843,
+    "ema_cross_rate_min": 0.2632
+  },
+  "SPIKE": {
+    "abs_slope_min": 3.8067,
+    "distance_ema_atr_min": 1.96,
+    "trend_bars_min": 2
+  },
+  "SMALL_PULLBACK": {
+    "dominance_min": 0.7,
+    "abs_slope_min": 2.6177,
+    "pullback_depth_max": 0.4082
+  },
+  "BROAD_TR": {
+    "amplitude_atr_min": 5.4063,
+    "abs_slope_max": 1.4969,
+    "dominance_max": 0.65
+  },
+  "CLIMAX": {
+    "max_bar_atr_min": 3.2345,
+    "is_last_bar_largest": true,
+    "trend_bars_min": 2
+  }
+}

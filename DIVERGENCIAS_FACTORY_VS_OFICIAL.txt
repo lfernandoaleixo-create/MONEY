@@ -1,0 +1,66 @@
+DIVERGÊNCIAS ENTRE FACTORY DO CÉREBRO E RELATÓRIO OFICIAL
+============================================================
+Data: 03/08/2026
+
+RESULTADO DO CEREBRO RUNNER:
+- SM1-SM11 (DualAssetRunner contínuo): 467 trades (PM bloqueou 36)
+- SM1-SM11 (individual sem PM): 503 trades
+- SM12 (mês a mês com reset): 465 trades
+- TOTAL CEREBRO: 932 trades (com PM) ou 968 (sem PM)
+- OFICIAL: 948 trades
+
+DIVERGÊNCIAS POR INSTÂNCIA (meu backtest individual vs oficial):
+- SM1 WIN: 35 = 35 ✓
+- SM1 WDO: 29 = 29 ✓
+- SM2 WIN: 13 vs 12 (oficial) — DIVERGE +1
+- SM2 WDO: 13 vs 10 (oficial) — DIVERGE +3
+- SM3 WDO: 15 vs 13 (oficial) — DIVERGE +2
+- SM5 WIN: 38 vs 25 (oficial) — DIVERGE +13 (GRAVE!)
+- SM5 WDO: 29 vs 30 (oficial) — DIVERGE -1
+- SM6 WIN: 47 = 47 ✓
+- SM7 WIN: 30 vs 29 (oficial) — DIVERGE +1
+- SM8 WDO: 45 = 45 ✓
+- SM9 WIN: 39 = 39 ✓
+- SM9 WDO: 51 vs 50 (oficial) — DIVERGE +1
+- SM10 WIN: 48 = 48 ✓
+- SM11 WIN: 71 = 71 ✓
+- SM12 (todas): BATEM EXATAMENTE ✓
+
+SOMA INDIVIDUAL: 503 + 465 = 968
+SOMA OFICIAL: 948
+DIFERENÇA: +20 trades
+
+CAUSA RAIZ IDENTIFICADA — SM5 WIN (38 vs 25):
+A simulação definitiva SM5 usa:
+- max_daily_trades: 1 (CORRETO na factory)
+- PARAMS_WIN: tamanho_min_mult=0.8, body_ratio_min=0.40, stop_meia_barra_pct=0.40,
+  min_payoff_ratio=1.2, max_amplitude_megabarra=1000, min_amplitude_absoluta=100,
+  sniper_enabled=True, sniper_body_ratio_min=0.50, sniper_stop_meia_barra_pct=0.60,
+  sniper_min_payoff_ratio=1.5, sniper_min_amplitude=200
+- PARAMS_WDO: tamanho_min_mult=0.8, body_ratio_min=0.30, stop_meia_barra_pct=0.60,
+  min_payoff_ratio=1.5, max_amplitude_megabarra=50, min_amplitude_absoluta=5.0,
+  sniper_enabled=False
+
+A simulação usa lot_size_boost=20 (divisão de lotes) e lot_size_base=10 para WIN.
+Isso NÃO deveria afetar o número de trades — apenas o tamanho do lote.
+
+HIPÓTESE: A simulação definitiva SM5 pode ter sido rodada com uma VERSÃO ANTERIOR
+do código SM5 que tinha filtros diferentes. Ou os parâmetros na factory estão
+ligeiramente diferentes dos PARAMS_WIN acima.
+
+PARÂMETROS NA FACTORY DO CÉREBRO (SM5 WIN):
+- tamanho_min_mult: 0.8
+- body_ratio_min: 0.40
+- min_payoff_ratio: 1.2
+- min_amplitude_absoluta: 100
+- sniper_enabled: True
+(preciso verificar se stop_meia_barra_pct, max_amplitude_megabarra, sniper_* estão corretos)
+
+DECISÃO PENDENTE:
+1. O relatório oficial foi gerado com 10 minis (lucros multiplicados por 10)
+2. Os trades NÃO mudam com lotes — apenas o PnL
+3. A divergência de SM5 WIN (38 vs 25) precisa ser investigada
+4. As divergências menores (SM2, SM3, SM7, SM9) podem ser versões anteriores do código
+
+PRÓXIMO PASSO: Verificar se a factory SM5 tem TODOS os parâmetros da simulação
+definitiva (incluindo max_amplitude_megabarra=1000, sniper_body_ratio_min=0.50, etc.)

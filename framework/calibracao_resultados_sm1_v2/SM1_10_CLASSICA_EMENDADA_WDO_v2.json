@@ -1,0 +1,168 @@
+{
+  "label": "Cl\u00e1ssica Emendada WDO",
+  "fase1_top5": [
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 12,
+      "profit_factor": 1.7844862889017825,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 16,
+      "profit_factor": 1.7844862889017825,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 20,
+      "profit_factor": 1.7844862889017825,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 25,
+      "profit_factor": 1.7844862889017825,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.55,
+      "range_mult": 2.0,
+      "time_stop": 12,
+      "profit_factor": 1.7322754361900299,
+      "total_trades": 45,
+      "win_rate": 0.24444444444444444
+    }
+  ],
+  "fase2_top10": [
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 12,
+      "mult_atr": 0.3,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 3.8295962199312847,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 12,
+      "mult_atr": 0.4,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 3.8295962199312847,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 16,
+      "mult_atr": 0.3,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 3.8295962199312847,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 16,
+      "mult_atr": 0.4,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 3.8295962199312847,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 20,
+      "mult_atr": 0.3,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 3.8295962199312847,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 20,
+      "mult_atr": 0.4,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 3.8295962199312847,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 12,
+      "mult_atr": 0.5,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 2.761864931846354,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 16,
+      "mult_atr": 0.5,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 2.761864931846354,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 20,
+      "mult_atr": 0.5,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 2.761864931846354,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    },
+    {
+      "body_ratio": 0.7,
+      "range_mult": 2.0,
+      "time_stop": 12,
+      "mult_atr": 0.6,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 2.5633410005750523,
+      "total_trades": 29,
+      "win_rate": 0.2413793103448276
+    }
+  ],
+  "melhor": {
+    "body_ratio": 0.7,
+    "range_mult": 2.0,
+    "time_stop": 12,
+    "mult_atr": 0.3,
+    "mult_range": 0.3,
+    "trail_trigger": 1.0,
+    "profit_factor": 3.8295962199312847,
+    "total_trades": 29,
+    "win_rate": 0.2413793103448276
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "resumo": {
+    "baseline_pnl": 88028.55958395271,
+    "baseline_trades": 771,
+    "cenarios": 10,
+    "conflitos_same_direction": 95,
+    "descoberta": "Ordem das strategies no runner \u00e9 por SM number (menor primeiro). Sem preced\u00eancia + ordem normal = resultado id\u00eantico ao baseline. Para revelar impacto real, invertemos a ordem."
+  },
+  "resultados": [
+    {
+      "scenario": "1. BASELINE (ordem normal + preced\u00eancia)",
+      "total_trades": 771,
+      "equity_final": 88028.55958395271,
+      "delta_pnl": 0.0,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4854689182706091,
+      "max_drawdown": 10668.60000000002
+    },
+    {
+      "scenario": "2. INVERTIDO SEM preced\u00eancia (SM12 vence)",
+      "total_trades": 782,
+      "equity_final": 76590.64402846394,
+      "delta_pnl": -11437.91555548877,
+      "win_rate": 0.3375959079283887,
+      "profit_factor": 1.4152180044188307,
+      "max_drawdown": 11244.199999999983
+    },
+    {
+      "scenario": "3. INVERTIDO COM preced\u00eancia (PM corrige)",
+      "total_trades": 778,
+      "equity_final": 87073.55958395271,
+      "delta_pnl": -955.0,
+      "win_rate": 0.34832904884318766,
+      "profit_factor": 1.4772412551039658,
+      "max_drawdown": 11083.60000000002
+    },
+    {
+      "scenario": "4. SEM Regra 1 (SM10>SM12)",
+      "total_trades": 771,
+      "equity_final": 88028.55958395271,
+      "delta_pnl": 0.0,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4854689182706091,
+      "max_drawdown": 10668.60000000002
+    },
+    {
+      "scenario": "5. SEM Regra 2/3 (SM6 vs SM7 contexto)",
+      "total_trades": 771,
+      "equity_final": 88028.55958395271,
+      "delta_pnl": 0.0,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4854689182706091,
+      "max_drawdown": 10668.60000000002
+    },
+    {
+      "scenario": "6. SEM Regra 4 (SM11>SM8)",
+      "total_trades": 771,
+      "equity_final": 88028.55958395271,
+      "delta_pnl": 0.0,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4854689182706091,
+      "max_drawdown": 10668.60000000002
+    },
+    {
+      "scenario": "7. SEM Regra 6 (SM9>SM8)",
+      "total_trades": 771,
+      "equity_final": 88028.55958395271,
+      "delta_pnl": 0.0,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4854689182706091,
+      "max_drawdown": 10668.60000000002
+    },
+    {
+      "scenario": "8. SEM Regra 11 (conflu\u00eancia SM10+SM11)",
+      "total_trades": 771,
+      "equity_final": 88028.55958395271,
+      "delta_pnl": 0.0,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4854689182706091,
+      "max_drawdown": 10668.60000000002
+    },
+    {
+      "scenario": "9. SEM regra default (menor SM vence)",
+      "total_trades": 771,
+      "equity_final": 88028.55958395271,
+      "delta_pnl": 0.0,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4854689182706091,
+      "max_drawdown": 10668.60000000002
+    },
+    {
+      "scenario": "10. SEM redu\u00e7\u00e3o correla\u00e7\u00e3o WIN\u00d7WDO",
+      "total_trades": 771,
+      "equity_final": 88225.75958395266,
+      "delta_pnl": 197.19999999995343,
+      "win_rate": 0.35149156939040205,
+      "profit_factor": 1.4785435577442858,
+      "max_drawdown": 10668.600000000028
+    }
+  ],
+  "per_instance_baseline": {
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "equity": 1700.654909749981,
+      "trades": 33
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "equity": 1607.5022878325544,
+      "trades": 9
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "equity": 14590.815966962284,
+      "trades": 35
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "equity": 2880.0,
+      "trades": 38
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "equity": 1245.0,
+      "trades": 21
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "equity": 2756.31127671196,
+      "trades": 23
+    },
+    "SM10_1_MTR_WIN": {
+      "equity": 1325.0,
+      "trades": 37
+    },
+    "SM11_1_WEDGE_WIN": {
+      "equity": 8785.0,
+      "trades": 56
+    },
+    "SM12_1_TFO_WIN": {
+      "equity": -1647.5,
+      "trades": 4
+    },
+    "SM12_3_SC_WIN": {
+      "equity": 4390.0,
+      "trades": 14
+    },
+    "SM12_6_RO_WIN": {
+      "equity": 7017.5,
+      "trades": 131
+    },
+    "SM12_2_MC_WIN": {
+      "equity": 2335.0,
+      "trades": 128
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "equity": 6541.593508692462,
+      "trades": 27
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "equity": 1954.666666666606,
+      "trades": 13
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "equity": 5014.0,
+      "trades": 14
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "equity": 3530.5369123255427,
+      "trades": 27
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "equity": 8295.467486604291,
+      "trades": 43
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "equity": 1557.0105684070004,
+      "trades": 30
+    },
+    "SM12_1_TFO_WDO": {
+      "equity": -196.0,
+      "trades": 4
+    },
+    "SM12_3_SC_WDO": {
+      "equity": 6680.0,
+      "trades": 18
+    },
+    "SM12_4_DL_WDO": {
+      "equity": 7666.0,
+      "trades": 66
+    }
+  },
+  "per_instance_inverted": {
+    "SM12_2_MC_WIN": {
+      "equity": 2720.0,
+      "trades": 143
+    },
+    "SM12_6_RO_WIN": {
+      "equity": 9250.0,
+      "trades": 146
+    },
+    "SM12_3_SC_WIN": {
+      "equity": 2580.0,
+      "trades": 12
+    },
+    "SM12_1_TFO_WIN": {
+      "equity": 4265.0,
+      "trades": 20
+    },
+    "SM11_1_WEDGE_WIN": {
+      "equity": 5225.0,
+      "trades": 54
+    },
+    "SM10_1_MTR_WIN": {
+      "equity": -675.0,
+      "trades": 29
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "equity": 2756.31127671196,
+      "trades": 23
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "equity": 1730.0,
+      "trades": 18
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "equity": 1870.0,
+      "trades": 36
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "equity": -707.8032840927772,
+      "trades": 19
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "equity": 1622.5022878325544,
+      "trades": 8
+    },
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "equity": 1656.5815070376266,
+      "trades": 31
+    },
+    "SM12_4_DL_WDO": {
+      "equity": 7592.0,
+      "trades": 67
+    },
+    "SM12_3_SC_WDO": {
+      "equity": 8606.0,
+      "trades": 19
+    },
+    "SM12_1_TFO_WDO": {
+      "equity": 1226.0,
+      "trades": 14
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "equity": 4183.010568407,
+      "trades": 31
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "equity": 8295.467486604291,
+      "trades": 43
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "equity": 4030.5471823218645,
+      "trades": 17
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "equity": 3890.0,
+      "trades": 15
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "equity": 1954.666666666606,
+      "trades": 13
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "equity": 4520.360336974805,
+      "trades": 24
+    }
+  }
+}

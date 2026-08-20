@@ -1,0 +1,161 @@
+======================================================================
+CALIBRAÇÃO SM1 — DATASET 6 MESES REPRESENTATIVOS
+Conforme Documento de Métrica Master v2.0
+======================================================================
+Grid de entrada WIN: 320 combinações
+Grid de entrada WDO: 320 combinações
+Grid de saída: 16 combinações
+Instâncias: 6
+Workers: 2
+
+
+======================================================================
+CALIBRANDO: SM1_1_CLASSICA_TREND_WIN — Classica_Trend_WIN
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (320 combinações)...
+  Tempo: 1109s | Válidos: 320/320
+  Melhor entrada: PF=1.67, Trades=54, WR=29.6%
+  Params: {'body_ratio_min': 0.75, 'range_multiplier': 1.2, 'min_range_forca': 200, 'zona_tolerancia': 10}
+  PLATÔ: range_multiplier = 1.2 (concentração 100%)
+  PLATÔ: min_range_forca = 200 (concentração 90%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 57s | Válidos: 16/16
+  Melhor saída: PF=1.77, Trades=54, WR=29.6%
+  Params: {'trailing_trigger_r': 0, 'time_stop_bars': 30}
+
+  === RESULTADO FINAL ===
+  Status: REPROVADA_WR
+  PF=1.77 | Trades=54 | WR=29.6% | PnL=395
+  Params finais: {'body_ratio_min': 0.75, 'range_multiplier': 1.2, 'min_range_forca': 200, 'zona_tolerancia': 10, 'trailing_trigger_r': 0, 'time_stop_bars': 30}
+  Salvo em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM1_1_CLASSICA_TREND_WIN.json
+
+======================================================================
+CALIBRANDO: SM1_2_CLASSICA_TREND_WDO — Classica_Trend_WDO
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (320 combinações)...
+  Tempo: 1113s | Válidos: 320/320
+  Melhor entrada: PF=2.43, Trades=24, WR=25.0%
+  Params: {'body_ratio_min': 0.7, 'range_multiplier': 1.5, 'min_range_forca': 10.0, 'zona_tolerancia': 1.0}
+  PLATÔ: body_ratio_min = 0.7 (concentração 100%)
+  PLATÔ: range_multiplier = 1.5 (concentração 100%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 56s | Válidos: 16/16
+  Melhor saída: PF=3.13, Trades=24, WR=25.0%
+  Params: {'trailing_trigger_r': 1.5, 'time_stop_bars': 10}
+
+  === RESULTADO FINAL ===
+  Status: REPROVADA_WR
+  PF=3.13 | Trades=24 | WR=25.0% | PnL=775
+  Params finais: {'body_ratio_min': 0.7, 'range_multiplier': 1.5, 'min_range_forca': 10.0, 'zona_tolerancia': 1.0, 'trailing_trigger_r': 1.5, 'time_stop_bars': 10}
+  Salvo em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM1_2_CLASSICA_TREND_WDO.json
+
+======================================================================
+CALIBRANDO: SM1_3_CLASSICA_CONSOL_WIN — Classica_Range_WIN
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (320 combinações)...
+  Tempo: 1117s | Válidos: 264/320
+  Melhor entrada: PF=0.08, Trades=18, WR=5.6%
+  Params: {'body_ratio_min': 0.6, 'range_multiplier': 1.0, 'min_range_forca': 100, 'zona_tolerancia': 30}
+  PLATÔ: body_ratio_min = 0.6 (concentração 100%)
+  PLATÔ: range_multiplier = 1.0 (concentração 100%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 55s | Válidos: 16/16
+  Melhor saída: PF=0.10, Trades=18, WR=11.1%
+  Params: {'trailing_trigger_r': 0, 'time_stop_bars': 10}
+
+  === RESULTADO FINAL ===
+  Status: REPROVADA_WR
+  PF=0.10 | Trades=18 | WR=11.1% | PnL=-132
+  Params finais: {'body_ratio_min': 0.6, 'range_multiplier': 1.0, 'min_range_forca': 100, 'zona_tolerancia': 30, 'trailing_trigger_r': 0, 'time_stop_bars': 10}
+  Salvo em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM1_3_CLASSICA_CONSOL_WIN.json
+
+======================================================================
+CALIBRANDO: SM1_4_CLASSICA_CONSOL_WDO — Classica_Range_WDO
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (320 combinações)...
+  Tempo: 1113s | Válidos: 208/320
+  Melhor entrada: PF=inf, Trades=1, WR=100.0%
+  Params: {'body_ratio_min': 0.6, 'range_multiplier': 1.2, 'min_range_forca': 10.0, 'zona_tolerancia': 1.0}
+  PLATÔ: body_ratio_min = 0.6 (concentração 100%)
+  PLATÔ: range_multiplier = 1.3 (concentração 60%)
+  PLATÔ: min_range_forca = 10.0 (concentração 80%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 55s | Válidos: 16/16
+  Melhor saída: PF=inf, Trades=1, WR=100.0%
+  Params: {'trailing_trigger_r': 0, 'time_stop_bars': 10}
+
+  === RESULTADO FINAL ===
+  Status: REPROVADA_POUCOS_TRADES
+  PF=inf | Trades=1 | WR=100.0% | PnL=86
+  Params finais: {'body_ratio_min': 0.6, 'range_multiplier': 1.2, 'min_range_forca': 10.0, 'zona_tolerancia': 1.0, 'trailing_trigger_r': 0, 'time_stop_bars': 10}
+  Salvo em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM1_4_CLASSICA_CONSOL_WDO.json
+
+======================================================================
+CALIBRANDO: SM1_9_CLASSICA_EMENDADA_WIN — Classica_Emendada_WIN
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (320 combinações)...
+  Tempo: 1104s | Válidos: 320/320
+  Melhor entrada: PF=1.67, Trades=54, WR=29.6%
+  Params: {'body_ratio_min': 0.75, 'range_multiplier': 1.2, 'min_range_forca': 200, 'zona_tolerancia': 10}
+  PLATÔ: range_multiplier = 1.2 (concentração 100%)
+  PLATÔ: min_range_forca = 200 (concentração 90%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 58s | Válidos: 16/16
+  Melhor saída: PF=1.77, Trades=54, WR=29.6%
+  Params: {'trailing_trigger_r': 0, 'time_stop_bars': 30}
+
+  === RESULTADO FINAL ===
+  Status: REPROVADA_WR
+  PF=1.77 | Trades=54 | WR=29.6% | PnL=395
+  Params finais: {'body_ratio_min': 0.75, 'range_multiplier': 1.2, 'min_range_forca': 200, 'zona_tolerancia': 10, 'trailing_trigger_r': 0, 'time_stop_bars': 30}
+  Salvo em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM1_9_CLASSICA_EMENDADA_WIN.json
+
+======================================================================
+CALIBRANDO: SM1_10_CLASSICA_EMENDADA_WDO — Classica_Emendada_WDO
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (320 combinações)...
+  Tempo: 1108s | Válidos: 320/320
+  Melhor entrada: PF=2.00, Trades=24, WR=25.0%
+  Params: {'body_ratio_min': 0.7, 'range_multiplier': 1.5, 'min_range_forca': 10.0, 'zona_tolerancia': 1.0}
+  PLATÔ: body_ratio_min = 0.7 (concentração 80%)
+  PLATÔ: range_multiplier = 1.5 (concentração 80%)
+  PLATÔ: min_range_forca = 10.0 (concentração 60%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 55s | Válidos: 16/16
+  Melhor saída: PF=2.58, Trades=24, WR=25.0%
+  Params: {'trailing_trigger_r': 1.5, 'time_stop_bars': 10}
+
+  === RESULTADO FINAL ===
+  Status: REPROVADA_WR
+  PF=2.58 | Trades=24 | WR=25.0% | PnL=573
+  Params finais: {'body_ratio_min': 0.7, 'range_multiplier': 1.5, 'min_range_forca': 10.0, 'zona_tolerancia': 1.0, 'trailing_trigger_r': 1.5, 'time_stop_bars': 10}
+  Salvo em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM1_10_CLASSICA_EMENDADA_WDO.json
+
+======================================================================
+RESUMO FINAL — SM1 CALIBRAÇÃO COMPLETA (6 MESES)
+======================================================================
+Tempo total: 116.7 min
+
+Instância                           Status                     PF  Trades     WR      PnL
+------------------------------------------------------------------------------------------
+SM1_1_CLASSICA_TREND_WIN            REPROVADA_WR             1.77      54 29.6%      395
+SM1_2_CLASSICA_TREND_WDO            REPROVADA_WR             3.13      24 25.0%      775
+SM1_3_CLASSICA_CONSOL_WIN           REPROVADA_WR             0.10      18 11.1%     -132
+SM1_4_CLASSICA_CONSOL_WDO           REPROVADA_POUCOS_TRADES    inf       1 100.0%       86
+SM1_9_CLASSICA_EMENDADA_WIN         REPROVADA_WR             1.77      54 29.6%      395
+SM1_10_CLASSICA_EMENDADA_WDO        REPROVADA_WR             2.58      24 25.0%      573
+
+Resumo salvo em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/RESUMO_SM1_CALIBRACAO_6MESES.json
+CALIBRAÇÃO SM1 CONCLUÍDA!

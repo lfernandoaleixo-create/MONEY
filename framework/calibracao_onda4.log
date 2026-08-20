@@ -1,0 +1,58 @@
+nohup: ignoring input
+============================================================
+  CALIBRAÇÃO ONDA 4 — SM10 + SM11
+============================================================
+
+============================================================
+  CALIBRANDO SM10 MTR — WIN
+============================================================
+  Total de combinações: 648
+  Tempo: 1127.2s
+  Aprovados (PF>=1.3, trades>=25): 13/648
+  MELHOR: PF=1.64, Trades=48, WR=0.4%, Equity=451.00
+  Params: {'min_regime_confidence': 0.3, 'climax_atr_mult': 2.0, 'max_bars_after_exhaustion': 20, 'test_proximity_atr': 1.5, 'stop_atr_mult': 1.0, 'target_rr': 2.0, 'trail_trigger_mult': 1.0, 'min_trend_bars': 15, 'wedge_lookback': 30, 'require_wedge_or_climax': False, 'tl_break_margin_atr': 0.1, 'max_bars_for_test': 20, 'test_must_hold': True, 'signal_min_body_pct': 0.33, 'signal_min_range_atr': 0.3, 'use_measured_move': True, 'expiracao_barras': 2}
+
+============================================================
+  CALIBRANDO SM10 MTR — WDO
+============================================================
+  Total de combinações: 648
+  Tempo: 1106.0s
+  Aprovados (PF>=1.3, trades>=25): 0/648
+  NENHUM APROVADO. Top 5 por PF (trades>=15):
+    PF=1.00, Trades=61, Equity=8.60
+    PF=0.99, Trades=45, Equity=-18.00
+    PF=0.99, Trades=45, Equity=-33.00
+    PF=0.97, Trades=61, Equity=-96.40
+    PF=0.97, Trades=48, Equity=-105.20
+
+============================================================
+  CALIBRANDO SM11 WEDGE — WIN
+============================================================
+  Total de combinações: 972
+  Tempo: 1597.9s
+  Aprovados (PF>=1.3, trades>=25): 315/972
+  MELHOR: PF=1.67, Trades=71, WR=0.3%, Equity=754.50
+  Params: {'wedge_lookback': 20, 'min_wedge_bars': 6, 'min_push_size_atr': 0.5, 'signal_min_body_pct': 0.25, 'stop_atr_mult': 0.8, 'target_rr': 2.5, 'trail_trigger_mult': 1.0, 'require_diminishing': True, 'signal_min_range_atr': 0.3, 'signal_close_beyond_mid': True, 'stop_beyond_extreme': True, 'use_measured_move': True, 'expiracao_barras': 2}
+
+============================================================
+  CALIBRANDO SM11 WEDGE — WDO
+============================================================
+  Total de combinações: 972
+  Tempo: 1625.8s
+  Aprovados (PF>=1.3, trades>=25): 0/972
+  NENHUM APROVADO. Top 5 por PF (trades>=15):
+    PF=1.03, Trades=103, Equity=152.80
+    PF=1.03, Trades=103, Equity=152.80
+    PF=1.03, Trades=103, Equity=152.80
+    PF=1.03, Trades=103, Equity=152.80
+    PF=1.03, Trades=103, Equity=152.80
+
+============================================================
+  RESULTADO SALVO: /home/ubuntu/projeto_trading/framework/calibracao_onda4_resultado.json
+============================================================
+
+  RESUMO:
+    SM10_WIN: APROVADO — Melhor PF=1.64, Trades=48
+    SM10_WDO: REPROVADO — Melhor PF=1.00, Trades=61
+    SM11_WIN: APROVADO — Melhor PF=1.67, Trades=71
+    SM11_WDO: REPROVADO — Melhor PF=1.03, Trades=103

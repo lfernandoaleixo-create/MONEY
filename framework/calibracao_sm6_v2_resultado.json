@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-07-31T15:28:48.728737",
+  "gate": {
+    "pf": 1.3,
+    "min_trades": 30
+  },
+  "WIN": {
+    "approved_count": 0,
+    "top_10": []
+  },
+  "WDO": {
+    "approved_count": 0,
+    "top_10": []
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "gate": "PF>=1.50 T>=10",
+  "total_tested": 576,
+  "valid": 128,
+  "passed_gate": 32,
+  "status": "APROVADO_RELAXADO",
+  "final_params": {
+    "min_breakout_score": 3,
+    "min_bars_one_side": 5,
+    "min_consecutive_trend": 2,
+    "min_body_ratio": 0.75,
+    "entry_mode": "market",
+    "stop_mode": "estrutural",
+    "target_rr": 2.0,
+    "regime_target": "trend_forte",
+    "min_range_bars": 20,
+    "time_stop_bars": 15,
+    "trail_mode": "bar_by_bar",
+    "trail_trigger_mult": 1.0
+  },
+  "best": {
+    "params": {
+      "min_breakout_score": 3,
+      "min_bars_one_side": 5,
+      "min_consecutive_trend": 2,
+      "min_body_ratio": 0.75,
+      "entry_mode": "market",
+      "stop_mode": "estrutural",
+      "target_rr": 2.0,
+      "regime_target": "trend_forte",
+      "min_range_bars": 20,
+      "time_stop_bars": 15,
+      "trail_mode": "bar_by_bar",
+      "trail_trigger_mult": 1.0
+    },
+    "pf": 8.545454545454545,
+    "wr": 0.8,
+    "trades": 10,
+    "eq": 249.0,
+    "dd": 33.0
+  },
+  "top10": [
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.75,
+        "entry_mode": "market",
+        "stop_mode": "estrutural",
+        "target_rr": 2.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 8.545454545454545,
+      "wr": 0.8,
+      "trades": 10,
+      "eq": 249.0,
+      "dd": 33.0
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.75,
+        "entry_mode": "market",
+        "stop_mode": "estrutural",
+        "target_rr": 3.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 7.333333333333333,
+      "wr": 0.8,
+      "trades": 10,
+      "eq": 209.0,
+      "dd": 33.0
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.75,
+        "entry_mode": "market",
+        "stop_mode": "padrao",
+        "target_rr": 2.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 5.869565217391305,
+      "wr": 0.7,
+      "trades": 10,
+      "eq": 168.0,
+      "dd": 33.0
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.75,
+        "entry_mode": "market",
+        "stop_mode": "padrao",
+        "target_rr": 3.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 5.811594202898551,
+      "wr": 0.7,
+      "trades": 10,
+      "eq": 166.0,
+      "dd": 33.0
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.7,
+        "entry_mode": "market",
+        "stop_mode": "estrutural",
+        "target_rr": 2.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 3.889655172413793,
+      "wr": 0.7272727272727273,
+      "trades": 11,
+      "eq": 209.5,
+      "dd": 72.5
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.7,
+        "entry_mode": "market",
+        "stop_mode": "estrutural",
+        "target_rr": 3.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 3.3379310344827586,
+      "wr": 0.7272727272727273,
+      "trades": 11,
+      "eq": 169.5,
+      "dd": 72.5
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.55,
+        "entry_mode": "market",
+        "stop_mode": "estrutural",
+        "target_rr": 2.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 2.7783251231527095,
+      "wr": 0.6153846153846154,
+      "trades": 13,
+      "eq": 180.5,
+      "dd": 72.5
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.65,
+        "entry_mode": "market",
+        "stop_mode": "estrutural",
+        "target_rr": 2.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 2.7783251231527095,
+      "wr": 0.6153846153846154,
+      "trades": 13,
+      "eq": 180.5,
+      "dd": 72.5
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.7,
+        "entry_mode": "market",
+        "stop_mode": "padrao",
+        "target_rr": 2.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 2.7364864864864864,
+      "wr": 0.6363636363636364,
+      "trades": 11,
+      "eq": 128.5,
+      "dd": 72.5
+    },
+    {
+      "params": {
+        "min_breakout_score": 3,
+        "min_bars_one_side": 5,
+        "min_consecutive_trend": 2,
+        "min_body_ratio": 0.7,
+        "entry_mode": "market",
+        "stop_mode": "padrao",
+        "target_rr": 3.0,
+        "regime_target": "trend_forte",
+        "min_range_bars": 20,
+        "time_stop_bars": 15,
+        "trail_mode": "bar_by_bar",
+        "trail_trigger_mult": 1.0
+      },
+      "pf": 2.7094594594594597,
+      "wr": 0.6363636363636364,
+      "trades": 11,
+      "eq": 126.5,
+      "dd": 72.5
+    }
+  ]
+}

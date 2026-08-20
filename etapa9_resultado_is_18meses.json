@@ -1,0 +1,157 @@
+{
+  "etapa": 9,
+  "periodo": "Jul/2023 a Dez/2024",
+  "meses": 18,
+  "configuracao": "2x2, Gate de Regime, 21 instâncias, 10 minis",
+  "aprovado": false,
+  "metricas_globais": {
+    "total_trades": 2577,
+    "win_rate": 29.38,
+    "profit_factor": 1.04,
+    "total_pnl": 22484.97,
+    "max_drawdown": 41424.38,
+    "dd_pct_of_profit": 184.23,
+    "return_risk_ratio": 0.54,
+    "months_positive": 8,
+    "total_months": 18,
+    "worst_day": -4050.2,
+    "best_day": 20433.78
+  },
+  "pnl_mensal": {
+    "2023-07": 4890.41,
+    "2023-08": -5692.31,
+    "2023-09": -6393.07,
+    "2023-10": 3722.11,
+    "2023-11": -11873.96,
+    "2023-12": 2890.56,
+    "2024-01": -6278.79,
+    "2024-02": -2085.22,
+    "2024-03": -3870.16,
+    "2024-04": 11011.22,
+    "2024-05": 1260.19,
+    "2024-06": -2385.37,
+    "2024-07": -13313.45,
+    "2024-08": 27973.67,
+    "2024-09": -14603.88,
+    "2024-10": 8564.75,
+    "2024-11": -8767.35,
+    "2024-12": 37435.61
+  },
+  "por_instancia": {
+    "SM12_3_SC_WIN": {
+      "pnl": 3095.0,
+      "trades": 63,
+      "wins": 16
+    },
+    "SM12_6_RO_WIN": {
+      "pnl": 17577.5,
+      "trades": 487,
+      "wins": 129
+    },
+    "SM10_1_MTR_WIN": {
+      "pnl": 1687.5,
+      "trades": 170,
+      "wins": 43
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "pnl": -10650.0,
+      "trades": 152,
+      "wins": 30
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "pnl": 8335.24,
+      "trades": 34,
+      "wins": 18
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "pnl": 13167.84,
+      "trades": 46,
+      "wins": 21
+    },
+    "SM12_4_DL_WDO": {
+      "pnl": -15224.0,
+      "trades": 177,
+      "wins": 47
+    },
+    "SM12_2_MC_WIN": {
+      "pnl": 10782.5,
+      "trades": 512,
+      "wins": 169
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "pnl": -6107.02,
+      "trades": 56,
+      "wins": 21
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "pnl": 7315.5,
+      "trades": 95,
+      "wins": 37
+    },
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "pnl": -831.51,
+      "trades": 115,
+      "wins": 19
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "pnl": -6445.0,
+      "trades": 39,
+      "wins": 10
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "pnl": 2815.0,
+      "trades": 79,
+      "wins": 25
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "pnl": 6746.73,
+      "trades": 84,
+      "wins": 17
+    },
+    "SM11_1_WEDGE_WIN": {
+      "pnl": 3752.5,
+      "trades": 201,
+      "wins": 54
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "pnl": -8597.27,
+      "trades": 36,
+      "wins": 10
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "pnl": -12446.0,
+      "trades": 42,
+      "wins": 10
+    },
+    "SM12_3_SC_WDO": {
+      "pnl": 8106.0,
+      "trades": 56,
+      "wins": 18
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "pnl": -5409.53,
+      "trades": 83,
+      "wins": 42
+    },
+    "SM12_1_TFO_WDO": {
+      "pnl": 624.0,
+      "trades": 24,
+      "wins": 11
+    },
+    "SM12_1_TFO_WIN": {
+      "pnl": 4190.0,
+      "trades": 26,
+      "wins": 10
+    }
+  },
+  "metricas_2023": {
+    "total_trades": 841,
+    "profit_factor": 0.93,
+    "total_pnl": -12456.25
+  },
+  "metricas_2024": {
+    "total_trades": 1736,
+    "profit_factor": 1.09,
+    "total_pnl": 34941.22
+  }
+}

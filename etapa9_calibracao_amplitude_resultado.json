@@ -1,0 +1,28 @@
+{
+  "win_distribution": {
+    "mean": 1598.2,
+    "median": 1510.0,
+    "p25": 1160.0,
+    "p75": 1885.0,
+    "p10": 961.0,
+    "p90": 2321.0
+  },
+  "wdo_distribution": {
+    "mean": 58.18266666666667,
+    "median": 51.0,
+    "p25": 40.0,
+    "p75": 69.5,
+    "p10": 32.0,
+    "p90": 93.30000000000001
+  },
+  "best_thresholds": {
+    "win_consolidation_below": 1375,
+    "win_trend_above": 1625,
+    "wdo_consolidation_below": 85,
+    "wdo_trend_above": 200
+  },
+  "best_pnl": {
+    "win": 77569.85680297011,
+    "wdo": 40862.667769627325
+  }
+}

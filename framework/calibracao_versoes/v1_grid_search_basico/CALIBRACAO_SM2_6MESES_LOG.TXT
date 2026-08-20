@@ -1,0 +1,82 @@
+======================================================================
+CALIBRAÇÃO SM2 — TRADE DA BUNDA — 6 MESES REPRESENTATIVOS
+======================================================================
+Grid WIN: 108 | WDO: 108 | Saída: 16
+Instâncias: 4 | Workers: 2
+
+
+======================================================================
+CALIBRANDO: SM2_1_TDB_TREND_WIN — TDB_Trend_WIN
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (108 combinações)...
+  Tempo: 412s | Válidos: 105/108
+  Melhor: PF=inf, Trades=1, WR=100.0%
+  Params: {'min_payoff': 0.6, 'max_candles_bandeira': 3, 'max_depth_pct': 0.4, 'min_range_forca': 80}
+  PLATÔ: max_candles_bandeira = 3 (90%)
+  PLATÔ: max_depth_pct = 0.4 (100%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 59s | Válidos: 16/16
+  Melhor saída: PF=inf, Trades=1, WR=100.0%
+
+  === RESULTADO: REPROVADA_POUCOS_TRADES ===
+  PF=inf | Trades=1 | WR=100.0%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM2_1_TDB_TREND_WIN.json
+
+======================================================================
+CALIBRANDO: SM2_2_TDB_TREND_WDO — TDB_Trend_WDO
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (108 combinações)...
+  Tempo: 403s | Válidos: 72/108
+  Melhor: PF=8.92, Trades=2, WR=50.0%
+  Params: {'min_payoff': 0.8, 'max_candles_bandeira': 3, 'max_depth_pct': 0.55, 'min_range_forca': 12.0}
+  PLATÔ: max_candles_bandeira = 3 (100%)
+  PLATÔ: max_depth_pct = 0.55 (100%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 59s | Válidos: 16/16
+  Melhor saída: PF=8.92, Trades=2, WR=50.0%
+
+  === RESULTADO: REPROVADA_POUCOS_TRADES ===
+  PF=8.92 | Trades=2 | WR=50.0%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM2_2_TDB_TREND_WDO.json
+
+======================================================================
+CALIBRANDO: SM2_3_TDB_CONSOL_WIN — TDB_Consol_WIN
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (108 combinações)...
+  Tempo: 391s | Válidos: 0/108
+
+======================================================================
+CALIBRANDO: SM2_4_TDB_CONSOL_WDO — TDB_Consol_WDO
+======================================================================
+
+[ETAPA 1] Calibrando ENTRADA (108 combinações)...
+  Tempo: 385s | Válidos: 54/108
+  Melhor: PF=inf, Trades=1, WR=100.0%
+  Params: {'min_payoff': 0.6, 'max_candles_bandeira': 3, 'max_depth_pct': 0.4, 'min_range_forca': 3.0}
+  PLATÔ: min_payoff = 0.6 (100%)
+  PLATÔ: max_candles_bandeira = 3 (60%)
+
+[ETAPA 2] Calibrando SAÍDA (16 combinações)...
+  Tempo: 55s | Válidos: 16/16
+  Melhor saída: PF=inf, Trades=1, WR=100.0%
+
+  === RESULTADO: REPROVADA_POUCOS_TRADES ===
+  PF=inf | Trades=1 | WR=100.0%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM2_4_TDB_CONSOL_WDO.json
+
+======================================================================
+RESUMO SM2 — Tempo total: 29.4 min
+======================================================================
+Instância                      Status                     PF  Trades     WR
+--------------------------------------------------------------------------------
+SM2_1_TDB_TREND_WIN            REPROVADA_POUCOS_TRADES    inf       1 100.0%
+SM2_2_TDB_TREND_WDO            REPROVADA_POUCOS_TRADES   8.92       2 50.0%
+SM2_3_TDB_CONSOL_WIN           ERRO                  
+SM2_4_TDB_CONSOL_WDO           REPROVADA_POUCOS_TRADES    inf       1 100.0%
+
+CALIBRAÇÃO SM2 CONCLUÍDA!

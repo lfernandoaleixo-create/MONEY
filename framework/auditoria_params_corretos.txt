@@ -1,0 +1,70 @@
+# PARÂMETROS CORRETOS VERIFICADOS (da simulação_onda2_final_resultado.json e simulacao_definitiva_sm5_final_resultados.json)
+# Estes parâmetros reproduzem os trades EXATOS do relatório de 5 ondas.
+
+## SM5 WIN (trades=38, PF=1.97 atual / 2.38 original)
+lot_size=1, lot_size_boost=20, max_daily_trades=3, time_stop_bars=20
+params:
+  tamanho_min_mult=0.8
+  body_ratio_min=0.4
+  stop_meia_barra_pct=0.4
+  min_payoff_ratio=1.2
+  max_amplitude_megabarra=1000
+  min_amplitude_absoluta=100
+  sniper_enabled=True
+  sniper_body_ratio_min=0.5
+  sniper_stop_pct=0.6
+  sniper_min_payoff_ratio=1.5
+  sniper_min_amplitude=200
+
+## SM5 WDO (trades=29, PF=1.20 atual / 1.54 original)
+lot_size=1, max_daily_trades=3, time_stop_bars=20
+params:
+  tamanho_min_mult=0.8
+  body_ratio_min=0.3
+  stop_meia_barra_pct=0.6
+  min_payoff_ratio=1.5
+  max_amplitude_megabarra=50
+  min_amplitude_absoluta=5.0
+  sniper_enabled=False
+
+## SM6 WIN (trades=47, PF=1.66 atual / 1.54 original)
+lot_size=1, max_daily_trades=3, time_stop_bars=20
+params:
+  min_swings=2
+  min_trend_bars=8
+  macro_filter=True
+  min_pullback_bars=3
+  max_pullback_bars=20
+  max_depth_pct=0.8
+  require_ema_touch=True
+  ema_proximity_atr=0.5
+  signal_min_body_pct=0.45
+  signal_min_range_atr=0.25
+  stop_atr_mult=1.0
+  target_rr=2.0
+  use_measured_move=True
+  trail_trigger_mult=1.0
+  expiracao_barras=2
+
+## SM7 WIN (trades=30, PF=1.41 atual / 1.37 original)
+lot_size=1, max_daily_trades=3, time_stop_bars=20
+params:
+  min_consolidation_bars=8
+  max_consolidation_atr=1.5
+  min_overlap_pct=0.45
+  min_body_ratio=0.55
+  max_tail_contra=0.22
+  min_range_atr=0.8
+  must_break_range=True
+  entry_mode=market
+  stop_atr_mult=1.0
+  target_rr=2.0
+  use_measured_move=True
+  trail_trigger_mult=1.0
+  rubber_band_mult=3.0
+  veto_climax=True
+
+## NOTA sobre SM5 WDO:
+# O relatório original diz PF=1.54, mas com o código atual dá PF=1.20.
+# Como o gate mínimo é PF>=1.30, SM5 WDO pode precisar ser REMOVIDA do Cérebro.
+# Decisão: manter com os parâmetros corretos e reavaliar na Etapa 2.

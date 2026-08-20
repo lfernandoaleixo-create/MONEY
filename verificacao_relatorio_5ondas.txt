@@ -1,0 +1,26 @@
+Verificação visual final do arquivo RELATORIO_RESULTADOS_5ONDAS.pdf em 03/08/2026.
+
+Resumo da checagem:
+
+O PDF final foi gerado com 17 páginas e manteve a estrutura-base do relatório anterior. As páginas iniciais mostram o mesmo formato geral do documento usado anteriormente, com a Onda 5 adicionada ao resumo executivo e às seções posteriores. As páginas finais exibem corretamente os quadros consolidados de portfólio, composição por onda, composição por ativo e observações finais.
+
+Pontos confirmados:
+
+- O arquivo PDF existe e abre corretamente.
+- O resumo executivo inclui a Onda 5.
+- As seções mensais da SM12 foram inseridas no mesmo padrão das ondas anteriores.
+- Os quadros consolidados finais refletem os totais com a Onda 5 incorporada.
+- Não foram observadas quebras graves de renderização nas páginas inspecionadas.
+
+Arquivos principais:
+
+- /home/ubuntu/projeto_trading/RELATORIO_RESULTADOS_5ONDAS.pdf
+- /home/ubuntu/projeto_trading/RELATORIO_RESULTADOS_5ONDAS.md
+- /home/ubuntu/projeto_trading/framework/sim_sm12_mensal_resultado.json
+- /home/ubuntu/projeto_trading/RELATORIO_RESULTADOS_4ONDAS.md
+- /home/ubuntu/projeto_trading/framework/update_report_v2.py
+
+Observação:
+
+O conteúdo anterior das 4 ondas foi preservado e a Onda 5 foi incorporada em continuidade ao modelo anterior, com atualização dos totais consolidados necessários para consistência do relatório.
+'}

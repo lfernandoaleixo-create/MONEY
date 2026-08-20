@@ -1,0 +1,692 @@
+{
+  "regimes_win": {
+    "2023-07": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.353,
+        "amplitude_atr": 44.7,
+        "dominance_ema": 0.503,
+        "max_streak": 13,
+        "score_trend": 4,
+        "score_consol": 1,
+        "move_pts": 2555.0,
+        "amplitude_pts": 7230.0
+      }
+    },
+    "2023-08": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.599,
+        "amplitude_atr": 46.0,
+        "dominance_ema": 0.537,
+        "max_streak": 10,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": -4490.0,
+        "amplitude_pts": 7500.0
+      }
+    },
+    "2023-09": {
+      "regime": "TENDENCIA_FRACA",
+      "metrics": {
+        "direcionalidade": 0.152,
+        "amplitude_atr": 50.6,
+        "dominance_ema": 0.532,
+        "max_streak": 14,
+        "score_trend": 3,
+        "score_consol": 2,
+        "move_pts": -1060.0,
+        "amplitude_pts": 6995.0
+      }
+    },
+    "2023-10": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.38,
+        "amplitude_atr": 36.5,
+        "dominance_ema": 0.523,
+        "max_streak": 11,
+        "score_trend": 4,
+        "score_consol": 1,
+        "move_pts": -2215.0,
+        "amplitude_pts": 5835.0
+      }
+    },
+    "2023-11": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.974,
+        "amplitude_atr": 95.7,
+        "dominance_ema": 0.629,
+        "max_streak": 11,
+        "score_trend": 6,
+        "score_consol": 0,
+        "move_pts": 13340.0,
+        "amplitude_pts": 13695.0
+      }
+    },
+    "2023-12": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.74,
+        "amplitude_atr": 81.4,
+        "dominance_ema": 0.551,
+        "max_streak": 9,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": 7705.0,
+        "amplitude_pts": 10415.0
+      }
+    },
+    "2024-01": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.787,
+        "amplitude_atr": 58.2,
+        "dominance_ema": 0.539,
+        "max_streak": 13,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": -6900.0,
+        "amplitude_pts": 8770.0
+      }
+    },
+    "2024-02": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.303,
+        "amplitude_atr": 53.1,
+        "dominance_ema": 0.548,
+        "max_streak": 47,
+        "score_trend": 4,
+        "score_consol": 1,
+        "move_pts": 2115.0,
+        "amplitude_pts": 6975.0
+      }
+    },
+    "2024-03": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.491,
+        "amplitude_atr": 37.2,
+        "dominance_ema": 0.538,
+        "max_streak": 14,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": -2200.0,
+        "amplitude_pts": 4485.0
+      }
+    },
+    "2024-04": {
+      "regime": "TENDENCIA_FRACA",
+      "metrics": {
+        "direcionalidade": 0.19,
+        "amplitude_atr": 50.7,
+        "dominance_ema": 0.516,
+        "max_streak": 12,
+        "score_trend": 3,
+        "score_consol": 2,
+        "move_pts": -1450.0,
+        "amplitude_pts": 7625.0
+      }
+    },
+    "2024-05": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.63,
+        "amplitude_atr": 71.2,
+        "dominance_ema": 0.539,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": -5515.0,
+        "amplitude_pts": 8760.0
+      }
+    },
+    "2024-06": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.423,
+        "amplitude_atr": 40.6,
+        "dominance_ema": 0.522,
+        "max_streak": 9,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": 2475.0,
+        "amplitude_pts": 5845.0
+      }
+    },
+    "2024-07": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.468,
+        "amplitude_atr": 45.5,
+        "dominance_ema": 0.537,
+        "max_streak": 10,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": 2595.0,
+        "amplitude_pts": 5540.0
+      }
+    },
+    "2024-08": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.619,
+        "amplitude_atr": 126.0,
+        "dominance_ema": 0.593,
+        "max_streak": 12,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": 10085.0,
+        "amplitude_pts": 16295.0
+      }
+    },
+    "2024-09": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.572,
+        "amplitude_atr": 56.3,
+        "dominance_ema": 0.581,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": -4535.0,
+        "amplitude_pts": 7930.0
+      }
+    },
+    "2024-10": {
+      "regime": "TENDENCIA_FRACA",
+      "metrics": {
+        "direcionalidade": 0.194,
+        "amplitude_atr": 42.8,
+        "dominance_ema": 0.523,
+        "max_streak": 12,
+        "score_trend": 3,
+        "score_consol": 2,
+        "move_pts": -1185.0,
+        "amplitude_pts": 6105.0
+      }
+    },
+    "2024-11": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.611,
+        "amplitude_atr": 54.0,
+        "dominance_ema": 0.525,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": -5045.0,
+        "amplitude_pts": 8260.0
+      }
+    },
+    "2024-12": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.468,
+        "amplitude_atr": 63.1,
+        "dominance_ema": 0.568,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": -4650.0,
+        "amplitude_pts": 9935.0
+      }
+    }
+  },
+  "regimes_wdo": {
+    "2023-07": {
+      "regime": "TENDENCIA_FRACA",
+      "metrics": {
+        "direcionalidade": 0.246,
+        "amplitude_atr": 56.1,
+        "dominance_ema": 0.518,
+        "max_streak": 10,
+        "score_trend": 3,
+        "score_consol": 2,
+        "move_pts": -68.0,
+        "amplitude_pts": 276.5
+      }
+    },
+    "2023-08": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.846,
+        "amplitude_atr": 55.2,
+        "dominance_ema": 0.55,
+        "max_streak": 10,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": 219.5,
+        "amplitude_pts": 259.5
+      }
+    },
+    "2023-09": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.41,
+        "amplitude_atr": 52.9,
+        "dominance_ema": 0.559,
+        "max_streak": 9,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": 95.0,
+        "amplitude_pts": 231.5
+      }
+    },
+    "2023-10": {
+      "regime": "MISTO",
+      "metrics": {
+        "direcionalidade": 0.11,
+        "amplitude_atr": 57.0,
+        "dominance_ema": 0.521,
+        "max_streak": 11,
+        "score_trend": 3,
+        "score_consol": 3,
+        "move_pts": -33.5,
+        "amplitude_pts": 304.5
+      }
+    },
+    "2023-11": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.543,
+        "amplitude_atr": 49.3,
+        "dominance_ema": 0.518,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": -119.0,
+        "amplitude_pts": 219.0
+      }
+    },
+    "2023-12": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.277,
+        "amplitude_atr": 43.8,
+        "dominance_ema": 0.518,
+        "max_streak": 11,
+        "score_trend": 4,
+        "score_consol": 1,
+        "move_pts": -50.5,
+        "amplitude_pts": 182.5
+      }
+    },
+    "2024-01": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.497,
+        "amplitude_atr": 38.5,
+        "dominance_ema": 0.526,
+        "max_streak": 10,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": 82.0,
+        "amplitude_pts": 165.0
+      }
+    },
+    "2024-02": {
+      "regime": "TENDENCIA_FRACA",
+      "metrics": {
+        "direcionalidade": 0.211,
+        "amplitude_atr": 34.3,
+        "dominance_ema": 0.503,
+        "max_streak": 49,
+        "score_trend": 3,
+        "score_consol": 2,
+        "move_pts": 24.0,
+        "amplitude_pts": 114.0
+      }
+    },
+    "2024-03": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.491,
+        "amplitude_atr": 37.9,
+        "dominance_ema": 0.522,
+        "max_streak": 14,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": 57.0,
+        "amplitude_pts": 116.0
+      }
+    },
+    "2024-04": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.637,
+        "amplitude_atr": 64.1,
+        "dominance_ema": 0.511,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": 183.5,
+        "amplitude_pts": 288.0
+      }
+    },
+    "2024-05": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.4,
+        "amplitude_atr": 58.6,
+        "dominance_ema": 0.524,
+        "max_streak": 13,
+        "score_trend": 4,
+        "score_consol": 1,
+        "move_pts": 85.5,
+        "amplitude_pts": 214.0
+      }
+    },
+    "2024-06": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.879,
+        "amplitude_atr": 72.6,
+        "dominance_ema": 0.582,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": 344.0,
+        "amplitude_pts": 391.5
+      }
+    },
+    "2024-07": {
+      "regime": "TENDENCIA_FRACA",
+      "metrics": {
+        "direcionalidade": 0.205,
+        "amplitude_atr": 58.5,
+        "dominance_ema": 0.521,
+        "max_streak": 14,
+        "score_trend": 3,
+        "score_consol": 2,
+        "move_pts": 68.5,
+        "amplitude_pts": 334.0
+      }
+    },
+    "2024-08": {
+      "regime": "MISTO",
+      "metrics": {
+        "direcionalidade": 0.125,
+        "amplitude_atr": 71.2,
+        "dominance_ema": 0.502,
+        "max_streak": 11,
+        "score_trend": 3,
+        "score_consol": 3,
+        "move_pts": -62.5,
+        "amplitude_pts": 499.0
+      }
+    },
+    "2024-09": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.606,
+        "amplitude_atr": 45.9,
+        "dominance_ema": 0.538,
+        "max_streak": 11,
+        "score_trend": 5,
+        "score_consol": 1,
+        "move_pts": -173.5,
+        "amplitude_pts": 286.5
+      }
+    },
+    "2024-10": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.796,
+        "amplitude_atr": 72.5,
+        "dominance_ema": 0.571,
+        "max_streak": 12,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": 310.0,
+        "amplitude_pts": 389.5
+      }
+    },
+    "2024-11": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.388,
+        "amplitude_atr": 67.6,
+        "dominance_ema": 0.518,
+        "max_streak": 10,
+        "score_trend": 4,
+        "score_consol": 1,
+        "move_pts": 191.5,
+        "amplitude_pts": 493.0
+      }
+    },
+    "2024-12": {
+      "regime": "TENDENCIA",
+      "metrics": {
+        "direcionalidade": 0.417,
+        "amplitude_atr": 50.0,
+        "dominance_ema": 0.558,
+        "max_streak": 12,
+        "score_trend": 5,
+        "score_consol": 0,
+        "move_pts": 186.5,
+        "amplitude_pts": 447.5
+      }
+    }
+  },
+  "monthly_analysis": [
+    {
+      "month": "2023-07",
+      "regime_win": "TENDENCIA",
+      "total_pnl": 4890.41232857918,
+      "total_trades": 144,
+      "pnl_trend": 10812.8,
+      "pnl_consolidation": -1349.3812127119963,
+      "pnl_both": -4573.006458708824,
+      "trades_trend": 80,
+      "trades_consolidation": 5,
+      "trades_both": 59
+    },
+    {
+      "month": "2023-08",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -5692.309706920049,
+      "total_trades": 153,
+      "pnl_trend": -6516.585895556619,
+      "pnl_consolidation": -2647.254060191055,
+      "pnl_both": 3471.5302488276247,
+      "trades_trend": 81,
+      "trades_consolidation": 8,
+      "trades_both": 64
+    },
+    {
+      "month": "2023-09",
+      "regime_win": "TENDENCIA_FRACA",
+      "total_pnl": -6393.070933333257,
+      "total_trades": 127,
+      "pnl_trend": -3973.133333333307,
+      "pnl_consolidation": 726.0,
+      "pnl_both": -3145.93759999995,
+      "trades_trend": 79,
+      "trades_consolidation": 1,
+      "trades_both": 47
+    },
+    {
+      "month": "2023-10",
+      "regime_win": "TENDENCIA",
+      "total_pnl": 3722.111211180774,
+      "total_trades": 168,
+      "pnl_trend": 2292.266666666672,
+      "pnl_consolidation": 563.9027860036185,
+      "pnl_both": 865.9417585104839,
+      "trades_trend": 99,
+      "trades_consolidation": 10,
+      "trades_both": 59
+    },
+    {
+      "month": "2023-11",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -11873.955204075763,
+      "total_trades": 130,
+      "pnl_trend": -10062.666666666628,
+      "pnl_consolidation": -322.9772254777308,
+      "pnl_both": -1488.311311931404,
+      "trades_trend": 71,
+      "trades_consolidation": 4,
+      "trades_both": 55
+    },
+    {
+      "month": "2023-12",
+      "regime_win": "TENDENCIA",
+      "total_pnl": 2890.5623932103244,
+      "total_trades": 119,
+      "pnl_trend": 566.1234869227544,
+      "pnl_consolidation": 730.0,
+      "pnl_both": 1594.4389062875707,
+      "trades_trend": 66,
+      "trades_consolidation": 5,
+      "trades_both": 48
+    },
+    {
+      "month": "2024-01",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -6683.221511889517,
+      "total_trades": 158,
+      "pnl_trend": -4195.866666666715,
+      "pnl_consolidation": -1194.0,
+      "pnl_both": -1293.3548452228024,
+      "trades_trend": 101,
+      "trades_consolidation": 6,
+      "trades_both": 51
+    },
+    {
+      "month": "2024-02",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -2085.2165653049087,
+      "total_trades": 116,
+      "pnl_trend": -4231.333333333394,
+      "pnl_consolidation": 1483.8369849755982,
+      "pnl_both": 662.2797830528871,
+      "trades_trend": 72,
+      "trades_consolidation": 2,
+      "trades_both": 42
+    },
+    {
+      "month": "2024-03",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -3870.1634660379227,
+      "total_trades": 142,
+      "pnl_trend": -4924.066666666671,
+      "pnl_consolidation": -422.0,
+      "pnl_both": 1475.903200628749,
+      "trades_trend": 88,
+      "trades_consolidation": 3,
+      "trades_both": 51
+    },
+    {
+      "month": "2024-04",
+      "regime_win": "TENDENCIA_FRACA",
+      "total_pnl": 11790.416633371673,
+      "total_trades": 146,
+      "pnl_trend": 9075.014949020617,
+      "pnl_consolidation": -1327.3123206847413,
+      "pnl_both": 4042.7140050357957,
+      "trades_trend": 87,
+      "trades_consolidation": 5,
+      "trades_both": 54
+    },
+    {
+      "month": "2024-05",
+      "regime_win": "TENDENCIA",
+      "total_pnl": 2223.385084184155,
+      "total_trades": 141,
+      "pnl_trend": -3952.054628430814,
+      "pnl_consolidation": 154.0,
+      "pnl_both": 6021.439712614969,
+      "trades_trend": 87,
+      "trades_consolidation": 4,
+      "trades_both": 50
+    },
+    {
+      "month": "2024-06",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -2385.36602034271,
+      "total_trades": 132,
+      "pnl_trend": -1618.5,
+      "pnl_consolidation": -684.7919762662459,
+      "pnl_both": -82.07404407646379,
+      "trades_trend": 78,
+      "trades_consolidation": 6,
+      "trades_both": 48
+    },
+    {
+      "month": "2024-07",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -13313.445260376604,
+      "total_trades": 156,
+      "pnl_trend": -4454.551654486204,
+      "pnl_consolidation": -1032.4222610915895,
+      "pnl_both": -7826.471344798811,
+      "trades_trend": 83,
+      "trades_consolidation": 8,
+      "trades_both": 65
+    },
+    {
+      "month": "2024-08",
+      "regime_win": "TENDENCIA",
+      "total_pnl": 29456.868802818615,
+      "total_trades": 160,
+      "pnl_trend": 16227.466666666587,
+      "pnl_consolidation": 11674.246931853995,
+      "pnl_both": 1555.155204298033,
+      "trades_trend": 84,
+      "trades_consolidation": 10,
+      "trades_both": 66
+    },
+    {
+      "month": "2024-09",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -14603.877534060877,
+      "total_trades": 152,
+      "pnl_trend": -8238.200000000008,
+      "pnl_consolidation": -5885.928023718243,
+      "pnl_both": -479.7495103426263,
+      "trades_trend": 90,
+      "trades_consolidation": 5,
+      "trades_both": 57
+    },
+    {
+      "month": "2024-10",
+      "regime_win": "TENDENCIA_FRACA",
+      "total_pnl": 8564.749471089002,
+      "total_trades": 162,
+      "pnl_trend": 8724.799999999996,
+      "pnl_consolidation": 32.75858712923218,
+      "pnl_both": -192.8091160402255,
+      "trades_trend": 93,
+      "trades_consolidation": 4,
+      "trades_both": 65
+    },
+    {
+      "month": "2024-11",
+      "regime_win": "TENDENCIA",
+      "total_pnl": -8767.34608907926,
+      "total_trades": 139,
+      "pnl_trend": -9099.5,
+      "pnl_consolidation": 1858.6646900117157,
+      "pnl_both": -1526.5107790909751,
+      "trades_trend": 78,
+      "trades_consolidation": 6,
+      "trades_both": 55
+    },
+    {
+      "month": "2024-12",
+      "regime_win": "TENDENCIA",
+      "total_pnl": 37435.608338582526,
+      "total_trades": 148,
+      "pnl_trend": 19024.89283535027,
+      "pnl_consolidation": 4360.154222330384,
+      "pnl_both": 14050.561280901868,
+      "trades_trend": 91,
+      "trades_consolidation": 5,
+      "trades_both": 52
+    }
+  ]
+}

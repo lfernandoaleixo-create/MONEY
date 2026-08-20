@@ -1,0 +1,36 @@
+
+============================================================
+CALIBRAÇÃO ONDA 2 — WIN
+============================================================
+
+  [SM6] WIN: 576 combinações
+    50/576 (82s) — 50 válidos, 0 aprovados
+    100/576 (159s) — 100 válidos, 0 aprovados
+    150/576 (239s) — 150 válidos, 0 aprovados
+    200/576 (319s) — 200 válidos, 0 aprovados
+    250/576 (396s) — 250 válidos, 0 aprovados
+    300/576 (475s) — 300 válidos, 0 aprovados
+    350/576 (552s) — 350 válidos, 0 aprovados
+    400/576 (630s) — 400 válidos, 0 aprovados
+    450/576 (707s) — 450 válidos, 0 aprovados
+    500/576 (784s) — 500 válidos, 0 aprovados
+    550/576 (861s) — 550 válidos, 0 aprovados
+    Concluído em 901s — 576 válidos, 0 aprovados, 0 erros
+
+    TOP 5 (abaixo gate):
+      PF=1.07 WR=33.3% T=87 Net=92
+      PF=1.05 WR=31.0% T=84 Net=67
+      PF=1.05 WR=29.3% T=92 Net=63
+      PF=1.05 WR=29.3% T=92 Net=63
+      PF=1.04 WR=33.0% T=197 Net=120
+
+  [SM7] WIN: 144 combinações
+    50/144 (3s) — 0 válidos, 0 aprovados
+    100/144 (5s) — 0 válidos, 0 aprovados
+    Concluído em 6s — 0 válidos, 0 aprovados, 144 erros
+
+============================================================
+CALIBRAÇÃO ONDA 2 — WDO
+============================================================
+
+  [SM6] WDO: 576 combinações

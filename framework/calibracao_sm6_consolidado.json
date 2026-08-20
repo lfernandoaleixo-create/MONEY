@@ -1,0 +1,49 @@
+{
+  "WIN": {
+    "status": "APROVADO",
+    "gate_passed": true,
+    "final_params": {
+      "pullback_legs_target": 3,
+      "expiracao_barras": 3,
+      "profundidade_max_pct": 0.66,
+      "min_pullback_bars": 5,
+      "max_pullback_bars": 25,
+      "stop_mode": "pa",
+      "target_rr": 3.0,
+      "trail_trigger_mult": 1.0,
+      "macro_filter_enabled": true,
+      "macro_gate_enabled": false
+    },
+    "best_result": {
+      "profit_factor": 5.09,
+      "win_rate": 0.526,
+      "total_trades": 19,
+      "equity_final": 590.0,
+      "max_drawdown": 0.0
+    },
+    "top5_results": [
+      {"pf": 5.09, "wr": 0.526, "trades": 19, "eq": 590, "stop": "estrutural", "rr": 3.0, "trail": 1.0},
+      {"pf": 4.91, "wr": 0.421, "trades": 19, "eq": 474, "stop": "pa", "rr": 3.0, "trail": 1.0},
+      {"pf": 4.84, "wr": 0.526, "trades": 19, "eq": 556, "stop": "estrutural", "rr": 2.5, "trail": 1.0},
+      {"pf": 4.79, "wr": 0.526, "trades": 19, "eq": 514, "stop": "pa", "rr": 2.5, "trail": 1.5},
+      {"pf": 4.69, "wr": 0.722, "trades": 18, "eq": 422, "stop": "pa", "rr": 1.5, "trail": 1.5}
+    ],
+    "calibration_time_s": 617,
+    "total_combinations_tested": 468,
+    "note": "Equity em R$ para 1 mini. Para 10 minis: R$ 5.900 em 6 meses."
+  },
+  "WDO": {
+    "status": "REPROVADO",
+    "gate_passed": false,
+    "best_result": {
+      "profit_factor": 1.20,
+      "win_rate": null,
+      "total_trades": null,
+      "equity_final": null,
+      "max_drawdown": null
+    },
+    "note": "Melhor PF=1.20 na Fase 2, não atingiu Gate (PF>=1.30). SM6 não é adequada para WDO no período IS testado.",
+    "calibration_time_s": 600,
+    "total_combinations_tested": 468
+  }
+}

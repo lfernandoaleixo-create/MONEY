@@ -1,0 +1,1 @@
+{"asset": "WDO", "lot_size": 8, "trades": 29, "win_rate": 51.7, "profit_factor": 1.54, "pnl_total_reais": 6971.34, "max_drawdown_reais": 5040.0, "max_drawdown_pct": 25.2, "retorno_dd": 1.38, "aprovada_gate": true, "params": {"tamanho_min_mult": 0.8, "body_ratio_min": 0.3, "stop_meia_barra_mult": 0.6, "min_payoff_ratio": 1.5, "time_stop_bars": 12, "max_daily_trades": 3}}

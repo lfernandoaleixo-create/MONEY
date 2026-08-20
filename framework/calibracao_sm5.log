@@ -1,0 +1,125 @@
+nohup: ignoring input
+======================================================================
+  CALIBRAÇÃO SM5 — SEGUNDA BARRA
+  Início: 2026-07-31 02:10:08
+======================================================================
+
+══════════════════════════════════════════════════════════════════════
+  CALIBRAÇÃO SM5 — WIN
+══════════════════════════════════════════════════════════════════════
+  Combinações totais: 1296
+  Parquet: /home/ubuntu/projeto_trading/framework/calibracao_dados/WIN_6MESES_REPRESENTATIVOS.parquet
+  Workers: 6
+
+  Tempo: 2858.1s (47.6 min)
+  Velocidade: 0.5 combos/s
+
+  Resultados com trades > 0: 1288
+  APROVADAS no Gate: 512
+
+  TOP 10 (por PF):
+    #1: PF=inf, Trades=2, WR=100.0%, PnL=R$202.50 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 200}
+    #2: PF=inf, Trades=2, WR=100.0%, PnL=R$202.50 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 200}
+    #3: PF=inf, Trades=2, WR=100.0%, PnL=R$219.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 200}
+    #4: PF=inf, Trades=2, WR=100.0%, PnL=R$219.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 200}
+    #5: PF=inf, Trades=2, WR=100.0%, PnL=R$202.50 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 200}
+    #6: PF=inf, Trades=2, WR=100.0%, PnL=R$202.50 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 200}
+    #7: PF=inf, Trades=2, WR=100.0%, PnL=R$219.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.5, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 200}
+    #8: PF=inf, Trades=2, WR=100.0%, PnL=R$219.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.5, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 200}
+    #9: PF=inf, Trades=2, WR=100.0%, PnL=R$202.50 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.5, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 200}
+    #10: PF=inf, Trades=2, WR=100.0%, PnL=R$202.50 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.5, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 200}
+
+  TOP 10 (por TRADES, PF > 1.0):
+    #1: Trades=38, PF=1.73, WR=55.3%, PnL=R$553.54 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 100}
+    #2: Trades=38, PF=1.73, WR=55.3%, PnL=R$553.54 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 150}
+    #3: Trades=38, PF=1.73, WR=55.3%, PnL=R$553.54 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 100}
+    #4: Trades=38, PF=1.73, WR=55.3%, PnL=R$553.54 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 150}
+    #5: Trades=38, PF=1.44, WR=55.3%, PnL=R$400.94 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 100}
+    #6: Trades=38, PF=1.44, WR=55.3%, PnL=R$400.94 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 150}
+    #7: Trades=38, PF=1.44, WR=55.3%, PnL=R$400.94 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 100}
+    #8: Trades=38, PF=1.44, WR=55.3%, PnL=R$400.94 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 1500, 'min_amplitude_absoluta': 150}
+    #9: Trades=37, PF=1.73, WR=56.8%, PnL=R$556.34 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.0, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 100}
+    #10: Trades=37, PF=1.73, WR=56.8%, PnL=R$556.34 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.0, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 150}
+
+══════════════════════════════════════════════════════════════════════
+  CALIBRAÇÃO SM5 — WDO
+══════════════════════════════════════════════════════════════════════
+  Combinações totais: 1296
+  Parquet: /home/ubuntu/projeto_trading/framework/calibracao_dados/WDO_6MESES_REPRESENTATIVOS.parquet
+  Workers: 6
+
+  Tempo: 2174.4s (36.2 min)
+  Velocidade: 0.6 combos/s
+
+  Resultados com trades > 0: 1296
+  APROVADAS no Gate: 49
+
+  TOP 10 (por PF):
+    #1: PF=inf, Trades=5, WR=100.0%, PnL=R$421.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4}
+    #2: PF=inf, Trades=5, WR=100.0%, PnL=R$421.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 6}
+    #3: PF=inf, Trades=5, WR=100.0%, PnL=R$776.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4}
+    #4: PF=inf, Trades=5, WR=100.0%, PnL=R$776.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 6}
+    #5: PF=inf, Trades=5, WR=100.0%, PnL=R$421.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4}
+    #6: PF=inf, Trades=5, WR=100.0%, PnL=R$421.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 6}
+    #7: PF=inf, Trades=5, WR=100.0%, PnL=R$776.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4}
+    #8: PF=inf, Trades=5, WR=100.0%, PnL=R$776.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 6}
+    #9: PF=inf, Trades=5, WR=100.0%, PnL=R$421.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.5, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4}
+    #10: PF=inf, Trades=5, WR=100.0%, PnL=R$421.33 ❌
+         {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.5, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 6}
+
+  TOP 10 (por TRADES, PF > 1.0):
+    #1: Trades=32, PF=1.14, WR=43.8%, PnL=R$266.55 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4}
+    #2: Trades=32, PF=1.14, WR=43.8%, PnL=R$266.55 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 6}
+    #3: Trades=31, PF=1.07, WR=45.2%, PnL=R$127.95 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4}
+    #4: Trades=31, PF=1.07, WR=45.2%, PnL=R$127.95 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 6}
+    #5: Trades=30, PF=1.13, WR=43.3%, PnL=R$254.02 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 50, 'min_amplitude_absoluta': 4}
+    #6: Trades=30, PF=1.13, WR=43.3%, PnL=R$254.02 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 50, 'min_amplitude_absoluta': 6}
+    #7: Trades=30, PF=1.13, WR=43.3%, PnL=R$254.02 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 60, 'min_amplitude_absoluta': 4}
+    #8: Trades=30, PF=1.13, WR=43.3%, PnL=R$254.02 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.4, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.2, 'max_amplitude_megabarra': 60, 'min_amplitude_absoluta': 6}
+    #9: Trades=30, PF=1.05, WR=40.0%, PnL=R$93.25 ❌
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 8}
+    #10: Trades=29, PF=1.54, WR=51.7%, PnL=R$871.42 ✅
+         {'tamanho_min_mult': 0.8, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.6, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 50, 'min_amplitude_absoluta': 4}
+
+
+======================================================================
+  RESULTADOS SALVOS: /home/ubuntu/projeto_trading/framework/calibracao_sm5_resultados.json
+  Fim: 2026-07-31 03:34:01
+======================================================================

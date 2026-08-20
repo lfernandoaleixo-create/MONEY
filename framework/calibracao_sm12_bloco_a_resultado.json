@@ -1,0 +1,684 @@
+{
+  "SM12_1_TFO_WIN": {
+    "total_approved": 324,
+    "best": {
+      "params": {
+        "spike_max_bar_index": 5,
+        "spike_body_pct": 0.5,
+        "spike_min_range_atr": 0.5,
+        "stop_atr_mult": 0.8,
+        "target_rr": 2.5,
+        "time_stop_bars": 20,
+        "spike_min_bars": 2,
+        "use_spike_midpoint_stop": true,
+        "trail_trigger_mult": 1.0,
+        "expiracao_barras": 2,
+        "time_start": "09:05:00",
+        "time_end": "10:30:00"
+      },
+      "trades": 21,
+      "pf": 1.7990990990990992,
+      "wr": 0.42857142857142855,
+      "equity": 443.5
+    },
+    "top_5": [
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.5,
+          "stop_atr_mult": 0.8,
+          "target_rr": 2.5,
+          "time_stop_bars": 20,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 21,
+        "pf": 1.7990990990990992,
+        "wr": 0.42857142857142855,
+        "equity": 443.5
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.5,
+          "stop_atr_mult": 1.0,
+          "target_rr": 2.5,
+          "time_stop_bars": 20,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 21,
+        "pf": 1.7990990990990992,
+        "wr": 0.42857142857142855,
+        "equity": 443.5
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.5,
+          "stop_atr_mult": 1.5,
+          "target_rr": 2.5,
+          "time_stop_bars": 20,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 21,
+        "pf": 1.7990990990990992,
+        "wr": 0.42857142857142855,
+        "equity": 443.5
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.6,
+          "stop_atr_mult": 0.8,
+          "target_rr": 2.5,
+          "time_stop_bars": 20,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 21,
+        "pf": 1.7990990990990992,
+        "wr": 0.42857142857142855,
+        "equity": 443.5
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.6,
+          "stop_atr_mult": 1.0,
+          "target_rr": 2.5,
+          "time_stop_bars": 20,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 21,
+        "pf": 1.7990990990990992,
+        "wr": 0.42857142857142855,
+        "equity": 443.5
+      }
+    ]
+  },
+  "SM12_1_TFO_WDO": {
+    "total_approved": 36,
+    "best": {
+      "params": {
+        "spike_max_bar_index": 5,
+        "spike_body_pct": 0.5,
+        "spike_min_range_atr": 0.5,
+        "stop_atr_mult": 0.8,
+        "target_rr": 1.5,
+        "time_stop_bars": 15,
+        "spike_min_bars": 2,
+        "use_spike_midpoint_stop": true,
+        "trail_trigger_mult": 1.0,
+        "expiracao_barras": 2,
+        "time_start": "09:05:00",
+        "time_end": "10:30:00"
+      },
+      "trades": 15,
+      "pf": 1.6636155606407321,
+      "wr": 0.4666666666666667,
+      "equity": 464.0000000000002
+    },
+    "top_5": [
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.5,
+          "stop_atr_mult": 0.8,
+          "target_rr": 1.5,
+          "time_stop_bars": 15,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 15,
+        "pf": 1.6636155606407321,
+        "wr": 0.4666666666666667,
+        "equity": 464.0000000000002
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.5,
+          "stop_atr_mult": 1.0,
+          "target_rr": 1.5,
+          "time_stop_bars": 15,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 15,
+        "pf": 1.6636155606407321,
+        "wr": 0.4666666666666667,
+        "equity": 464.0000000000002
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.5,
+          "stop_atr_mult": 1.5,
+          "target_rr": 1.5,
+          "time_stop_bars": 15,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 15,
+        "pf": 1.6636155606407321,
+        "wr": 0.4666666666666667,
+        "equity": 464.0000000000002
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.6,
+          "stop_atr_mult": 0.8,
+          "target_rr": 1.5,
+          "time_stop_bars": 15,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 15,
+        "pf": 1.6636155606407321,
+        "wr": 0.4666666666666667,
+        "equity": 464.0000000000002
+      },
+      {
+        "params": {
+          "spike_max_bar_index": 5,
+          "spike_body_pct": 0.5,
+          "spike_min_range_atr": 0.6,
+          "stop_atr_mult": 1.0,
+          "target_rr": 1.5,
+          "time_stop_bars": 15,
+          "spike_min_bars": 2,
+          "use_spike_midpoint_stop": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_start": "09:05:00",
+          "time_end": "10:30:00"
+        },
+        "trades": 15,
+        "pf": 1.6636155606407321,
+        "wr": 0.4666666666666667,
+        "equity": 464.0000000000002
+      }
+    ]
+  },
+  "SM12_3_SC_WIN": {
+    "total_approved": 70,
+    "best": {
+      "params": {
+        "spike_min_bars": 3,
+        "spike_body_pct": 0.45,
+        "spike_min_range_atr": 0.7,
+        "spike_same_dir_pct": 0.75,
+        "channel_min_bars": 6,
+        "pullback_max_depth_atr": 1.5,
+        "stop_atr_mult": 1.2,
+        "target_rr": 2.5,
+        "tight_ema_side_pct": 0.65,
+        "signal_min_body_pct": 0.3,
+        "signal_close_favor": true,
+        "use_measured_move": false,
+        "trail_trigger_mult": 1.0,
+        "time_stop_bars": 25,
+        "expiracao_barras": 2,
+        "veto_three_pushes": true,
+        "max_trades_per_channel": 2,
+        "time_start": "09:15:00",
+        "time_end": "16:30:00"
+      },
+      "trades": 24,
+      "pf": 2.5492610837438425,
+      "wr": 0.4166666666666667,
+      "equity": 629.0
+    },
+    "top_5": [
+      {
+        "params": {
+          "spike_min_bars": 3,
+          "spike_body_pct": 0.45,
+          "spike_min_range_atr": 0.7,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 6,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 24,
+        "pf": 2.5492610837438425,
+        "wr": 0.4166666666666667,
+        "equity": 629.0
+      },
+      {
+        "params": {
+          "spike_min_bars": 3,
+          "spike_body_pct": 0.45,
+          "spike_min_range_atr": 0.5,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 6,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 28,
+        "pf": 2.4679089026915113,
+        "wr": 0.42857142857142855,
+        "equity": 709.0
+      },
+      {
+        "params": {
+          "spike_min_bars": 3,
+          "spike_body_pct": 0.55,
+          "spike_min_range_atr": 0.7,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 6,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 22,
+        "pf": 2.36754507628294,
+        "wr": 0.4090909090909091,
+        "equity": 493.0
+      },
+      {
+        "params": {
+          "spike_min_bars": 3,
+          "spike_body_pct": 0.45,
+          "spike_min_range_atr": 0.7,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 6,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.0,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 23,
+        "pf": 2.364825581395349,
+        "wr": 0.391304347826087,
+        "equity": 469.5
+      },
+      {
+        "params": {
+          "spike_min_bars": 3,
+          "spike_body_pct": 0.55,
+          "spike_min_range_atr": 0.7,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 6,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.0,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 22,
+        "pf": 2.2203947368421053,
+        "wr": 0.36363636363636365,
+        "equity": 371.0
+      }
+    ]
+  },
+  "SM12_3_SC_WDO": {
+    "total_approved": 52,
+    "best": {
+      "params": {
+        "spike_min_bars": 2,
+        "spike_body_pct": 0.55,
+        "spike_min_range_atr": 0.5,
+        "spike_same_dir_pct": 0.75,
+        "channel_min_bars": 8,
+        "pullback_max_depth_atr": 1.5,
+        "stop_atr_mult": 1.2,
+        "target_rr": 2.5,
+        "tight_ema_side_pct": 0.65,
+        "signal_min_body_pct": 0.3,
+        "signal_close_favor": true,
+        "use_measured_move": false,
+        "trail_trigger_mult": 1.0,
+        "time_stop_bars": 25,
+        "expiracao_barras": 2,
+        "veto_three_pushes": true,
+        "max_trades_per_channel": 2,
+        "time_start": "09:15:00",
+        "time_end": "16:30:00"
+      },
+      "trades": 21,
+      "pf": 2.604244031830239,
+      "wr": 0.5238095238095238,
+      "equity": 1209.6
+    },
+    "top_5": [
+      {
+        "params": {
+          "spike_min_bars": 2,
+          "spike_body_pct": 0.55,
+          "spike_min_range_atr": 0.5,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 8,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 21,
+        "pf": 2.604244031830239,
+        "wr": 0.5238095238095238,
+        "equity": 1209.6
+      },
+      {
+        "params": {
+          "spike_min_bars": 2,
+          "spike_body_pct": 0.45,
+          "spike_min_range_atr": 0.5,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 8,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.0,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 23,
+        "pf": 2.4065998821449615,
+        "wr": 0.4782608695652174,
+        "equity": 954.8000000000003
+      },
+      {
+        "params": {
+          "spike_min_bars": 2,
+          "spike_body_pct": 0.45,
+          "spike_min_range_atr": 0.5,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 8,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 23,
+        "pf": 2.315556590591523,
+        "wr": 0.4782608695652174,
+        "equity": 1129.8
+      },
+      {
+        "params": {
+          "spike_min_bars": 2,
+          "spike_body_pct": 0.55,
+          "spike_min_range_atr": 0.5,
+          "spike_same_dir_pct": 0.75,
+          "channel_min_bars": 8,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.0,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 21,
+        "pf": 2.106896551724138,
+        "wr": 0.5238095238095238,
+        "equity": 834.6000000000001
+      },
+      {
+        "params": {
+          "spike_min_bars": 2,
+          "spike_body_pct": 0.55,
+          "spike_min_range_atr": 0.7,
+          "spike_same_dir_pct": 0.65,
+          "channel_min_bars": 8,
+          "pullback_max_depth_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "tight_ema_side_pct": 0.65,
+          "signal_min_body_pct": 0.3,
+          "signal_close_favor": true,
+          "use_measured_move": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 25,
+          "expiracao_barras": 2,
+          "veto_three_pushes": true,
+          "max_trades_per_channel": 2,
+          "time_start": "09:15:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 21,
+        "pf": 2.05117899249732,
+        "wr": 0.47619047619047616,
+        "equity": 784.6000000000001
+      }
+    ]
+  },
+  "SM12_6_RO_WIN": {
+    "total_approved": 3,
+    "best": {
+      "params": {
+        "channel_min_bars": 10,
+        "channel_ema_side_pct": 0.55,
+        "max_bars_for_signal": 5,
+        "stop_atr_mult": 1.2,
+        "target_rr": 2.5,
+        "time_stop_bars": 20,
+        "tl_break_ema_cross": true,
+        "max_bars_for_tl_break": 20,
+        "signal_min_body_pct": 0.3,
+        "use_origin_target": true,
+        "trail_trigger_mult": 1.0,
+        "expiracao_barras": 3,
+        "time_start": "09:30:00",
+        "time_end": "16:30:00"
+      },
+      "trades": 136,
+      "pf": 1.3505715841045183,
+      "wr": 0.3014705882352941,
+      "equity": 966.0
+    },
+    "top_5": [
+      {
+        "params": {
+          "channel_min_bars": 10,
+          "channel_ema_side_pct": 0.55,
+          "max_bars_for_signal": 5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "time_stop_bars": 20,
+          "tl_break_ema_cross": true,
+          "max_bars_for_tl_break": 20,
+          "signal_min_body_pct": 0.3,
+          "use_origin_target": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 3,
+          "time_start": "09:30:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 136,
+        "pf": 1.3505715841045183,
+        "wr": 0.3014705882352941,
+        "equity": 966.0
+      },
+      {
+        "params": {
+          "channel_min_bars": 15,
+          "channel_ema_side_pct": 0.65,
+          "max_bars_for_signal": 5,
+          "stop_atr_mult": 0.8,
+          "target_rr": 2.5,
+          "time_stop_bars": 30,
+          "tl_break_ema_cross": true,
+          "max_bars_for_tl_break": 20,
+          "signal_min_body_pct": 0.3,
+          "use_origin_target": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 3,
+          "time_start": "09:30:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 142,
+        "pf": 1.3058275058275057,
+        "wr": 0.28169014084507044,
+        "equity": 656.0
+      },
+      {
+        "params": {
+          "channel_min_bars": 10,
+          "channel_ema_side_pct": 0.55,
+          "max_bars_for_signal": 5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 3.0,
+          "time_stop_bars": 20,
+          "tl_break_ema_cross": true,
+          "max_bars_for_tl_break": 20,
+          "signal_min_body_pct": 0.3,
+          "use_origin_target": true,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 3,
+          "time_start": "09:30:00",
+          "time_end": "16:30:00"
+        },
+        "trades": 136,
+        "pf": 1.3057671381936888,
+        "wr": 0.29411764705882354,
+        "equity": 843.0
+      }
+    ]
+  },
+  "SM12_6_RO_WDO": {
+    "total_approved": 0,
+    "best": null,
+    "top_5": []
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "SM1 WIN": [
+    {
+      "month": "Mar/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jul/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Nov/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Fev/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jun/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Out/2024",
+      "trades": 4,
+      "pnl": 288.57,
+      "wr": 50.0,
+      "max_dd": 87.65
+    }
+  ],
+  "SM1 WDO": [
+    {
+      "month": "Mar/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jul/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Nov/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Fev/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jun/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Out/2024",
+      "trades": 5,
+      "pnl": -208.48,
+      "wr": 20.0,
+      "max_dd": 1051.15
+    }
+  ],
+  "SM2 WIN": [
+    {
+      "month": "Mar/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jul/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Nov/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Fev/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jun/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Out/2024",
+      "trades": 2,
+      "pnl": -143.33,
+      "wr": 50.0,
+      "max_dd": 515.0
+    }
+  ],
+  "SM2 WDO": [
+    {
+      "month": "Mar/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jul/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Nov/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Fev/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jun/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Out/2024",
+      "trades": 2,
+      "pnl": 318.67,
+      "wr": 50.0,
+      "max_dd": 724.0
+    }
+  ],
+  "SM3 WDO": [
+    {
+      "month": "Mar/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jul/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Nov/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Fev/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jun/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Out/2024",
+      "trades": 0,
+      "pnl": 0.0,
+      "wr": 0.0,
+      "max_dd": 0.0
+    }
+  ],
+  "SM5 WIN": [
+    {
+      "month": "Mar/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jul/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Nov/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Fev/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jun/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Out/2024",
+      "trades": 9,
+      "pnl": 732.27,
+      "wr": 55.6,
+      "max_dd": 700.0
+    }
+  ],
+  "SM5 WDO": [
+    {
+      "month": "Mar/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jul/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Nov/2023",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Fev/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Jun/2024",
+      "trades": 0,
+      "pnl": 0,
+      "wr": 0,
+      "max_dd": 0
+    },
+    {
+      "month": "Out/2024",
+      "trades": 6,
+      "pnl": -1363.2,
+      "wr": 16.7,
+      "max_dd": 3064.0
+    }
+  ]
+}

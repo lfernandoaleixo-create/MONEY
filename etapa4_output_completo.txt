@@ -1,0 +1,1011 @@
+======================================================================
+ETAPA 4 — VALIDAÇÃO DO POSITION MANAGER (PM)
+======================================================================
+
+Instâncias WIN: 12
+Instâncias WDO: 9
+Total: 21
+
+======================================================================
+EXECUTANDO SIMULAÇÃO COM PM ATIVO...
+======================================================================
+[DualRunner] Dados WIN: /home/ubuntu/projeto_trading/dados/m5/WIN_6MESES_REPRESENTATIVOS.parquet (13824 barras)
+[DualRunner] Dados WDO: /home/ubuntu/projeto_trading/dados/m5/WDO_6MESES_REPRESENTATIVOS.parquet (13824 barras)
+[DualRunner] Estratégias WIN: 12
+[DualRunner] Estratégias WDO: 9
+[DualRunner] Total instâncias: 21
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM1_2_CLASSICA_TREND_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM2_1_TDB_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM8_1_RANGE_FADER_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [DualRunner] Dia 20: 2024-05-29 00:00:00 | Equity: R$ 7,734.36 | Trades: 94
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM8_1_RANGE_FADER_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_4_DL_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM5_1_SEGUNDA_BARRA_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM8_1_RANGE_FADER_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM1_1_CLASSICA_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM1_1_CLASSICA_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM1_2_CLASSICA_TREND_WDO — Instância já posicionada
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM5_1_SEGUNDA_BARRA_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM1_1_CLASSICA_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_4_DL_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [DualRunner] Dia 40: 2024-08-27 00:00:00 | Equity: R$ 23,277.52 | Trades: 219
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM5_2_SEGUNDA_BARRA_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM1_2_CLASSICA_TREND_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [DualRunner] Dia 60: 2024-10-23 00:00:00 | Equity: R$ 29,882.94 | Trades: 343
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM1_2_CLASSICA_TREND_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM2_1_TDB_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_4_DL_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_4_DL_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM1_1_CLASSICA_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM1_2_CLASSICA_TREND_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [DualRunner] Dia 80: 2024-12-19 00:00:00 | Equity: R$ 56,651.46 | Trades: 465
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM5_2_SEGUNDA_BARRA_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_4_DL_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM2_1_TDB_TREND_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM2_1_TDB_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [DualRunner] Dia 100: 2025-02-21 00:00:00 | Equity: R$ 69,397.25 | Trades: 602
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_3_SC_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_4_DL_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM8_1_RANGE_FADER_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_4_DL_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM1_2_CLASSICA_TREND_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM11_1_WEDGE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM2_1_TDB_TREND_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [DualRunner] Dia 120: 2025-07-21 00:00:00 | Equity: R$ 77,564.99 | Trades: 712
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM3_2_MOMENTUM_VOLTADINHA_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM5_1_SEGUNDA_BARRA_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_3_SC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_1_TFO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM10_1_MTR_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_3_SC_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM12_4_DL_WDO — Limite de posições WDO atingido (1)
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_2_MC_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM6_1_PULLBACK_TREND_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_2_BREAKOUT_MODE_WDO — Instância já tem ordens pendentes no mercado
+  [PM] REJEITADA: SM9_1_BREAKOUT_MODE_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM7_1_MOMENTUM_BREAKOUT_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Perdeu precedência para outra instância
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+  [PM] REJEITADA: SM12_6_RO_WIN — Limite de posições WIN atingido (1)
+
+======================================================================
+ANÁLISE DAS DECISÕES DO PM
+======================================================================
+
+Total de decisões: 1946
+  Aprovadas: 1030 (52.9%)
+  Rejeitadas: 916 (47.1%)
+
+--- MOTIVOS DE REJEIÇÃO ---
+  [332x] Limite de posições WIN atingido (1)
+  [310x] Instância já tem ordens pendentes no mercado
+  [246x] Perdeu precedência para outra instância
+  [ 27x] Limite de posições WDO atingido (1)
+  [  1x] Instância já posicionada
+
+--- EXPOSIÇÃO MÁXIMA OBSERVADA ---
+  WIN: 1 (limite: 1)
+  WDO: 1 (limite: 1)
+  Total: 2 (limite: 2)
+
+--- VIOLAÇÕES DE EXPOSIÇÃO ---
+  ✅ ZERO VIOLAÇÕES — PM funcionando corretamente!
+
+--- DECISÕES POR INSTÂNCIA ---
+  Instância                       Aprovadas Rejeitadas   Taxa Aprov
+  ------------------------------ ---------- ---------- ------------
+  SM10_1_MTR_WIN                         55         35       61.1%
+  SM11_1_WEDGE_WIN                       85         57       59.9%
+  SM12_1_TFO_WDO                          5         13       27.8%
+  SM12_1_TFO_WIN                          6         21       22.2%
+  SM12_2_MC_WIN                         128         68       65.3%
+  SM12_3_SC_WDO                          32          3       91.4%
+  SM12_3_SC_WIN                          19         14       57.6%
+  SM12_4_DL_WDO                          66          8       89.2%
+  SM12_6_RO_WIN                         193        125       60.7%
+  SM1_1_CLASSICA_TREND_WIN               49          4       92.5%
+  SM1_2_CLASSICA_TREND_WDO               38          6       86.4%
+  SM2_1_TDB_TREND_WIN                    12          5       70.6%
+  SM2_2_TDB_TREND_WDO                    14          0      100.0%
+  SM3_2_MOMENTUM_VOLTADINHA_WDO          14          1       93.3%
+  SM5_1_SEGUNDA_BARRA_WIN                35          3       92.1%
+  SM5_2_SEGUNDA_BARRA_WDO                27          2       93.1%
+  SM6_1_PULLBACK_TREND_WIN               57         21       73.1%
+  SM7_1_MOMENTUM_BREAKOUT_WIN            21          9       70.0%
+  SM8_1_RANGE_FADER_WDO                  61          4       93.8%
+  SM9_1_BREAKOUT_MODE_WIN                51        271       15.8%
+  SM9_2_BREAKOUT_MODE_WDO                62        246       20.1%
+
+--- REDUÇÕES POR CORRELAÇÃO WIN×WDO ---
+  Total de reduções aplicadas: 36
+    2024-05-07 00:00:00 | SM1_1_CLASSICA_TREND_WIN | qty 10 → 5
+    2024-05-07 00:00:00 | SM5_2_SEGUNDA_BARRA_WDO | qty 8 → 4
+    2024-05-14 00:00:00 | SM9_1_BREAKOUT_MODE_WIN | qty 10 → 5
+    2024-05-14 00:00:00 | SM9_2_BREAKOUT_MODE_WDO | qty 10 → 5
+    2024-08-01 00:00:00 | SM12_2_MC_WIN | qty 10 → 5
+    2024-08-01 00:00:00 | SM9_2_BREAKOUT_MODE_WDO | qty 10 → 5
+    2024-08-05 00:00:00 | SM11_1_WEDGE_WIN | qty 10 → 5
+    2024-08-05 00:00:00 | SM12_3_SC_WDO | qty 10 → 5
+    2024-08-06 00:00:00 | SM1_1_CLASSICA_TREND_WIN | qty 10 → 5
+    2024-08-06 00:00:00 | SM5_2_SEGUNDA_BARRA_WDO | qty 8 → 4
+
+--- RESULTADO FINANCEIRO COM PM ---
+  Total trades: 771
+  PnL total: R$ 88,028.56
+
+✅ Log completo salvo em: /home/ubuntu/projeto_trading/etapa4_pm_resultado.json
+
+======================================================================
+✅ ETAPA 4 — APROVADA
+   Nenhuma violação de limite de exposição registrada no log.
+   O Position Manager está funcionando corretamente.
+======================================================================

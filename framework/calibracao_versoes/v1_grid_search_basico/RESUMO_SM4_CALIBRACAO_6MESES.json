@@ -1,0 +1,26 @@
+[
+  {
+    "instance_id": "SM4_1_PEDALA_RANGE_WIN",
+    "instance_name": "Pedala_Range_WIN",
+    "gate_status": "ERROR",
+    "error": "Nenhum resultado v\u00e1lido"
+  },
+  {
+    "instance_id": "SM4_2_PEDALA_RANGE_WDO",
+    "instance_name": "Pedala_Range_WDO",
+    "gate_status": "ERROR",
+    "error": "Nenhum resultado v\u00e1lido"
+  },
+  {
+    "instance_id": "SM4_3_PEDALA_ABSORCAO_WIN",
+    "instance_name": "Pedala_Absorcao_WIN",
+    "gate_status": "ERROR",
+    "error": "Nenhum resultado v\u00e1lido"
+  },
+  {
+    "instance_id": "SM4_4_PEDALA_ABSORCAO_WDO",
+    "instance_name": "Pedala_Absorcao_WDO",
+    "gate_status": "ERROR",
+    "error": "Nenhum resultado v\u00e1lido"
+  }
+]

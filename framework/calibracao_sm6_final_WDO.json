@@ -1,0 +1,372 @@
+{
+  "asset": "WDO",
+  "gate": {
+    "pf": 1.3,
+    "min_trades": 25
+  },
+  "approved_count": 10,
+  "top_10": [
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.8268406223202254,
+      "trades": 96,
+      "win_rate": 0.23958333333333334,
+      "net_profit": -565.4000000000019,
+      "max_dd": 1814.2000000000007
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.8230284857571215,
+      "trades": 98,
+      "win_rate": 0.23469387755102042,
+      "net_profit": -590.2000000000021,
+      "max_dd": 1791.6000000000006
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 3.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7714966693149178,
+      "trades": 97,
+      "win_rate": 0.23711340206185566,
+      "net_profit": -747.8000000000031,
+      "max_dd": 1754.2000000000003
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 3.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7688487314504546,
+      "trades": 99,
+      "win_rate": 0.23232323232323232,
+      "net_profit": -772.6000000000033,
+      "max_dd": 1731.6000000000004
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.65,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7180205415499533,
+      "trades": 90,
+      "win_rate": 0.2222222222222222,
+      "net_profit": -906.0000000000028,
+      "max_dd": 1837.0000000000007
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.65,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.716461557207262,
+      "trades": 92,
+      "win_rate": 0.21739130434782608,
+      "net_profit": -930.800000000003,
+      "max_dd": 1814.4000000000008
+    },
+    {
+      "params": {
+        "min_trend_bars": 8,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7160206288471136,
+      "trades": 72,
+      "win_rate": 0.2222222222222222,
+      "net_profit": -682.8000000000003,
+      "max_dd": 1288.3999999999999
+    },
+    {
+      "params": {
+        "min_trend_bars": 3,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7153802726026292,
+      "trades": 134,
+      "win_rate": 0.22388059701492538,
+      "net_profit": -1411.6000000000063,
+      "max_dd": 1950.0000000000011
+    },
+    {
+      "params": {
+        "min_trend_bars": 3,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.65,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7062149489749011,
+      "trades": 118,
+      "win_rate": 0.22033898305084745,
+      "net_profit": -1278.2000000000053,
+      "max_dd": 1855.8000000000006
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 2.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7004279600570613,
+      "trades": 100,
+      "win_rate": 0.25,
+      "net_profit": -1050.0000000000045,
+      "max_dd": 1866.600000000001
+    }
+  ],
+  "top_50": [
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.8268406223202254,
+      "trades": 96,
+      "win_rate": 0.23958333333333334,
+      "net_profit": -565.4000000000019,
+      "max_dd": 1814.2000000000007
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.8230284857571215,
+      "trades": 98,
+      "win_rate": 0.23469387755102042,
+      "net_profit": -590.2000000000021,
+      "max_dd": 1791.6000000000006
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 3.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7714966693149178,
+      "trades": 97,
+      "win_rate": 0.23711340206185566,
+      "net_profit": -747.8000000000031,
+      "max_dd": 1754.2000000000003
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 3.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7688487314504546,
+      "trades": 99,
+      "win_rate": 0.23232323232323232,
+      "net_profit": -772.6000000000033,
+      "max_dd": 1731.6000000000004
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.65,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7180205415499533,
+      "trades": 90,
+      "win_rate": 0.2222222222222222,
+      "net_profit": -906.0000000000028,
+      "max_dd": 1837.0000000000007
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.65,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.716461557207262,
+      "trades": 92,
+      "win_rate": 0.21739130434782608,
+      "net_profit": -930.800000000003,
+      "max_dd": 1814.4000000000008
+    },
+    {
+      "params": {
+        "min_trend_bars": 8,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 2,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7160206288471136,
+      "trades": 72,
+      "win_rate": 0.2222222222222222,
+      "net_profit": -682.8000000000003,
+      "max_dd": 1288.3999999999999
+    },
+    {
+      "params": {
+        "min_trend_bars": 3,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7153802726026292,
+      "trades": 134,
+      "win_rate": 0.22388059701492538,
+      "net_profit": -1411.6000000000063,
+      "max_dd": 1950.0000000000011
+    },
+    {
+      "params": {
+        "min_trend_bars": 3,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.65,
+        "target_rr": 4.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7062149489749011,
+      "trades": 118,
+      "win_rate": 0.22033898305084745,
+      "net_profit": -1278.2000000000053,
+      "max_dd": 1855.8000000000006
+    },
+    {
+      "params": {
+        "min_trend_bars": 5,
+        "ema20_proximity_atr": 0.6,
+        "pullback_legs_target": 1,
+        "min_pullback_bars": 4,
+        "profundidade_max_pct": 0.85,
+        "target_rr": 2.0,
+        "stop_mode": "pa",
+        "trail_trigger_mult": 1.0
+      },
+      "asset": "WDO",
+      "pf": 0.7004279600570613,
+      "trades": 100,
+      "win_rate": 0.25,
+      "net_profit": -1050.0000000000045,
+      "max_dd": 1866.600000000001
+    }
+  ]
+}

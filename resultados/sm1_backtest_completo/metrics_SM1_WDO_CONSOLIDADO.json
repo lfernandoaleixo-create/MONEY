@@ -1,0 +1,45 @@
+{
+  "instance_id": "SM1_WDO_CONSOLIDADO",
+  "asset": "",
+  "period_start": "2023-07-05",
+  "period_end": "2026-06-30",
+  "metrics": {
+    "total_trades": 238,
+    "total_wins": 86,
+    "total_losses": 152,
+    "win_rate": 0.3613,
+    "expectancy": 7.02,
+    "profit_factor": 1.4893,
+    "max_drawdown_abs": 366.41,
+    "max_drawdown_pct": 0.36,
+    "sharpe_ratio": 1.7428,
+    "kelly_fraction": 0.1187,
+    "payoff_ratio": 2.6322,
+    "avg_win": 59.13,
+    "avg_loss": 22.46,
+    "net_pnl": 1670.54,
+    "equity_final": 1670.54,
+    "equity_peak": 1722.35,
+    "max_consecutive_wins": 5,
+    "max_consecutive_losses": 8,
+    "avg_bars_held": 4.0,
+    "trading_days": 238
+  },
+  "monte_carlo": {
+    "n_simulations": 10000,
+    "drawdown_95": 752.42,
+    "drawdown_99": 922.78,
+    "drawdown_median": 472.28,
+    "equity_95_low": 1670.54,
+    "equity_95_high": 1670.54,
+    "ruin_probability": 0.0
+  },
+  "walk_forward": {
+    "in_sample_pf": 1.2057,
+    "out_sample_pf": 1.7583,
+    "degradation_pct": -45.83,
+    "is_valid": true,
+    "in_sample_trades": 111,
+    "out_sample_trades": 127
+  }
+}

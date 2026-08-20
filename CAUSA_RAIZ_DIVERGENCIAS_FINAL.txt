@@ -1,0 +1,57 @@
+CAUSA RAIZ DAS DIVERGÊNCIAS — DESCOBERTA FINAL
+=================================================
+
+PROBLEMA: O DualAssetRunner (backtest contínuo) produz 791 trades vs 948 oficiais.
+
+CAUSA RAIZ IDENTIFICADA:
+O relatório oficial foi gerado com simulações MÊS A MÊS (scripts sim_sm12_mensal.py,
+simulacao_onda4_final.py, simulacao_onda2_final.py, etc.) que RESETAM a instância
+a cada mês (criam nova instância). Isso causa:
+1. Warmup é resetado (indicadores ATR/EMA precisam de N barras para aquecer)
+2. Estado de canais/spikes é perdido entre meses
+3. Resultado: MENOS trades no mês a mês vs backtest contínuo para SM12.6/SM12.2
+
+PARA SM12 (TODAS AS 7 INSTÂNCIAS):
+A simulação oficial usou max_daily_trades=3 para TODAS as SM12.
+A factory do Cérebro usava max_daily_trades=2 (erro!).
+
+VERIFICAÇÃO EXATA (mês a mês com max_daily=3):
+- SM12.1 TFO WIN: 21 trades = 21 oficial ✓
+- SM12.1 TFO WDO: 15 trades = 15 oficial ✓
+- SM12.3 SC WIN: 22 trades = 22 oficial ✓
+- SM12.3 SC WDO: 18 trades = 18 oficial ✓
+- SM12.6 RO WIN: 146 trades = 146 oficial ✓
+- SM12.2 MC WIN: 176 trades = 176 oficial ✓
+- SM12.4 DL WDO: 67 trades = 67 oficial ✓
+
+TODAS AS 7 INSTÂNCIAS SM12 BATEM EXATAMENTE!
+O problema era APENAS max_daily_trades=2 na factory (deveria ser 3).
+
+DECISÃO PARA O CÉREBRO:
+O Cérebro roda backtest CONTÍNUO (não mês a mês). Isso significa que:
+- SM12.6 RO WIN: 158 trades (contínuo) vs 146 (mês a mês) — 12 trades a mais
+- SM12.2 MC WIN: 193 trades (contínuo) vs 176 (mês a mês) — 17 trades a mais
+- SM12.4 DL WDO: 74 trades (contínuo) vs 67 (mês a mês) — 7 trades a mais
+
+Esses trades extras são LEGÍTIMOS (vêm do warmup que não é resetado).
+O Cérebro terá mais trades que o relatório oficial, mas isso é CORRETO
+porque na operação real não resetamos a estratégia todo mês.
+
+CORREÇÃO NECESSÁRIA NA FACTORY:
+- SM12.1 TFO WIN/WDO: max_daily_trades = 3 (era 2)
+- SM12.3 SC WIN/WDO: max_daily_trades = 3 (já era 3? verificar)
+- SM12.6 RO WIN: max_daily_trades = 3 (era 2)
+- SM12.2 MC WIN: max_daily_trades = 3 (era 2)
+- SM12.4 DL WDO: max_daily_trades = 3 (era 2)
+
+PARA ONDAS 1-4 (SM1-SM11):
+Preciso verificar se o mesmo problema existe — as simulações oficiais
+(simulacao_onda2_final.py, simulacao_onda4_final.py) também rodaram mês a mês.
+Preciso verificar os max_daily_trades usados nessas simulações.
+
+PRÓXIMOS PASSOS:
+1. Corrigir max_daily_trades na factory para SM12 (todas = 3)
+2. Verificar e corrigir SM1-SM11 (ondas 1-4)
+3. Aceitar que o backtest contínuo terá MAIS trades que o mês a mês
+4. O relatório oficial é a referência para a simulação mês a mês
+5. O Cérebro (contínuo) terá resultado ligeiramente melhor (mais trades do warmup)

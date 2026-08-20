@@ -1,0 +1,356 @@
+{
+  "SM1 Trend WIN": {
+    "total_trades": 35,
+    "total_pnl_reais": 1337.99,
+    "retorno_pct": 6.69,
+    "win_rate": 20.0,
+    "max_drawdown_reais": 207.38,
+    "max_drawdown_pct": 1.0,
+    "saldo_final": 21337.99,
+    "monthly": {
+      "2024-05": {
+        "trades": 5,
+        "wins": 0,
+        "losses": 5,
+        "pnl_reais": -37.5,
+        "maior_gain": 0.0,
+        "maior_loss": -7.5
+      },
+      "2024-08": {
+        "trades": 7,
+        "wins": 0,
+        "losses": 7,
+        "pnl_reais": -162.0,
+        "maior_gain": 0.0,
+        "maior_loss": -117.0
+      },
+      "2024-10": {
+        "trades": 4,
+        "wins": 1,
+        "losses": 3,
+        "pnl_reais": 190.61,
+        "maior_gain": 213.11,
+        "maior_loss": -7.5
+      },
+      "2024-12": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "pnl_reais": -53.35,
+        "maior_gain": 29.54,
+        "maior_loss": -78.0
+      },
+      "2025-02": {
+        "trades": 8,
+        "wins": 3,
+        "losses": 5,
+        "pnl_reais": 1063.0,
+        "maior_gain": 529.17,
+        "maior_loss": -60.0
+      },
+      "2025-07": {
+        "trades": 8,
+        "wins": 2,
+        "losses": 6,
+        "pnl_reais": 337.23,
+        "maior_gain": 274.05,
+        "maior_loss": -139.5
+      }
+    }
+  },
+  "SM1 Trend WDO": {
+    "total_trades": 29,
+    "total_pnl_reais": 4074.77,
+    "retorno_pct": 20.37,
+    "win_rate": 24.1,
+    "max_drawdown_reais": 627.21,
+    "max_drawdown_pct": 3.1,
+    "saldo_final": 24074.77,
+    "monthly": {
+      "2024-05": {
+        "trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl_reais": -37.0,
+        "maior_gain": 0.0,
+        "maior_loss": -37.0
+      },
+      "2024-08": {
+        "trades": 8,
+        "wins": 2,
+        "losses": 6,
+        "pnl_reais": 67.79,
+        "maior_gain": 263.0,
+        "maior_loss": -194.5
+      },
+      "2024-10": {
+        "trades": 5,
+        "wins": 0,
+        "losses": 5,
+        "pnl_reais": -395.0,
+        "maior_gain": 0.0,
+        "maior_loss": -247.0
+      },
+      "2024-12": {
+        "trades": 6,
+        "wins": 3,
+        "losses": 3,
+        "pnl_reais": 2671.98,
+        "maior_gain": 1084.62,
+        "maior_loss": -247.0
+      },
+      "2025-02": {
+        "trades": 5,
+        "wins": 2,
+        "losses": 3,
+        "pnl_reais": 1915.0,
+        "maior_gain": 1063.0,
+        "maior_loss": -37.0
+      },
+      "2025-07": {
+        "trades": 4,
+        "wins": 0,
+        "losses": 4,
+        "pnl_reais": -148.0,
+        "maior_gain": 0.0,
+        "maior_loss": -37.0
+      }
+    }
+  },
+  "SM2 Trend WIN": {
+    "total_trades": 12,
+    "total_pnl_reais": 1712.92,
+    "retorno_pct": 8.56,
+    "win_rate": 75.0,
+    "max_drawdown_reais": 682.5,
+    "max_drawdown_pct": 3.2,
+    "saldo_final": 21712.92,
+    "monthly": {
+      "2024-05": {
+        "trades": 1,
+        "wins": 1,
+        "losses": 0,
+        "pnl_reais": 280.83,
+        "maior_gain": 280.83,
+        "maior_loss": 0.0
+      },
+      "2024-08": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "pnl_reais": 680.0,
+        "maior_gain": 442.5,
+        "maior_loss": 0.0
+      },
+      "2024-10": {
+        "trades": 3,
+        "wins": 2,
+        "losses": 1,
+        "pnl_reais": 466.67,
+        "maior_gain": 510.83,
+        "maior_loss": -230.0
+      },
+      "2024-12": {
+        "trades": 1,
+        "wins": 1,
+        "losses": 0,
+        "pnl_reais": 137.5,
+        "maior_gain": 137.5,
+        "maior_loss": 0.0
+      },
+      "2025-02": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "pnl_reais": -395.0,
+        "maior_gain": 287.5,
+        "maior_loss": -405.0
+      },
+      "2025-07": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "pnl_reais": 542.92,
+        "maior_gain": 370.42,
+        "maior_loss": 0.0
+      }
+    }
+  },
+  "SM2 Trend WDO": {
+    "total_trades": 11,
+    "total_pnl_reais": 2021.33,
+    "retorno_pct": 10.11,
+    "win_rate": 45.5,
+    "max_drawdown_reais": 1593.5,
+    "max_drawdown_pct": 8.0,
+    "saldo_final": 22021.33,
+    "monthly": {
+      "2024-05": {
+        "trades": 2,
+        "wins": 0,
+        "losses": 2,
+        "pnl_reais": -954.0,
+        "maior_gain": 0.0,
+        "maior_loss": -544.5
+      },
+      "2024-08": {
+        "trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl_reais": -639.5,
+        "maior_gain": 0.0,
+        "maior_loss": -639.5
+      },
+      "2024-10": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "pnl_reais": 834.33,
+        "maior_gain": 521.33,
+        "maior_loss": 0.0
+      },
+      "2024-12": {
+        "trades": 4,
+        "wins": 2,
+        "losses": 2,
+        "pnl_reais": 3044.5,
+        "maior_gain": 3896.33,
+        "maior_loss": -744.5
+      },
+      "2025-02": {
+        "trades": 1,
+        "wins": 1,
+        "losses": 0,
+        "pnl_reais": 463.0,
+        "maior_gain": 463.0,
+        "maior_loss": 0.0
+      },
+      "2025-07": {
+        "trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "pnl_reais": -727.0,
+        "maior_gain": 0.0,
+        "maior_loss": -727.0
+      }
+    }
+  },
+  "SM3 Voltadinha WIN": {
+    "total_trades": 125,
+    "total_pnl_reais": -1502.5,
+    "retorno_pct": -7.51,
+    "win_rate": 26.4,
+    "max_drawdown_reais": 3787.5,
+    "max_drawdown_pct": 17.4,
+    "saldo_final": 18497.5,
+    "monthly": {
+      "2024-05": {
+        "trades": 19,
+        "wins": 7,
+        "losses": 12,
+        "pnl_reais": 887.5,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      },
+      "2024-08": {
+        "trades": 22,
+        "wins": 7,
+        "losses": 15,
+        "pnl_reais": 205.0,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      },
+      "2024-10": {
+        "trades": 23,
+        "wins": 4,
+        "losses": 19,
+        "pnl_reais": -982.5,
+        "maior_gain": 292.5,
+        "maior_loss": -167.5
+      },
+      "2024-12": {
+        "trades": 19,
+        "wins": 6,
+        "losses": 13,
+        "pnl_reais": -107.5,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      },
+      "2025-02": {
+        "trades": 19,
+        "wins": 3,
+        "losses": 16,
+        "pnl_reais": -1272.5,
+        "maior_gain": 292.5,
+        "maior_loss": -167.5
+      },
+      "2025-07": {
+        "trades": 23,
+        "wins": 6,
+        "losses": 17,
+        "pnl_reais": -232.5,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      }
+    }
+  },
+  "SM3 Susto WIN": {
+    "total_trades": 125,
+    "total_pnl_reais": -2037.5,
+    "retorno_pct": -10.19,
+    "win_rate": 28.0,
+    "max_drawdown_reais": 3515.0,
+    "max_drawdown_pct": 16.4,
+    "saldo_final": 17962.5,
+    "monthly": {
+      "2024-05": {
+        "trades": 19,
+        "wins": 7,
+        "losses": 12,
+        "pnl_reais": 572.5,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      },
+      "2024-08": {
+        "trades": 22,
+        "wins": 7,
+        "losses": 15,
+        "pnl_reais": 50.0,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      },
+      "2024-10": {
+        "trades": 23,
+        "wins": 6,
+        "losses": 17,
+        "pnl_reais": -847.5,
+        "maior_gain": 292.5,
+        "maior_loss": -167.5
+      },
+      "2024-12": {
+        "trades": 19,
+        "wins": 5,
+        "losses": 14,
+        "pnl_reais": -327.5,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      },
+      "2025-02": {
+        "trades": 19,
+        "wins": 6,
+        "losses": 13,
+        "pnl_reais": -37.5,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      },
+      "2025-07": {
+        "trades": 23,
+        "wins": 4,
+        "losses": 19,
+        "pnl_reais": -1447.5,
+        "maior_gain": 297.5,
+        "maior_loss": -167.5
+      }
+    }
+  }
+}

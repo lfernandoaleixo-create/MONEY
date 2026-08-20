@@ -1,0 +1,196 @@
+{
+  "instance_id": "SM1_3_CLASSICA_CONSOL_WIN",
+  "instance_name": "Classica_Range_WIN",
+  "asset": "WIN",
+  "regime": "consolidation",
+  "gate_status": "REPROVADA_WR",
+  "final_params": {
+    "body_ratio_min": 0.6,
+    "range_multiplier": 1.0,
+    "min_range_forca": 100,
+    "zona_tolerancia": 30,
+    "trailing_trigger_r": 0,
+    "time_stop_bars": 10
+  },
+  "final_metrics": {
+    "pf": 0.10458124391484105,
+    "trades": 18,
+    "wr": 0.1111111111111111,
+    "pnl": -131.60529040008257,
+    "avg_win": 7.685479493410094,
+    "avg_loss": 9.186015586681425,
+    "max_dd": 131.60529040008257
+  },
+  "plateaus_entry": {
+    "body_ratio_min": {
+      "value": 0.6,
+      "concentration": 1.0
+    },
+    "range_multiplier": {
+      "value": 1.0,
+      "concentration": 1.0
+    },
+    "min_range_forca": {
+      "value": 100,
+      "concentration": 0.4
+    },
+    "zona_tolerancia": {
+      "value": 10,
+      "concentration": 0.3
+    }
+  },
+  "plateaus_exit": {
+    "trailing_trigger_r": {
+      "value": 0,
+      "concentration": 0.4
+    },
+    "time_stop_bars": {
+      "value": 10,
+      "concentration": 0.3
+    }
+  },
+  "entry_top5": [
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 30,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 0.08055378279581153,
+      "trades": 18,
+      "wr": 0.05555555555555555
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 10,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 0.0,
+      "trades": 18,
+      "wr": 0.0
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 15,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 0.0,
+      "trades": 18,
+      "wr": 0.0
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 20,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 0.0,
+      "trades": 18,
+      "wr": 0.0
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 150,
+        "zona_tolerancia": 10,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 0.0,
+      "trades": 7,
+      "wr": 0.0
+    }
+  ],
+  "exit_top5": [
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 30,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 10
+      },
+      "pf": 0.10458124391484105,
+      "trades": 18,
+      "wr": 0.1111111111111111
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 30,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 15
+      },
+      "pf": 0.08055378279581153,
+      "trades": 18,
+      "wr": 0.05555555555555555
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 30,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 0.08055378279581153,
+      "trades": 18,
+      "wr": 0.05555555555555555
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 30,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 30
+      },
+      "pf": 0.08055378279581153,
+      "trades": 18,
+      "wr": 0.05555555555555555
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.6,
+        "range_multiplier": 1.0,
+        "min_range_forca": 100,
+        "zona_tolerancia": 30,
+        "trailing_trigger_r": 1.0,
+        "time_stop_bars": 10
+      },
+      "pf": 0.0,
+      "trades": 18,
+      "wr": 0.0
+    }
+  ],
+  "grid_stats": {
+    "entry_combos_total": 320,
+    "entry_combos_valid": 264,
+    "entry_pf_above_130": 0,
+    "entry_pf_above_140": 0,
+    "exit_combos_total": 16,
+    "exit_combos_valid": 16,
+    "exit_pf_above_130": 0,
+    "exit_pf_above_140": 0
+  }
+}

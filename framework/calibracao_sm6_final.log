@@ -1,0 +1,64 @@
+
+============================================================
+CALIBRAÇÃO SM6 FINAL — WIN
+============================================================
+
+  [FASE 1] WIN: 216 combinações
+    20/216 — 20 válidos, 0 aprovados
+    40/216 — 40 válidos, 0 aprovados
+    60/216 — 60 válidos, 0 aprovados
+    80/216 — 80 válidos, 0 aprovados
+    100/216 — 100 válidos, 0 aprovados
+    120/216 — 120 válidos, 0 aprovados
+    140/216 — 140 válidos, 0 aprovados
+    160/216 — 160 válidos, 0 aprovados
+    180/216 — 180 válidos, 0 aprovados
+    200/216 — 200 válidos, 0 aprovados
+
+  FASE 1 resultado: 216 válidos, 0 aprovados
+
+  Nenhum aprovado. TOP 10 (abaixo do gate):
+  PF=1.12 WR=27.7% T=195 Net=334 | t=3 px=1.0 lg=1 rr=4.0
+  PF=1.11 WR=31.4% T=159 Net=244 | t=5 px=0.6 lg=2 rr=3.0
+  PF=1.10 WR=30.3% T=218 Net=305 | t=3 px=0.6 lg=1 rr=3.0
+  PF=1.06 WR=29.7% T=158 Net=132 | t=5 px=0.6 lg=2 rr=4.0
+  PF=1.05 WR=29.8% T=315 Net=238 | t=3 px=1.5 lg=1 rr=3.0
+  PF=1.05 WR=32.6% T=316 Net=226 | t=3 px=1.5 lg=1 rr=2.0
+  PF=1.05 WR=30.6% T=307 Net=218 | t=3 px=1.5 lg=1 rr=3.0
+  PF=1.05 WR=29.8% T=305 Net=206 | t=3 px=1.5 lg=1 rr=4.0
+  PF=1.04 WR=30.5% T=164 Net=106 | t=5 px=0.6 lg=1 rr=3.0
+  PF=1.03 WR=30.4% T=102 Net=44 | t=5 px=0.6 lg=1 rr=3.0
+
+============================================================
+CALIBRAÇÃO SM6 FINAL — WDO
+============================================================
+
+  [FASE 1] WDO: 216 combinações
+    20/216 — 20 válidos, 0 aprovados
+    40/216 — 40 válidos, 0 aprovados
+    60/216 — 60 válidos, 0 aprovados
+    80/216 — 80 válidos, 0 aprovados
+    100/216 — 100 válidos, 0 aprovados
+    120/216 — 120 válidos, 0 aprovados
+    140/216 — 140 válidos, 0 aprovados
+    160/216 — 160 válidos, 0 aprovados
+    180/216 — 180 válidos, 0 aprovados
+    200/216 — 200 válidos, 0 aprovados
+
+  FASE 1 resultado: 216 válidos, 0 aprovados
+
+  Nenhum aprovado. TOP 10 (abaixo do gate):
+  PF=0.83 WR=24.0% T=96 Net=-565 | t=5 px=0.6 lg=2 rr=4.0
+  PF=0.82 WR=23.5% T=98 Net=-590 | t=5 px=0.6 lg=1 rr=4.0
+  PF=0.77 WR=23.7% T=97 Net=-748 | t=5 px=0.6 lg=2 rr=3.0
+  PF=0.77 WR=23.2% T=99 Net=-773 | t=5 px=0.6 lg=1 rr=3.0
+  PF=0.72 WR=22.2% T=90 Net=-906 | t=5 px=0.6 lg=2 rr=4.0
+  PF=0.72 WR=21.7% T=92 Net=-931 | t=5 px=0.6 lg=1 rr=4.0
+  PF=0.72 WR=22.2% T=72 Net=-683 | t=8 px=0.6 lg=2 rr=4.0
+  PF=0.72 WR=22.4% T=134 Net=-1412 | t=3 px=0.6 lg=1 rr=4.0
+  PF=0.71 WR=22.0% T=118 Net=-1278 | t=3 px=0.6 lg=1 rr=4.0
+  PF=0.70 WR=25.0% T=100 Net=-1050 | t=5 px=0.6 lg=1 rr=2.0
+
+============================================================
+CALIBRAÇÃO SM6 FINAL CONCLUÍDA em 680s (11.3min)
+============================================================

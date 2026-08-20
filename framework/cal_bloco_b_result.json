@@ -1,0 +1,260 @@
+{
+  "MC_WIN": {
+    "instance": "SM12_2_MC_WIN",
+    "total": 486,
+    "approved": 39,
+    "best": {
+      "params": {
+        "micro_min_bars": 5,
+        "micro_max_bars": 8,
+        "micro_max_range_atr": 2.5,
+        "stop_atr_mult": 1.2,
+        "target_rr": 2.0,
+        "use_micro_range_stop": false,
+        "trail_trigger_mult": 1.0,
+        "expiracao_barras": 2,
+        "time_stop_bars": 20
+      },
+      "trades": 193,
+      "pf": 1.3181263350625572,
+      "wr": 0.3471502590673575,
+      "equity": 1042.5
+    },
+    "top5": [
+      {
+        "params": {
+          "micro_min_bars": 5,
+          "micro_max_bars": 8,
+          "micro_max_range_atr": 2.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.0,
+          "use_micro_range_stop": false,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_stop_bars": 20
+        },
+        "trades": 193,
+        "pf": 1.3181263350625572,
+        "wr": 0.3471502590673575,
+        "equity": 1042.5
+      },
+      {
+        "params": {
+          "micro_min_bars": 5,
+          "micro_max_bars": 10,
+          "micro_max_range_atr": 2.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.0,
+          "use_micro_range_stop": false,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_stop_bars": 20
+        },
+        "trades": 193,
+        "pf": 1.3181263350625572,
+        "wr": 0.3471502590673575,
+        "equity": 1042.5
+      },
+      {
+        "params": {
+          "micro_min_bars": 5,
+          "micro_max_bars": 12,
+          "micro_max_range_atr": 2.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.0,
+          "use_micro_range_stop": false,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_stop_bars": 20
+        },
+        "trades": 193,
+        "pf": 1.3181263350625572,
+        "wr": 0.3471502590673575,
+        "equity": 1042.5
+      },
+      {
+        "params": {
+          "micro_min_bars": 5,
+          "micro_max_bars": 8,
+          "micro_max_range_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.0,
+          "use_micro_range_stop": false,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_stop_bars": 20
+        },
+        "trades": 56,
+        "pf": 1.7227300426569165,
+        "wr": 0.375,
+        "equity": 593.0
+      },
+      {
+        "params": {
+          "micro_min_bars": 5,
+          "micro_max_bars": 10,
+          "micro_max_range_atr": 1.5,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.0,
+          "use_micro_range_stop": false,
+          "trail_trigger_mult": 1.0,
+          "expiracao_barras": 2,
+          "time_stop_bars": 20
+        },
+        "trades": 56,
+        "pf": 1.7227300426569165,
+        "wr": 0.375,
+        "equity": 593.0
+      }
+    ]
+  },
+  "MC_WDO": {
+    "instance": "SM12_2_MC_WDO",
+    "total": 486,
+    "approved": 0,
+    "best": null,
+    "top5": []
+  },
+  "DL_WIN": {
+    "instance": "SM12_4_DL_WIN",
+    "total": 216,
+    "approved": 0,
+    "best": null,
+    "top5": []
+  },
+  "DL_WDO": {
+    "instance": "SM12_4_DL_WDO",
+    "total": 216,
+    "approved": 43,
+    "best": {
+      "params": {
+        "trend_min_bars": 12,
+        "trend_ema_side_pct": 0.6,
+        "wedge_min_bars": 4,
+        "stop_atr_mult": 1.2,
+        "target_rr": 2.5,
+        "use_wedge_range_stop": false,
+        "trail_trigger_mult": 1.0,
+        "time_stop_bars": 20,
+        "expiracao_barras": 2,
+        "wedge_max_bars": 12,
+        "wedge_convergence_min": 0.25
+      },
+      "trades": 74,
+      "pf": 1.5548245614035086,
+      "wr": 0.2972972972972973,
+      "equity": 1467.4000000000005
+    },
+    "top5": [
+      {
+        "params": {
+          "trend_min_bars": 12,
+          "trend_ema_side_pct": 0.6,
+          "wedge_min_bars": 4,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.5,
+          "use_wedge_range_stop": false,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 20,
+          "expiracao_barras": 2,
+          "wedge_max_bars": 12,
+          "wedge_convergence_min": 0.25
+        },
+        "trades": 74,
+        "pf": 1.5548245614035086,
+        "wr": 0.2972972972972973,
+        "equity": 1467.4000000000005
+      },
+      {
+        "params": {
+          "trend_min_bars": 12,
+          "trend_ema_side_pct": 0.6,
+          "wedge_min_bars": 4,
+          "stop_atr_mult": 0.8,
+          "target_rr": 2.0,
+          "use_wedge_range_stop": true,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 20,
+          "expiracao_barras": 2,
+          "wedge_max_bars": 12,
+          "wedge_convergence_min": 0.25
+        },
+        "trades": 74,
+        "pf": 1.424587936432918,
+        "wr": 0.3783783783783784,
+        "equity": 1437.3999999999996
+      },
+      {
+        "params": {
+          "trend_min_bars": 12,
+          "trend_ema_side_pct": 0.6,
+          "wedge_min_bars": 4,
+          "stop_atr_mult": 1.0,
+          "target_rr": 2.0,
+          "use_wedge_range_stop": true,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 20,
+          "expiracao_barras": 2,
+          "wedge_max_bars": 12,
+          "wedge_convergence_min": 0.25
+        },
+        "trades": 74,
+        "pf": 1.424587936432918,
+        "wr": 0.3783783783783784,
+        "equity": 1437.3999999999996
+      },
+      {
+        "params": {
+          "trend_min_bars": 12,
+          "trend_ema_side_pct": 0.6,
+          "wedge_min_bars": 4,
+          "stop_atr_mult": 1.2,
+          "target_rr": 2.0,
+          "use_wedge_range_stop": true,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 20,
+          "expiracao_barras": 2,
+          "wedge_max_bars": 12,
+          "wedge_convergence_min": 0.25
+        },
+        "trades": 74,
+        "pf": 1.424587936432918,
+        "wr": 0.3783783783783784,
+        "equity": 1437.3999999999996
+      },
+      {
+        "params": {
+          "trend_min_bars": 12,
+          "trend_ema_side_pct": 0.6,
+          "wedge_min_bars": 4,
+          "stop_atr_mult": 0.8,
+          "target_rr": 2.5,
+          "use_wedge_range_stop": true,
+          "trail_trigger_mult": 1.0,
+          "time_stop_bars": 20,
+          "expiracao_barras": 2,
+          "wedge_max_bars": 12,
+          "wedge_convergence_min": 0.25
+        },
+        "trades": 73,
+        "pf": 1.4120044898682578,
+        "wr": 0.3698630136986301,
+        "equity": 1394.800000000001
+      }
+    ]
+  },
+  "FO_WIN": {
+    "instance": "SM12_5_FO_WIN",
+    "total": 216,
+    "approved": 0,
+    "best": null,
+    "top5": []
+  },
+  "FO_WDO": {
+    "instance": "SM12_5_FO_WDO",
+    "total": 216,
+    "approved": 0,
+    "best": null,
+    "top5": []
+  }
+}

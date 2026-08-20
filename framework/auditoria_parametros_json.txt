@@ -1,0 +1,86 @@
+# MAPEAMENTO COMPLETO: JSON → PARÂMETROS ÓTIMOS (VERDADE ABSOLUTA)
+# Extraído em 03/08/2026
+
+## SM1 WIN (Clássica Trend WIN) — calibracao_resultados_sm1_v2/SM1_1_CLASSICA_TREND_WIN_v2.json
+params: body_ratio=0.65, range_mult=2.0, time_stop=12, mult_atr=0.3, mult_range=0.3, trail_trigger=1.0
+PF=3.17, trades=35, WR=20.0%
+
+## SM1 WDO (Clássica Trend WDO) — calibracao_resultados_sm1_v2/SM1_2_CLASSICA_TREND_WDO_v2.json
+params: body_ratio=0.7, range_mult=2.0, time_stop=12, mult_atr=0.3, mult_range=0.3, trail_trigger=1.0
+PF=4.70, trades=29, WR=24.1%
+
+## SM2 WIN (TDB Trend WIN) — calibracao_resultados_sm2_v2/SM2_1_TDB_TREND_WIN_v2.json
+params: candles_band=8, depth_pct=0.65, min_payoff=0.5, bars_valid=5, mult_atr=1.0, mult_range=0.5, trail_trigger=1.5
+PF=2.74, trades=13, WR=76.9%
+
+## SM2 WDO (TDB Trend WDO) — calibracao_resultados_sm2_v2/SM2_2_TDB_TREND_WDO_v2.json
+params: candles_band=4, depth_pct=0.75, min_payoff=0.5, bars_valid=3, mult_atr=0.6, mult_range=0.7, trail_trigger=1.0
+PF=1.70, trades=13, WR=46.2%
+
+## SM3 WDO (Voltadinha WDO) — calibracao_sm3_v4_resultados.json → SM3_VOLTADINHA_WDO.best
+params: limiar=4.0, volt_pct=0.4, stop_fin=10.0, ts=12, max_daily=2, regime_filter=None, hora_filter=None, mult_atr=0.5, mult_range=0.7, trail=0.8
+PF=2.48, trades=15, WR=46.7%
+
+## SM5 WIN — calibracao_sm5_resultados.json → WIN.top_10_pf[0]
+params: tamanho_min_mult=1.5, body_ratio_min=0.3, stop_meia_barra_pct=0.5, min_payoff_ratio=1.5, max_amplitude_megabarra=1000, min_amplitude_absoluta=200
+PF=inf, trades=2 (ATENÇÃO: pouquíssimos trades — pode não ser confiável)
+
+## SM5 WDO — calibracao_sm5_resultados.json → WDO.top_10_pf[0]
+params: tamanho_min_mult=1.5, body_ratio_min=0.3, stop_meia_barra_pct=0.4, min_payoff_ratio=0.8, max_amplitude_megabarra=40, min_amplitude_absoluta=4
+PF=inf, trades=5 (ATENÇÃO: pouquíssimos trades — pode não ser confiável)
+
+## SM6 WIN — calibracao_sm6_consolidado.json → WIN.final_params
+params: pullback_legs_target=3, expiracao_barras=3, profundidade_max_pct=0.66, min_pullback_bars=5, max_pullback_bars=25, stop_mode='pa', target_rr=3.0, trail_trigger_mult=1.0, macro_filter_enabled=True, macro_gate_enabled=False
+PF=5.09, trades=19, WR=52.6%
+
+## SM7 WIN — calibracao_sm7_resultados.json → WIN.final_params
+params: min_breakout_score=3, min_bars_one_side=5, min_consecutive_trend=2, min_body_ratio=0.75, regime_target='trend_forte', entry_mode='market', stop_mode='estrutural', target_rr=2.0, trail_mode='bar_by_bar', trail_trigger_mult=1.0, min_range_bars=20, time_stop_bars=15
+PF=8.55, trades=10, WR=80% (ATENÇÃO: gate_passed=False, poucos trades)
+
+## SM8 WDO — calibracao_onda3_resultado.json → sm8_wdo.approved[0]
+params: stop_buffer_atr=0.2, target_mode='rr', max_rr=3.0, trail_be_trigger=1.0, expiracao_barras=2, gate_absorcao=False, tr_min_bars=6, tr_max_amplitude_atr=2.5, max_bars_to_fail=2, min_breakout_pct=0.2, min_body_pct=0.4, target_rr=2.0, time_stop_bars=8
+PF=1.36, trades=45
+
+## SM9 WIN — calibracao_onda3_resultado.json → sm9_win.approved[0]
+params: compression_max_bars=20, entry_mode='bilateral_oco', entry_buffer_ticks=1, expiracao_barras=5, stop_buffer_atr=0.1, target_mode='measured_move', target_rr=2.0, trail_be_trigger=1.0, gate_macro=False, compression_min_bars=5, compression_max_range_atr=1.2, compression_min_overlap=0.6, target_mm_mult=1.0, time_stop_bars=7, stop_mode='estrutural'
+PF=1.64, trades=39
+
+## SM9 WDO — calibracao_onda3_resultado.json → sm9_wdo.approved[0]
+params: compression_max_bars=20, entry_mode='bilateral_oco', entry_buffer_ticks=1, expiracao_barras=5, stop_buffer_atr=0.1, target_mode='measured_move', target_rr=2.0, trail_be_trigger=1.0, gate_macro=False, compression_min_bars=5, compression_max_range_atr=1.2, compression_min_overlap=0.4, target_mm_mult=2.0, time_stop_bars=4, stop_mode='estrutural'
+PF=1.94, trades=51
+
+## SM10 WIN — calibracao_onda4_resultado.json → SM10_WIN.best
+params: min_regime_confidence=0.3, climax_atr_mult=2.0, max_bars_after_exhaustion=20, test_proximity_atr=1.5, stop_atr_mult=1.0, target_rr=2.0, trail_trigger_mult=1.0, min_trend_bars=15, wedge_lookback=30, require_wedge_or_climax=False, tl_break_margin_atr=0.1, max_bars_for_test=20, test_must_hold=True, signal_min_body_pct=0.33, signal_min_range_atr=0.3, use_measured_move=True, expiracao_barras=2
+PF=1.64, trades=48
+
+## SM11 WIN — calibracao_onda4_resultado.json → SM11_WIN.best
+params: wedge_lookback=20, min_wedge_bars=6, min_push_size_atr=0.5, signal_min_body_pct=0.25, stop_atr_mult=0.8, target_rr=2.5, trail_trigger_mult=1.0, require_diminishing=True, signal_min_range_atr=0.3, signal_close_beyond_mid=True, stop_beyond_extreme=True, use_measured_move=True, expiracao_barras=2
+PF=1.67, trades=71
+
+## SM12.1 TFO WIN — calibracao_sm12_bloco_a_resultado.json → SM12_1_TFO_WIN.top_5[0]
+params: spike_max_bar_index=5, spike_body_pct=0.5, spike_min_range_atr=0.5, stop_atr_mult=0.8, target_rr=2.5, time_stop_bars=20, spike_min_bars=2, use_spike_midpoint_stop=True, trail_trigger_mult=1.0, expiracao_barras=2, time_start='09:05:00', time_end='10:30:00'
+PF=1.80, trades=21
+
+## SM12.1 TFO WDO — calibracao_sm12_bloco_a_resultado.json → SM12_1_TFO_WDO.top_5[0]
+params: spike_max_bar_index=5, spike_body_pct=0.5, spike_min_range_atr=0.5, stop_atr_mult=0.8, target_rr=1.5, time_stop_bars=15, spike_min_bars=2, use_spike_midpoint_stop=True, trail_trigger_mult=1.0, expiracao_barras=2, time_start='09:05:00', time_end='10:30:00'
+PF=1.66, trades=15
+
+## SM12.3 SC WIN — calibracao_sm12_bloco_a_resultado.json → SM12_3_SC_WIN.top_5[0]
+params: spike_min_bars=3, spike_body_pct=0.45, spike_min_range_atr=0.7, spike_same_dir_pct=0.75, channel_min_bars=6, pullback_max_depth_atr=1.5, stop_atr_mult=1.2, target_rr=2.5, tight_ema_side_pct=0.65, signal_min_body_pct=0.3, signal_close_favor=True, use_measured_move=False, trail_trigger_mult=1.0, time_stop_bars=25, expiracao_barras=2, veto_three_pushes=True, max_trades_per_channel=2, time_start='09:15:00', time_end='16:30:00'
+PF=2.55, trades=24
+
+## SM12.3 SC WDO — calibracao_sm12_bloco_a_resultado.json → SM12_3_SC_WDO.top_5[0]
+params: spike_min_bars=2, spike_body_pct=0.55, spike_min_range_atr=0.5, spike_same_dir_pct=0.75, channel_min_bars=8, pullback_max_depth_atr=1.5, stop_atr_mult=1.2, target_rr=2.5, tight_ema_side_pct=0.65, signal_min_body_pct=0.3, signal_close_favor=True, use_measured_move=False, trail_trigger_mult=1.0, time_stop_bars=25, expiracao_barras=2, veto_three_pushes=True, max_trades_per_channel=2, time_start='09:15:00', time_end='16:30:00'
+PF=2.60, trades=21
+
+## SM12.6 RO WIN — calibracao_sm12_bloco_a_resultado.json → SM12_6_RO_WIN.top_5[0]
+params: channel_min_bars=10, channel_ema_side_pct=0.55, max_bars_for_signal=5, stop_atr_mult=1.2, target_rr=2.5, time_stop_bars=20, tl_break_ema_cross=True, max_bars_for_tl_break=20, signal_min_body_pct=0.3, use_origin_target=True, trail_trigger_mult=1.0, expiracao_barras=3, time_start='09:30:00', time_end='16:30:00'
+PF=1.35, trades=136
+
+## SM12.2 MC WIN — cal_bloco_b_result.json → MC_WIN.best
+params: micro_min_bars=5, micro_max_bars=8, micro_max_range_atr=2.5, stop_atr_mult=1.2, target_rr=2.0, use_micro_range_stop=False, trail_trigger_mult=1.0, expiracao_barras=2, time_stop_bars=20
+PF=1.32, trades=193
+
+## SM12.4 DL WDO — cal_bloco_b_result.json → DL_WDO.best
+params: trend_min_bars=12, trend_ema_side_pct=0.6, wedge_min_bars=4, stop_atr_mult=1.2, target_rr=2.5, use_wedge_range_stop=False, trail_trigger_mult=1.0, time_stop_bars=20, expiracao_barras=2, wedge_max_bars=12, wedge_convergence_min=0.25
+PF=1.55, trades=74

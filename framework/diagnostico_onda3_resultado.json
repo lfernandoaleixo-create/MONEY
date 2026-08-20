@@ -1,0 +1,14 @@
+{
+  "sm8_win_default": {
+    "trades": 0,
+    "pf": Infinity,
+    "wr": 0.0,
+    "net": 0
+  },
+  "sm9_win_default": {
+    "trades": 4,
+    "pf": 0.25,
+    "wr": 0.5,
+    "net": 0
+  }
+}

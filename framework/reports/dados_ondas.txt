@@ -1,0 +1,74 @@
+DADOS COLETADOS PARA RELATÓRIO CONSOLIDADO DE TODAS AS ONDAS
+==============================================================
+
+=== ONDA 1 (SM1 - Clássica / Segunda Barra) ===
+SM1_1_CLASSICA_TREND_WIN: CONDICIONAL — TOP: PF=1.37, t=152, WR=30.3%, PnL=R$466.45
+SM1_2_CLASSICA_TREND_WDO: REPROVADA — TOP: PF=1.03, t=136, WR=27.9%, PnL=R$69.17
+SM1_3_CLASSICA_RANGE_WIN: CONDICIONAL — TOP: PF=1.43, t=23, WR=34.8%, PnL=R$92.64
+SM1_4_CLASSICA_RANGE_WDO: REPROVADA — TOP: PF=1.06, t=293, WR=26.6%, PnL=R$293.20
+SM1_5_CLASSICA_EMENDADA_WIN: APROVADA — TOP: PF=1.35, t=152, WR=29.6%, PnL=R$434.67
+SM1_6_CLASSICA_EMENDADA_WDO: REPROVADA — TOP: PF=1.03, t=277, WR=25.3%, PnL=R$142.33
+
+=== ONDA 2 (SM2 - Trade da Bunda) ===
+Status: REPROVADA (não atingiu gate PF >= 1.30)
+Melhor resultado: PF=1.07, WR=33.3%, T=87, Net=R$92
+
+=== ONDA 3 (SM3 Momentum, SM4 Segunda Barra, SM5 Pedala Robinho, SM8 Breakout TR, SM9) ===
+
+SM3 (Momentum/Voltadinha):
+  SM3_VOLTADINHA_WIN: PF=1.02, t=12 — volume insuficiente
+  SM3_VOLTADINHA_WDO: PF=2.48, t=15 — APROVADO (volume marginal)
+  SM3_SUSTO_WDO: PF=1.83, t=13 — APROVADO (volume marginal)
+
+SM5 (Pedala Robinho):
+  WIN: 512 aprovados de 1296 combinações (excelente)
+  WDO: 49 aprovados de 1296 combinações
+
+SM8 (Breakout de Trading Range):
+  WIN: 0 aprovados de 972 testados — REPROVADA
+  WDO: 3 aprovados de 972 testados — APROVADA (TOP: PF=1.36, t=45, WR=37.8%)
+
+SM9:
+  WIN: 0 aprovados — REPROVADA
+  WDO: 0 aprovados — REPROVADA
+
+=== ONDA 4 (SM6 Momentum, SM7 Breakout, SM10 MTR, SM11 Wedge) ===
+
+SM6 (Momentum):
+  WIN: 0 aprovados — REPROVADA
+  WDO: 0 aprovados — REPROVADA
+
+SM7 (Breakout):
+  WIN: REPROVADA (melhor PF=8.54 mas apenas 10 trades — volume insuficiente)
+  WDO: REPROVADA (melhor PF=2.19 mas apenas 5 trades — volume insuficiente)
+
+SM10 (Major Trend Reversal):
+  WIN: 13 aprovados de 648 — APROVADA (TOP: PF=1.64, t=48, Eq=R$451.00)
+  WDO: Não atingiu gate — REPROVADA
+
+SM11 (Wedge):
+  WIN: APROVADA (TOP: PF=1.67, t=71, Eq=R$754.50)
+  WDO: Não atingiu gate — REPROVADA
+
+Simulação Final Onda 4 (10 lotes):
+  SM10 MTR WIN: 48 trades, PF=1.64, WR=35.4%, Equity=R$4.510, MaxDD=R$2.855
+  SM11 Wedge WIN: 71 trades, PF=1.76, WR=32.4%, Equity=R$8.605, MaxDD=R$2.695
+  CONSOLIDADO: 119 trades, Equity Total=R$13.115, Média Mensal=R$2.186
+
+=== ONDA 5 (SM12 - Spike & Channel) ===
+
+BLOCO A:
+  SM12_1_TFO_WIN: APROVADA — PF=1.80, t=21, Eq=R$443.50
+  SM12_1_TFO_WDO: APROVADA — PF=1.66, t=15, Eq=R$464.00
+  SM12_3_SC_WIN: APROVADA — PF=2.55, t=24, Eq=R$629.00
+  SM12_3_SC_WDO: APROVADA — PF=2.60, t=21, Eq=R$1.209,60
+  SM12_6_RO_WIN: APROVADA — PF=1.35, t=136, Eq=R$966.00
+  SM12_6_RO_WDO: REPROVADA — Nenhum aprovado
+
+BLOCO B:
+  SM12_2_MC_WIN: APROVADA — PF=1.32, t=193, Eq=R$1.042,50
+  SM12_2_MC_WDO: REPROVADA — Nenhum aprovado
+  SM12_4_DL_WIN: REPROVADA — Nenhum aprovado
+  SM12_4_DL_WDO: APROVADA — PF=1.55, t=74, Eq=R$1.467,40
+  SM12_5_FO_WIN: REPROVADA — Nenhum aprovado
+  SM12_5_FO_WDO: REPROVADA — Nenhum aprovado

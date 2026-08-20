@@ -1,0 +1,338 @@
+[
+  {
+    "name": "SM12.1 \u2014 Trend From Open",
+    "asset": "WIN",
+    "lot_size": 10,
+    "monthly": [
+      {
+        "mes": "Mai/2024",
+        "trades": 4,
+        "resultado": 1000.0,
+        "acertos": 50.0
+      },
+      {
+        "mes": "Ago/2024",
+        "trades": 6,
+        "resultado": -1030.0,
+        "acertos": 16.666666666666664
+      },
+      {
+        "mes": "Out/2024",
+        "trades": 5,
+        "resultado": 1815.0,
+        "acertos": 60.0
+      },
+      {
+        "mes": "Dez/2024",
+        "trades": 3,
+        "resultado": 1045.0,
+        "acertos": 33.33333333333333
+      },
+      {
+        "mes": "Fev/2025",
+        "trades": 0,
+        "resultado": 0,
+        "acertos": 0
+      },
+      {
+        "mes": "Jul/2025",
+        "trades": 3,
+        "resultado": -305.0,
+        "acertos": 33.33333333333333
+      }
+    ],
+    "total_trades": 21,
+    "total_pnl": 2525.0,
+    "max_dd": 2465.0,
+    "total_wr": 38.095238095238095,
+    "media_mensal": 420.8333333333333
+  },
+  {
+    "name": "SM12.1 \u2014 Trend From Open",
+    "asset": "WDO",
+    "lot_size": 10,
+    "monthly": [
+      {
+        "mes": "Mai/2024",
+        "trades": 4,
+        "resultado": 1754.0,
+        "acertos": 50.0
+      },
+      {
+        "mes": "Ago/2024",
+        "trades": 4,
+        "resultado": 4104.0,
+        "acertos": 50.0
+      },
+      {
+        "mes": "Out/2024",
+        "trades": 2,
+        "resultado": -348.0,
+        "acertos": 50.0
+      },
+      {
+        "mes": "Dez/2024",
+        "trades": 1,
+        "resultado": -2124.0,
+        "acertos": 0.0
+      },
+      {
+        "mes": "Fev/2025",
+        "trades": 3,
+        "resultado": 2678.0,
+        "acertos": 66.66666666666666
+      },
+      {
+        "mes": "Jul/2025",
+        "trades": 1,
+        "resultado": -574.0,
+        "acertos": 0.0
+      }
+    ],
+    "total_trades": 15,
+    "total_pnl": 5490.0,
+    "max_dd": 2124.0,
+    "total_wr": 46.666666666666664,
+    "media_mensal": 915.0
+  },
+  {
+    "name": "SM12.3 \u2014 Spike & Channel",
+    "asset": "WIN",
+    "lot_size": 10,
+    "monthly": [
+      {
+        "mes": "Mai/2024",
+        "trades": 2,
+        "resultado": -610.0,
+        "acertos": 0.0
+      },
+      {
+        "mes": "Ago/2024",
+        "trades": 3,
+        "resultado": 935.0,
+        "acertos": 66.66666666666666
+      },
+      {
+        "mes": "Out/2024",
+        "trades": 8,
+        "resultado": -350.0,
+        "acertos": 25.0
+      },
+      {
+        "mes": "Dez/2024",
+        "trades": 2,
+        "resultado": 1450.0,
+        "acertos": 50.0
+      },
+      {
+        "mes": "Fev/2025",
+        "trades": 3,
+        "resultado": 2485.0,
+        "acertos": 66.66666666666666
+      },
+      {
+        "mes": "Jul/2025",
+        "trades": 4,
+        "resultado": 1570.0,
+        "acertos": 50.0
+      }
+    ],
+    "total_trades": 22,
+    "total_pnl": 5480.0,
+    "max_dd": 1775.0,
+    "total_wr": 40.909090909090914,
+    "media_mensal": 913.3333333333334
+  },
+  {
+    "name": "SM12.3 \u2014 Spike & Channel",
+    "asset": "WDO",
+    "lot_size": 10,
+    "monthly": [
+      {
+        "mes": "Mai/2024",
+        "trades": 2,
+        "resultado": -1098.0,
+        "acertos": 0.0
+      },
+      {
+        "mes": "Ago/2024",
+        "trades": 1,
+        "resultado": 2676.0,
+        "acertos": 100.0
+      },
+      {
+        "mes": "Out/2024",
+        "trades": 5,
+        "resultado": 1830.0,
+        "acertos": 60.0
+      },
+      {
+        "mes": "Dez/2024",
+        "trades": 6,
+        "resultado": 6456.0,
+        "acertos": 50.0
+      },
+      {
+        "mes": "Fev/2025",
+        "trades": 3,
+        "resultado": 228.0,
+        "acertos": 33.33333333333333
+      },
+      {
+        "mes": "Jul/2025",
+        "trades": 1,
+        "resultado": 126.0,
+        "acertos": 100.0
+      }
+    ],
+    "total_trades": 18,
+    "total_pnl": 10218.0,
+    "max_dd": 1798.0,
+    "total_wr": 50.0,
+    "media_mensal": 1703.0
+  },
+  {
+    "name": "SM12.6 \u2014 Retorno \u00e0 Origem",
+    "asset": "WIN",
+    "lot_size": 10,
+    "monthly": [
+      {
+        "mes": "Mai/2024",
+        "trades": 31,
+        "resultado": 7065.0,
+        "acertos": 41.935483870967744
+      },
+      {
+        "mes": "Ago/2024",
+        "trades": 24,
+        "resultado": 290.0,
+        "acertos": 33.33333333333333
+      },
+      {
+        "mes": "Out/2024",
+        "trades": 23,
+        "resultado": 1465.0,
+        "acertos": 30.434782608695656
+      },
+      {
+        "mes": "Dez/2024",
+        "trades": 26,
+        "resultado": -780.0,
+        "acertos": 26.923076923076923
+      },
+      {
+        "mes": "Fev/2025",
+        "trades": 20,
+        "resultado": 340.0,
+        "acertos": 20.0
+      },
+      {
+        "mes": "Jul/2025",
+        "trades": 22,
+        "resultado": 7610.0,
+        "acertos": 45.45454545454545
+      }
+    ],
+    "total_trades": 146,
+    "total_pnl": 15990.0,
+    "max_dd": 4680.0,
+    "total_wr": 33.56164383561644,
+    "media_mensal": 2665.0
+  },
+  {
+    "name": "SM12.2 \u2014 Micro Canal",
+    "asset": "WIN",
+    "lot_size": 10,
+    "monthly": [
+      {
+        "mes": "Mai/2024",
+        "trades": 28,
+        "resultado": 3520.0,
+        "acertos": 42.857142857142854
+      },
+      {
+        "mes": "Ago/2024",
+        "trades": 32,
+        "resultado": -500.0,
+        "acertos": 31.25
+      },
+      {
+        "mes": "Out/2024",
+        "trades": 32,
+        "resultado": -2630.0,
+        "acertos": 25.0
+      },
+      {
+        "mes": "Dez/2024",
+        "trades": 22,
+        "resultado": 6620.0,
+        "acertos": 50.0
+      },
+      {
+        "mes": "Fev/2025",
+        "trades": 28,
+        "resultado": 3750.0,
+        "acertos": 46.42857142857143
+      },
+      {
+        "mes": "Jul/2025",
+        "trades": 34,
+        "resultado": -1520.0,
+        "acertos": 23.52941176470588
+      }
+    ],
+    "total_trades": 176,
+    "total_pnl": 9240.0,
+    "max_dd": 4215.0,
+    "total_wr": 35.22727272727273,
+    "media_mensal": 1540.0
+  },
+  {
+    "name": "SM12.4 \u2014 Dueling Lines",
+    "asset": "WDO",
+    "lot_size": 10,
+    "monthly": [
+      {
+        "mes": "Mai/2024",
+        "trades": 7,
+        "resultado": -3268.0,
+        "acertos": 0.0
+      },
+      {
+        "mes": "Ago/2024",
+        "trades": 12,
+        "resultado": 62.0,
+        "acertos": 25.0
+      },
+      {
+        "mes": "Out/2024",
+        "trades": 9,
+        "resultado": 1634.0,
+        "acertos": 44.44444444444444
+      },
+      {
+        "mes": "Dez/2024",
+        "trades": 13,
+        "resultado": 5838.0,
+        "acertos": 30.76923076923077
+      },
+      {
+        "mes": "Fev/2025",
+        "trades": 12,
+        "resultado": 762.0,
+        "acertos": 25.0
+      },
+      {
+        "mes": "Jul/2025",
+        "trades": 14,
+        "resultado": 7764.0,
+        "acertos": 42.857142857142854
+      }
+    ],
+    "total_trades": 67,
+    "total_pnl": 12792.0,
+    "max_dd": 4044.0,
+    "total_wr": 29.850746268656714,
+    "media_mensal": 2132.0
+  }
+]

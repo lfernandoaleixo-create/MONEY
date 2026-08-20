@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-08-04T19:23:10.531615",
+  "scenarios": {
+    "BASELINE (sem gate)": {
+      "name": "BASELINE (sem gate)",
+      "total_trades": 768,
+      "total_pnl": 87757.44,
+      "profit_factor": 1.49,
+      "regime_rejections": 0
+    },
+    "ATUAL (SM7=trend, SM9=consol)": {
+      "name": "ATUAL (SM7=trend, SM9=consol)",
+      "total_trades": 762,
+      "total_pnl": 89785.6,
+      "profit_factor": 1.52,
+      "regime_rejections": 26
+    },
+    "SM7=both, SM9=consol": {
+      "name": "SM7=both, SM9=consol",
+      "total_trades": 762,
+      "total_pnl": 89785.6,
+      "profit_factor": 1.52,
+      "regime_rejections": 26
+    },
+    "SM7=both, SM9=both": {
+      "name": "SM7=both, SM9=both",
+      "total_trades": 763,
+      "total_pnl": 90427.44,
+      "profit_factor": 1.52,
+      "regime_rejections": 10
+    },
+    "SM7=trend, SM9=both": {
+      "name": "SM7=trend, SM9=both",
+      "total_trades": 763,
+      "total_pnl": 90427.44,
+      "profit_factor": 1.52,
+      "regime_rejections": 10
+    }
+  },
+  "best": "SM7=both, SM9=both",
+  "recommendation": "Mudar SM7 e SM9 para 'both' — breakouts operam em qualquer regime"
+}

@@ -1,0 +1,28 @@
+{
+  "cenario_1_com_sm3": {
+    "instancias": 21,
+    "trades": 771,
+    "pnl": 88028.55958395271,
+    "win_rate": 0.35149156939040205,
+    "profit_factor": 1.4854689182706091,
+    "max_drawdown": 10668.60000000002
+  },
+  "cenario_2_sem_sm3": {
+    "instancias": 20,
+    "trades": 745,
+    "pnl": 82048.77621436177,
+    "win_rate": 0.3422818791946309,
+    "profit_factor": 1.4908502089005007,
+    "max_drawdown": 7849.778814515681
+  },
+  "cenario_3_com_sm3_win_hip": {
+    "instancias": 22,
+    "trades": 766,
+    "pnl": 89221.47621436178,
+    "win_rate": 0.34595300261096606,
+    "profit_factor": 1.524100797855517,
+    "max_drawdown": 7849.778814515681
+  },
+  "contribuicao_sm3_wdo": 5979.783369590936,
+  "contribuicao_sm3_win_hip": 1192.9166304090759
+}

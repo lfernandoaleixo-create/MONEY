@@ -1,0 +1,35 @@
+
+======================================================================
+  SM5_1_SEGUNDA_BARRA_WIN
+======================================================================
+  Parquets: 2 arquivos
+    WIN_2023_M5.parquet: 1 trades, PF=inf, PnL=R$18.50
+    WIN_2024_M5.parquet: 2 trades, PF=0.98, PnL=R$-1.00
+  TOTAL AGREGADO:
+  Trades: 3 ❌
+  PF: 0.98 ❌
+  WR: 66.7% ✅
+  PnL: R$17.50
+  MaxDD: R$59.50
+  GATE: NÃO APROVADA ❌
+
+======================================================================
+  SM5_2_SEGUNDA_BARRA_WDO
+======================================================================
+  Parquets: 4 arquivos
+    WDO_2023_M5.parquet: 0 trades, PF=inf, PnL=R$0.00
+    WDO_2024_M5.parquet: 3 trades, PF=inf, PnL=R$425.30
+    WDO_2025_M5.parquet: 2 trades, PF=inf, PnL=R$290.20
+    WDO_2026_M5.parquet: 2 trades, PF=0.80, PnL=R$-13.97
+  TOTAL AGREGADO:
+  Trades: 7 ❌
+  PF: 0.80 ❌
+  WR: 85.7% ✅
+  PnL: R$701.53
+  MaxDD: R$69.90
+  GATE: NÃO APROVADA ❌
+
+
+======================================================================
+  RESULTADOS SALVOS: /home/ubuntu/projeto_trading/framework/backtest_exploratorio_sm5_resultados.json
+======================================================================

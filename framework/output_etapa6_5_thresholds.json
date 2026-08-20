@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-08-04T17:17:09.264385",
+  "baseline": {
+    "name": "BASELINE",
+    "threshold": 0.5,
+    "total_trades": 768,
+    "total_pnl": 87707.44,
+    "profit_factor": 1.49,
+    "win_rate": 34.6,
+    "gross_profit": 265747.11,
+    "gross_loss": 178039.67,
+    "regime_rejections": 0
+  },
+  "threshold_03": {
+    "name": "THRESHOLD 0.3",
+    "threshold": 0.3,
+    "total_trades": 762,
+    "total_pnl": 89735.6,
+    "profit_factor": 1.52,
+    "win_rate": 34.8,
+    "gross_profit": 263610.11,
+    "gross_loss": 173874.51,
+    "regime_rejections": 26
+  },
+  "threshold_05": {
+    "name": "THRESHOLD 0.5",
+    "threshold": 0.5,
+    "total_trades": 766,
+    "total_pnl": 89040.6,
+    "profit_factor": 1.5,
+    "win_rate": 34.7,
+    "gross_profit": 265387.11,
+    "gross_loss": 176346.51,
+    "regime_rejections": 9
+  },
+  "threshold_07": {
+    "name": "THRESHOLD 0.7",
+    "threshold": 0.7,
+    "total_trades": 768,
+    "total_pnl": 87707.44,
+    "profit_factor": 1.49,
+    "win_rate": 34.6,
+    "gross_profit": 265747.11,
+    "gross_loss": 178039.67,
+    "regime_rejections": 0
+  },
+  "best_threshold": "THRESHOLD 0.3"
+}

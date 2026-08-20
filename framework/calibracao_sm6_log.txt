@@ -1,0 +1,73 @@
+[12:12:46] 
+############################################################
+[12:12:46] # CALIBRAÇÃO SM6 — PULLBACK TREND
+[12:12:46] # Início: 2026-07-31 12:12:46
+[12:12:46] ############################################################
+[12:12:46] 
+
+************************************************************
+[12:12:46] * ATIVO: WIN
+[12:12:46] ************************************************************
+[12:12:46] 
+============================================================
+[12:12:46] FASE 1 — CALIBRAÇÃO DE ENTRADA — WIN
+[12:12:46] ============================================================
+[12:12:46] Total de combinações: 432
+[12:12:46] Workers: 5
+[12:22:13] Fase 1 concluída em 567.0s
+[12:22:13] Resultados válidos: 288/432
+[12:22:13] Passaram no Gate: 115/288
+[12:22:13] 
+TOP 10 — Fase 1 (WIN):
+[12:22:13] Rank  PF     WR     Trades  MaxDD    Equity     Params
+[12:22:13] 1     4.46   58.8   17      0.0     % R$406        {'pullback_legs_target': 3, 'expiracao_barras': 3, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 20, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 2     4.46   58.8   17      0.0     % R$406        {'pullback_legs_target': 3, 'expiracao_barras': 3, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 30, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 3     4.40   55.6   18      0.0     % R$405        {'pullback_legs_target': 3, 'expiracao_barras': 3, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 25, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 4     4.30   55.0   20      0.0     % R$441        {'pullback_legs_target': 3, 'expiracao_barras': 2, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 25, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 5     4.22   55.0   20      0.0     % R$346        {'pullback_legs_target': 3, 'expiracao_barras': 2, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 7, 'max_pullback_bars': 25, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 6     4.07   58.8   17      0.0     % R$314        {'pullback_legs_target': 3, 'expiracao_barras': 2, 'profundidade_max_pct': 0.6, 'min_pullback_bars': 7, 'max_pullback_bars': 25, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 7     3.97   55.6   18      0.0     % R$392        {'pullback_legs_target': 3, 'expiracao_barras': 2, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 30, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 8     3.89   56.2   16      0.0     % R$334        {'pullback_legs_target': 3, 'expiracao_barras': 2, 'profundidade_max_pct': 0.6, 'min_pullback_bars': 5, 'max_pullback_bars': 25, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 9     3.80   55.6   18      0.0     % R$297        {'pullback_legs_target': 3, 'expiracao_barras': 2, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 7, 'max_pullback_bars': 20, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 10    3.80   55.6   18      0.0     % R$297        {'pullback_legs_target': 3, 'expiracao_barras': 2, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 7, 'max_pullback_bars': 30, 'stop_mode': 'pa', 'target_rr': 2.0, 'trail_trigger_mult': 1.5, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'time_stop_bars': 20}
+[12:22:13] 
+Platô Multivariado (entrada): {'pullback_legs_target': 3, 'expiracao_barras': 3, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 25, 'macro_filter_enabled': True, 'macro_gate_enabled': False}
+[12:22:13] 
+============================================================
+[12:22:13] FASE 2 — CALIBRAÇÃO DE SAÍDA — WIN
+[12:22:13] ============================================================
+[12:22:13] Parâmetros de entrada fixados: {'pullback_legs_target': 3, 'expiracao_barras': 3, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 25, 'macro_filter_enabled': True, 'macro_gate_enabled': False}
+[12:22:13] Total de combinações: 36
+[12:23:03] Fase 2 concluída em 49.5s
+[12:23:03] Resultados válidos: 36/36
+[12:23:03] Passaram no Gate: 36/36
+[12:23:03] 
+TOP 10 — Fase 2 (WIN):
+[12:23:03] Rank  PF     WR     Trades  MaxDD    Equity     Stop         RR    Trail
+[12:23:03] 1     5.09   52.6   19      0.0     % R$590        estrutural   3.0   1.0
+[12:23:03] 2     4.91   42.1   19      0.0     % R$474        pa           3.0   1.0
+[12:23:03] 3     4.84   52.6   19      0.0     % R$556        estrutural   2.5   1.0
+[12:23:03] 4     4.79   52.6   19      0.0     % R$514        pa           2.5   1.5
+[12:23:03] 5     4.69   72.2   18      0.0     % R$422        pa           1.5   1.5
+[12:23:03] 6     4.69   72.2   18      0.0     % R$422        pa           1.5   2.0
+[12:23:03] 7     4.69   55.6   18      0.0     % R$527        estrutural   2.0   1.0
+[12:23:03] 8     4.62   44.4   18      0.0     % R$435        pa           2.5   1.0
+[12:23:03] 9     4.49   50.0   20      0.0     % R$552        pa           3.0   1.5
+[12:23:03] 10    4.40   55.6   18      0.0     % R$405        pa           2.0   1.5
+[12:23:03] 
+============================================================
+[12:23:03] RESULTADO FINAL — WIN
+[12:23:03] ============================================================
+[12:23:03] Parâmetros finais: {'pullback_legs_target': 3, 'expiracao_barras': 3, 'profundidade_max_pct': 0.66, 'min_pullback_bars': 5, 'max_pullback_bars': 25, 'macro_filter_enabled': True, 'macro_gate_enabled': False, 'stop_mode': 'pa', 'target_rr': 3.0, 'trail_trigger_mult': 1.0}
+[12:23:03] Melhor resultado Gate: PF=5.09, WR=52.6%, Trades=19, Equity=R$590
+[12:23:03] 
+
+************************************************************
+[12:23:03] * ATIVO: WDO
+[12:23:03] ************************************************************
+[12:23:03] 
+============================================================
+[12:23:03] FASE 1 — CALIBRAÇÃO DE ENTRADA — WDO
+[12:23:03] ============================================================
+[12:23:03] Total de combinações: 432
+[12:23:03] Workers: 5

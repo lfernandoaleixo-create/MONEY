@@ -1,0 +1,51 @@
+{
+  "baseline": {
+    "pnl": 20704.295815569723,
+    "trades": 2610,
+    "pf": 1.0341420334999045,
+    "wr": 29.693486590038315,
+    "max_dd": 41059.31003302487,
+    "months_positive": 8,
+    "months_total": 18
+  },
+  "approach_1_fixed": {
+    "pnl": 92656.16029041106,
+    "trades": 2130,
+    "pf": 1.19779517471186,
+    "wr": 31.596244131455396,
+    "max_dd": 22817.88473767291,
+    "months_positive": 11,
+    "months_total": 18,
+    "vetados": 480
+  },
+  "approach_2_atr": {
+    "pnl": 51651.549231556666,
+    "trades": 2353,
+    "pf": 1.0966436337764762,
+    "wr": 30.684232894177644,
+    "max_dd": 24459.060346241105,
+    "months_positive": 8,
+    "months_total": 18,
+    "vetados": 257
+  },
+  "approach_3_accumulated": {
+    "pnl": 30586.874288324187,
+    "trades": 2144,
+    "pf": 1.0629614251208788,
+    "wr": 30.083955223880597,
+    "max_dd": 30072.16257341167,
+    "months_positive": 8,
+    "months_total": 18,
+    "vetados": 466
+  },
+  "approach_4_hour": {
+    "pnl": 39766.4423674458,
+    "trades": 1944,
+    "pf": 1.0911076782401363,
+    "wr": 30.504115226337447,
+    "max_dd": 27127.9440480559,
+    "months_positive": 9,
+    "months_total": 18,
+    "vetados": 666
+  }
+}

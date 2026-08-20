@@ -1,0 +1,99 @@
+nohup: ignoring input
+======================================================================
+CALIBRAÇÃO SM3 — MOMENTUM — 6 MESES REPRESENTATIVOS
+======================================================================
+  Grid voltadinha_win: 100 combinações
+  Grid voltadinha_wdo: 100 combinações
+  Grid susto_win: 25 combinações
+  Grid susto_wdo: 25 combinações
+  Grid saída: 16
+  Instâncias: 5 | Workers: 2
+
+
+======================================================================
+CALIBRANDO: SM3_1_MOMENTUM_VOLTADINHA_WIN — Voltadinha_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (100 combinações)...
+  Tempo: 329s | Válidos: 100/100
+  Melhor: PF=0.95, Trades=96, WR=44.8%
+
+[ETAPA 2] SAÍDA (16 combinações)...
+  Tempo: 52s | Válidos: 16/16
+
+  === RESULTADO: REPROVADA_PF ===
+  PF=0.99 | Trades=96 | WR=42.7%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM3_1_MOMENTUM_VOLTADINHA_WIN.json
+
+======================================================================
+CALIBRANDO: SM3_2_MOMENTUM_VOLTADINHA_WDO — Voltadinha_WDO
+======================================================================
+
+[ETAPA 1] ENTRADA (100 combinações)...
+  Tempo: 320s | Válidos: 100/100
+  Melhor: PF=0.97, Trades=114, WR=46.5%
+
+[ETAPA 2] SAÍDA (16 combinações)...
+  Tempo: 49s | Válidos: 16/16
+
+  === RESULTADO: REPROVADA_PF ===
+  PF=1.06 | Trades=114 | WR=50.0%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM3_2_MOMENTUM_VOLTADINHA_WDO.json
+
+======================================================================
+CALIBRANDO: SM3_3_MOMENTUM_SUSTO_WIN — Susto_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (25 combinações)...
+  Tempo: 80s | Válidos: 25/25
+  Melhor: PF=0.83, Trades=125, WR=38.4%
+
+[ETAPA 2] SAÍDA (16 combinações)...
+  Tempo: 839s | Válidos: 16/16
+
+  === RESULTADO: REPROVADA_PF ===
+  PF=0.86 | Trades=125 | WR=36.0%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM3_3_MOMENTUM_SUSTO_WIN.json
+
+======================================================================
+CALIBRANDO: SM3_4_MOMENTUM_SUSTO_WDO — Susto_WDO
+======================================================================
+
+[ETAPA 1] ENTRADA (25 combinações)...
+  Tempo: 86s | Válidos: 25/25
+  Melhor: PF=0.81, Trades=126, WR=31.7%
+
+[ETAPA 2] SAÍDA (16 combinações)...
+  Tempo: 53s | Válidos: 16/16
+
+  === RESULTADO: REPROVADA_PF ===
+  PF=0.83 | Trades=126 | WR=34.9%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM3_4_MOMENTUM_SUSTO_WDO.json
+
+======================================================================
+CALIBRANDO: SM3_5_MOMENTUM_CLONADOS_WIN — Clonados_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (25 combinações)...
+  Tempo: 85s | Válidos: 25/25
+  Melhor: PF=0.83, Trades=125, WR=38.4%
+
+[ETAPA 2] SAÍDA (16 combinações)...
+  Tempo: 54s | Válidos: 16/16
+
+  === RESULTADO: REPROVADA_PF ===
+  PF=0.86 | Trades=125 | WR=36.0%
+  Salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM3_5_MOMENTUM_CLONADOS_WIN.json
+
+======================================================================
+RESUMO SM3 — Tempo total: 32.4 min
+======================================================================
+Instância                                Status                     PF  Trades     WR
+-------------------------------------------------------------------------------------
+SM3_1_MOMENTUM_VOLTADINHA_WIN            REPROVADA_PF             0.99      96 42.7%
+SM3_2_MOMENTUM_VOLTADINHA_WDO            REPROVADA_PF             1.06     114 50.0%
+SM3_3_MOMENTUM_SUSTO_WIN                 REPROVADA_PF             0.86     125 36.0%
+SM3_4_MOMENTUM_SUSTO_WDO                 REPROVADA_PF             0.83     126 34.9%
+SM3_5_MOMENTUM_CLONADOS_WIN              REPROVADA_PF             0.86     125 36.0%
+
+CALIBRAÇÃO SM3 CONCLUÍDA!

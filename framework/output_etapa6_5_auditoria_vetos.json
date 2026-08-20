@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-08-04T19:27:19.177539",
+  "trades_vetados": 5,
+  "wins_vetados": 1,
+  "losses_vetados": 4,
+  "pnl_total_vetados": -2670.0,
+  "sm8_pnl_baseline": 8295.47,
+  "sm8_pnl_gate": 10965.47,
+  "veredicto": "APROVADO"
+}

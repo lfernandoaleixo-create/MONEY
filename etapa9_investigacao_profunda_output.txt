@@ -1,0 +1,382 @@
+======================================================================
+  INVESTIGAÇÃO PROFUNDA — ETAPA 9
+  Data: 2026-08-05 00:41
+======================================================================
+
+  [1/4] Classificando regime REAL de cada mês...
+
+  --- REGIME MENSAL WIN ---
+  Mês        Regime               Direc   Amp/ATR  EMA%    Streak  Score T/C
+  ---------------------------------------------------------------------------
+  2023-07    TENDENCIA            0.353   44.7     0.503   13      4/1
+  2023-08    TENDENCIA            0.599   46.0     0.537   10      5/1
+  2023-09    TENDENCIA_FRACA      0.152   50.6     0.532   14      3/2
+  2023-10    TENDENCIA            0.38    36.5     0.523   11      4/1
+  2023-11    TENDENCIA            0.974   95.7     0.629   11      6/0
+  2023-12    TENDENCIA            0.74    81.4     0.551   9       5/0
+  2024-01    TENDENCIA            0.787   58.2     0.539   13      5/1
+  2024-02    TENDENCIA            0.303   53.1     0.548   47      4/1
+  2024-03    TENDENCIA            0.491   37.2     0.538   14      5/1
+  2024-04    TENDENCIA_FRACA      0.19    50.7     0.516   12      3/2
+  2024-05    TENDENCIA            0.63    71.2     0.539   11      5/1
+  2024-06    TENDENCIA            0.423   40.6     0.522   9       5/1
+  2024-07    TENDENCIA            0.468   45.5     0.537   10      5/1
+  2024-08    TENDENCIA            0.619   126.0    0.593   12      5/0
+  2024-09    TENDENCIA            0.572   56.3     0.581   11      5/0
+  2024-10    TENDENCIA_FRACA      0.194   42.8     0.523   12      3/2
+  2024-11    TENDENCIA            0.611   54.0     0.525   11      5/1
+  2024-12    TENDENCIA            0.468   63.1     0.568   11      5/0
+
+  --- REGIME MENSAL WDO ---
+  Mês        Regime               Direc   Amp/ATR  EMA%    Streak  Score T/C
+  ---------------------------------------------------------------------------
+  2023-07    TENDENCIA_FRACA      0.246   56.1     0.518   10      3/2
+  2023-08    TENDENCIA            0.846   55.2     0.55    10      5/0
+  2023-09    TENDENCIA            0.41    52.9     0.559   9       5/0
+  2023-10    MISTO                0.11    57.0     0.521   11      3/3
+  2023-11    TENDENCIA            0.543   49.3     0.518   11      5/1
+  2023-12    TENDENCIA            0.277   43.8     0.518   11      4/1
+  2024-01    TENDENCIA            0.497   38.5     0.526   10      5/1
+  2024-02    TENDENCIA_FRACA      0.211   34.3     0.503   49      3/2
+  2024-03    TENDENCIA            0.491   37.9     0.522   14      5/1
+  2024-04    TENDENCIA            0.637   64.1     0.511   11      5/1
+  2024-05    TENDENCIA            0.4     58.6     0.524   13      4/1
+  2024-06    TENDENCIA            0.879   72.6     0.582   11      5/0
+  2024-07    TENDENCIA_FRACA      0.205   58.5     0.521   14      3/2
+  2024-08    MISTO                0.125   71.2     0.502   11      3/3
+  2024-09    TENDENCIA            0.606   45.9     0.538   11      5/1
+  2024-10    TENDENCIA            0.796   72.5     0.571   12      5/0
+  2024-11    TENDENCIA            0.388   67.6     0.518   10      4/1
+  2024-12    TENDENCIA            0.417   50.0     0.558   12      5/0
+
+  [2/4] Rodando backtest integrado nos 18 meses...
+  Total de trades: 2593
+
+  [3/4] Cruzando trades com regimes de mercado...
+
+  [4/4] ANÁLISE CRUZADA: REGIME vs QUEM OPEROU vs RESULTADO
+======================================================================
+
+  ============================================================
+  MÊS: 2023-07 | REGIME WIN: TENDENCIA
+  PnL Total: R$ 4,890.41 | Trades: 144
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  80 trades | WR  35.0% | PnL R$  10,812.80
+    consolidation  :   5 trades | WR  40.0% | PnL R$  -1,349.38
+    both           :  59 trades | WR  23.7% | PnL R$  -4,573.01
+  Piores 3:
+    SM9_2_BREAKOUT_MODE_WDO             [both] R$  -3,276.95 (5 trades)
+    SM12_2_MC_WIN                       [both] R$  -1,810.00 (26 trades)
+    SM2_1_TDB_TREND_WIN                 [trend] R$  -1,730.00 (4 trades)
+  Melhores 3:
+    SM10_1_MTR_WIN                      [trend] R$   1,670.00 (10 trades)
+    SM5_1_SEGUNDA_BARRA_WIN             [trend] R$   3,096.67 (5 trades)
+    SM12_6_RO_WIN                       [trend] R$   8,090.00 (28 trades)
+
+  ============================================================
+  MÊS: 2023-08 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -5,692.31 | Trades: 153
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  81 trades | WR  21.0% | PnL R$  -6,516.59
+    consolidation  :   8 trades | WR  25.0% | PnL R$  -2,647.25
+    both           :  64 trades | WR  35.9% | PnL R$   3,471.53
+  Piores 3:
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$  -2,647.25 (8 trades)
+    SM12_4_DL_WDO                       [trend] R$  -2,168.00 (7 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -1,998.00 (2 trades)
+  Melhores 3:
+    SM7_1_MOMENTUM_BREAKOUT_WIN         [both] R$   1,095.00 (7 trades)
+    SM12_2_MC_WIN                       [both] R$   2,120.00 (34 trades)
+    SM11_1_WEDGE_WIN                    [trend] R$   3,590.00 (12 trades)
+
+  ============================================================
+  MÊS: 2023-09 | REGIME WIN: TENDENCIA_FRACA
+  PnL Total: R$ -6,393.07 | Trades: 127
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  79 trades | WR  22.8% | PnL R$  -3,973.13
+    consolidation  :   1 trades | WR 100.0% | PnL R$     726.00
+    both           :  47 trades | WR  23.4% | PnL R$  -3,145.94
+  Piores 3:
+    SM12_4_DL_WDO                       [trend] R$  -3,416.00 (9 trades)
+    SM12_2_MC_WIN                       [both] R$  -2,955.00 (29 trades)
+    SM9_2_BREAKOUT_MODE_WDO             [both] R$  -1,298.00 (2 trades)
+  Melhores 3:
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$     726.00 (1 trades)
+    SM11_1_WEDGE_WIN                    [trend] R$     785.00 (13 trades)
+    SM2_2_TDB_TREND_WDO                 [trend] R$   1,626.00 (1 trades)
+
+  ============================================================
+  MÊS: 2023-10 | REGIME WIN: TENDENCIA
+  PnL Total: R$ 3,722.11 | Trades: 168
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  99 trades | WR  30.3% | PnL R$   2,292.27
+    consolidation  :  10 trades | WR  40.0% | PnL R$     563.90
+    both           :  59 trades | WR  30.5% | PnL R$     865.94
+  Piores 3:
+    SM2_2_TDB_TREND_WDO                 [trend] R$  -3,322.00 (3 trades)
+    SM5_2_SEGUNDA_BARRA_WDO             [trend] R$  -1,654.40 (2 trades)
+    SM5_1_SEGUNDA_BARRA_WIN             [trend] R$  -1,574.00 (5 trades)
+  Melhores 3:
+    SM12_6_RO_WIN                       [trend] R$   3,070.00 (30 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$   3,678.00 (3 trades)
+    SM12_2_MC_WIN                       [both] R$   4,175.00 (27 trades)
+
+  ============================================================
+  MÊS: 2023-11 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -11,873.96 | Trades: 130
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  71 trades | WR  18.3% | PnL R$ -10,062.67
+    consolidation  :   4 trades | WR  25.0% | PnL R$    -322.98
+    both           :  55 trades | WR  32.7% | PnL R$  -1,488.31
+  Piores 3:
+    SM12_6_RO_WIN                       [trend] R$  -2,975.00 (21 trades)
+    SM10_1_MTR_WIN                      [trend] R$  -2,515.00 (15 trades)
+    SM2_2_TDB_TREND_WDO                 [trend] R$  -2,348.00 (2 trades)
+  Melhores 3:
+    SM12_4_DL_WDO                       [trend] R$     430.00 (5 trades)
+    SM9_1_BREAKOUT_MODE_WIN             [both] R$     510.94 (10 trades)
+    SM1_2_CLASSICA_TREND_WDO            [?] R$   1,278.00 (3 trades)
+
+  ============================================================
+  MÊS: 2023-12 | REGIME WIN: TENDENCIA
+  PnL Total: R$ 2,890.56 | Trades: 119
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  66 trades | WR  27.3% | PnL R$     566.12
+    consolidation  :   5 trades | WR  60.0% | PnL R$     730.00
+    both           :  48 trades | WR  35.4% | PnL R$   1,594.44
+  Piores 3:
+    SM12_6_RO_WIN                       [trend] R$  -2,090.00 (24 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -1,396.00 (4 trades)
+    SM10_1_MTR_WIN                      [trend] R$    -645.00 (5 trades)
+  Melhores 3:
+    SM12_3_SC_WDO                       [trend] R$   1,278.00 (3 trades)
+    SM12_4_DL_WDO                       [trend] R$   2,508.00 (8 trades)
+    SM12_2_MC_WIN                       [both] R$   2,825.00 (29 trades)
+
+  ============================================================
+  MÊS: 2024-01 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -6,683.22 | Trades: 158
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          : 101 trades | WR  23.8% | PnL R$  -4,195.87
+    consolidation  :   6 trades | WR  50.0% | PnL R$  -1,194.00
+    both           :  51 trades | WR  35.3% | PnL R$  -1,293.35
+  Piores 3:
+    SM12_4_DL_WDO                       [trend] R$  -6,462.00 (13 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -2,422.00 (3 trades)
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$  -1,194.00 (6 trades)
+  Melhores 3:
+    SM11_1_WEDGE_WIN                    [trend] R$   1,155.00 (13 trades)
+    SM12_3_SC_WIN                       [trend] R$   1,170.00 (8 trades)
+    SM10_1_MTR_WIN                      [trend] R$   1,605.00 (11 trades)
+
+  ============================================================
+  MÊS: 2024-02 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -2,085.22 | Trades: 116
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  72 trades | WR  29.2% | PnL R$  -4,231.33
+    consolidation  :   2 trades | WR  50.0% | PnL R$   1,483.84
+    both           :  42 trades | WR  35.7% | PnL R$     662.28
+  Piores 3:
+    SM12_4_DL_WDO                       [trend] R$  -3,890.00 (10 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -1,646.00 (4 trades)
+    SM1_2_CLASSICA_TREND_WDO            [?] R$  -1,048.00 (2 trades)
+  Melhores 3:
+    SM12_1_TFO_WDO                      [both] R$   1,076.00 (1 trades)
+    SM12_2_MC_WIN                       [both] R$   1,355.00 (27 trades)
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$   1,483.84 (2 trades)
+
+  ============================================================
+  MÊS: 2024-03 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -3,870.16 | Trades: 142
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  88 trades | WR  22.7% | PnL R$  -4,924.07
+    consolidation  :   3 trades | WR   0.0% | PnL R$    -422.00
+    both           :  51 trades | WR  37.3% | PnL R$   1,475.90
+  Piores 3:
+    SM2_2_TDB_TREND_WDO                 [trend] R$  -1,272.00 (3 trades)
+    SM12_6_RO_WIN                       [trend] R$  -1,260.00 (30 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -1,148.00 (2 trades)
+  Melhores 3:
+    SM12_1_TFO_WIN                      [both] R$     465.00 (1 trades)
+    SM11_1_WEDGE_WIN                    [trend] R$   1,100.00 (12 trades)
+    SM1_2_CLASSICA_TREND_WDO            [?] R$   1,676.27 (4 trades)
+
+  ============================================================
+  MÊS: 2024-04 | REGIME WIN: TENDENCIA_FRACA
+  PnL Total: R$ 11,790.42 | Trades: 146
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  87 trades | WR  26.4% | PnL R$   9,075.01
+    consolidation  :   5 trades | WR  40.0% | PnL R$  -1,327.31
+    both           :  54 trades | WR  40.7% | PnL R$   4,042.71
+  Piores 3:
+    SM12_4_DL_WDO                       [trend] R$  -1,488.00 (12 trades)
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$  -1,327.31 (5 trades)
+    SM10_1_MTR_WIN                      [trend] R$  -1,235.00 (7 trades)
+  Melhores 3:
+    SM5_1_SEGUNDA_BARRA_WIN             [trend] R$   3,276.33 (3 trades)
+    SM12_2_MC_WIN                       [both] R$   3,635.00 (27 trades)
+    SM5_2_SEGUNDA_BARRA_WDO             [trend] R$   5,271.68 (2 trades)
+
+  ============================================================
+  MÊS: 2024-05 | REGIME WIN: TENDENCIA
+  PnL Total: R$ 2,223.39 | Trades: 141
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  87 trades | WR  27.6% | PnL R$  -3,952.05
+    consolidation  :   4 trades | WR  50.0% | PnL R$     154.00
+    both           :  50 trades | WR  38.0% | PnL R$   6,021.44
+  Piores 3:
+    SM12_4_DL_WDO                       [trend] R$  -3,268.00 (7 trades)
+    SM2_2_TDB_TREND_WDO                 [trend] R$  -2,888.85 (4 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -1,174.00 (1 trades)
+  Melhores 3:
+    SM12_1_TFO_WDO                      [both] R$   1,754.00 (4 trades)
+    SM12_2_MC_WIN                       [both] R$   2,410.00 (28 trades)
+    SM12_6_RO_WIN                       [trend] R$   4,390.00 (36 trades)
+
+  ============================================================
+  MÊS: 2024-06 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -2,385.37 | Trades: 132
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  78 trades | WR  26.9% | PnL R$  -1,618.50
+    consolidation  :   6 trades | WR  50.0% | PnL R$    -684.79
+    both           :  48 trades | WR  31.2% | PnL R$     -82.07
+  Piores 3:
+    SM9_1_BREAKOUT_MODE_WIN             [both] R$  -3,031.99 (3 trades)
+    SM12_3_SC_WDO                       [trend] R$  -1,722.00 (3 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -1,572.00 (3 trades)
+  Melhores 3:
+    SM12_3_SC_WIN                       [trend] R$   1,330.00 (4 trades)
+    SM12_2_MC_WIN                       [both] R$   1,650.00 (22 trades)
+    SM12_4_DL_WDO                       [trend] R$   3,072.00 (10 trades)
+
+  ============================================================
+  MÊS: 2024-07 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -13,313.45 | Trades: 156
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  83 trades | WR  24.1% | PnL R$  -4,454.55
+    consolidation  :   8 trades | WR  12.5% | PnL R$  -1,032.42
+    both           :  65 trades | WR  13.8% | PnL R$  -7,826.47
+  Piores 3:
+    SM12_2_MC_WIN                       [both] R$  -7,280.00 (34 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -3,546.00 (4 trades)
+    SM12_4_DL_WDO                       [trend] R$  -3,064.00 (11 trades)
+  Melhores 3:
+    SM1_2_CLASSICA_TREND_WDO            [?] R$   1,448.55 (5 trades)
+    SM10_1_MTR_WIN                      [trend] R$   2,425.00 (9 trades)
+    SM5_2_SEGUNDA_BARRA_WDO             [trend] R$   3,283.20 (4 trades)
+
+  ============================================================
+  MÊS: 2024-08 | REGIME WIN: TENDENCIA
+  PnL Total: R$ 29,456.87 | Trades: 160
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  84 trades | WR  40.5% | PnL R$  16,227.47
+    consolidation  :  10 trades | WR  60.0% | PnL R$  11,674.25
+    both           :  66 trades | WR  31.8% | PnL R$   1,555.16
+  Piores 3:
+    SM11_1_WEDGE_WIN                    [trend] R$  -1,757.50 (15 trades)
+    SM12_1_TFO_WDO                      [both] R$  -1,598.00 (2 trades)
+    SM2_2_TDB_TREND_WDO                 [trend] R$    -464.67 (2 trades)
+  Melhores 3:
+    SM12_3_SC_WDO                       [trend] R$   2,676.00 (1 trades)
+    SM5_2_SEGUNDA_BARRA_WDO             [trend] R$   7,086.13 (4 trades)
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$  11,674.25 (10 trades)
+
+  ============================================================
+  MÊS: 2024-09 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -14,603.88 | Trades: 152
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  90 trades | WR  30.0% | PnL R$  -8,238.20
+    consolidation  :   5 trades | WR  20.0% | PnL R$  -5,885.93
+    both           :  57 trades | WR  28.1% | PnL R$    -479.75
+  Piores 3:
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$  -5,885.93 (5 trades)
+    SM12_4_DL_WDO                       [trend] R$  -4,062.00 (13 trades)
+    SM2_2_TDB_TREND_WDO                 [trend] R$  -2,298.00 (2 trades)
+  Melhores 3:
+    SM5_1_SEGUNDA_BARRA_WIN             [trend] R$     848.00 (2 trades)
+    SM12_1_TFO_WDO                      [both] R$   2,176.00 (1 trades)
+    SM12_6_RO_WIN                       [trend] R$   5,870.00 (22 trades)
+
+  ============================================================
+  MÊS: 2024-10 | REGIME WIN: TENDENCIA_FRACA
+  PnL Total: R$ 8,564.75 | Trades: 162
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  93 trades | WR  32.3% | PnL R$   8,724.80
+    consolidation  :   4 trades | WR  25.0% | PnL R$      32.76
+    both           :  65 trades | WR  32.3% | PnL R$    -192.81
+  Piores 3:
+    SM12_2_MC_WIN                       [both] R$  -2,285.00 (33 trades)
+    SM5_2_SEGUNDA_BARRA_WDO             [trend] R$  -1,283.20 (1 trades)
+    SM12_3_SC_WIN                       [trend] R$    -720.00 (6 trades)
+  Melhores 3:
+    SM6_1_PULLBACK_TREND_WIN            [trend] R$   1,515.00 (5 trades)
+    SM12_4_DL_WDO                       [trend] R$   1,560.00 (10 trades)
+    SM5_1_SEGUNDA_BARRA_WIN             [trend] R$   4,500.67 (7 trades)
+
+  ============================================================
+  MÊS: 2024-11 | REGIME WIN: TENDENCIA
+  PnL Total: R$ -8,767.35 | Trades: 139
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  78 trades | WR  21.8% | PnL R$  -9,099.50
+    consolidation  :   6 trades | WR  50.0% | PnL R$   1,858.66
+    both           :  55 trades | WR  30.9% | PnL R$  -1,526.51
+  Piores 3:
+    SM12_4_DL_WDO                       [trend] R$  -3,742.00 (8 trades)
+    SM6_1_PULLBACK_TREND_WIN            [trend] R$  -2,705.00 (7 trades)
+    SM11_1_WEDGE_WIN                    [trend] R$  -1,975.00 (11 trades)
+  Melhores 3:
+    SM9_2_BREAKOUT_MODE_WDO             [both] R$     907.87 (6 trades)
+    SM12_6_RO_WIN                       [trend] R$   1,737.50 (31 trades)
+    SM8_1_RANGE_FADER_WDO               [consolidation] R$   1,858.66 (6 trades)
+
+  ============================================================
+  MÊS: 2024-12 | REGIME WIN: TENDENCIA
+  PnL Total: R$ 37,435.61 | Trades: 148
+  ────────────────────────────────────────────────────────────
+  Por tipo de instância:
+    trend          :  91 trades | WR  26.4% | PnL R$  19,024.89
+    consolidation  :   5 trades | WR  40.0% | PnL R$   4,360.15
+    both           :  52 trades | WR  48.1% | PnL R$  14,050.56
+  Piores 3:
+    SM6_1_PULLBACK_TREND_WIN            [trend] R$  -2,740.00 (10 trades)
+    SM3_2_MOMENTUM_VOLTADINHA_WDO       [trend] R$  -2,272.00 (3 trades)
+    SM12_1_TFO_WDO                      [both] R$  -2,124.00 (1 trades)
+  Melhores 3:
+    SM12_2_MC_WIN                       [both] R$   5,770.00 (24 trades)
+    SM12_3_SC_WDO                       [trend] R$   6,456.00 (6 trades)
+    SM12_4_DL_WDO                       [trend] R$   7,164.00 (14 trades)
+
+======================================================================
+  RESUMO: PERFORMANCE POR REGIME DE MERCADO
+======================================================================
+
+  REGIME: TENDENCIA (15 meses: 2023-07, 2023-08, 2023-10, 2023-11, 2023-12, 2024-01, 2024-02, 2024-03, 2024-05, 2024-06, 2024-07, 2024-08, 2024-09, 2024-11, 2024-12)
+    PnL Total: R$    11,344.05 | Trades: 2158
+    PnL instâncias TREND:        R$    -8,369.78
+    PnL instâncias CONSOLIDATION: R$     7,286.05
+    PnL instâncias BOTH:          R$    12,427.77
+
+  REGIME: TENDENCIA_FRACA (3 meses: 2023-09, 2024-04, 2024-10)
+    PnL Total: R$    13,962.10 | Trades: 435
+    PnL instâncias TREND:        R$    13,826.68
+    PnL instâncias CONSOLIDATION: R$      -568.55
+    PnL instâncias BOTH:          R$       703.97
+
+  Resultado salvo em etapa9_investigacao_profunda_resultado.json

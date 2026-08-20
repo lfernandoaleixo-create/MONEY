@@ -1,0 +1,3112 @@
+{
+  "resumo": {
+    "total_decisoes": 1946,
+    "aprovadas": 1030,
+    "rejeitadas": 916,
+    "violacoes": 0,
+    "total_trades": 771,
+    "total_pnl": 88028.55958395271,
+    "max_exposicao_win": 1,
+    "max_exposicao_wdo": 1,
+    "max_exposicao_total": 2,
+    "reducoes_correlacao": 36
+  },
+  "motivos_rejeicao": {
+    "Perdeu preced\u00eancia para outra inst\u00e2ncia": 246,
+    "Limite de posi\u00e7\u00f5es WIN atingido (1)": 332,
+    "Limite de posi\u00e7\u00f5es WDO atingido (1)": 27,
+    "Inst\u00e2ncia j\u00e1 tem ordens pendentes no mercado": 310,
+    "Inst\u00e2ncia j\u00e1 posicionada": 1
+  },
+  "violacoes": [],
+  "decisoes_por_instancia": {
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "approved": 35,
+      "rejected": 3
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "approved": 27,
+      "rejected": 2
+    },
+    "SM12_1_TFO_WIN": {
+      "approved": 6,
+      "rejected": 21
+    },
+    "SM12_6_RO_WIN": {
+      "approved": 193,
+      "rejected": 125
+    },
+    "SM11_1_WEDGE_WIN": {
+      "approved": 85,
+      "rejected": 57
+    },
+    "SM12_4_DL_WDO": {
+      "approved": 66,
+      "rejected": 8
+    },
+    "SM12_2_MC_WIN": {
+      "approved": 128,
+      "rejected": 68
+    },
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "approved": 49,
+      "rejected": 4
+    },
+    "SM12_1_TFO_WDO": {
+      "approved": 5,
+      "rejected": 13
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "approved": 21,
+      "rejected": 9
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "approved": 51,
+      "rejected": 271
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "approved": 14,
+      "rejected": 0
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "approved": 38,
+      "rejected": 6
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "approved": 61,
+      "rejected": 4
+    },
+    "SM10_1_MTR_WIN": {
+      "approved": 55,
+      "rejected": 35
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "approved": 14,
+      "rejected": 1
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "approved": 62,
+      "rejected": 246
+    },
+    "SM12_3_SC_WDO": {
+      "approved": 32,
+      "rejected": 3
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "approved": 57,
+      "rejected": 21
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "approved": 12,
+      "rejected": 5
+    },
+    "SM12_3_SC_WIN": {
+      "approved": 19,
+      "rejected": 14
+    }
+  },
+  "exposure_tracker_sample": [
+    {
+      "date": "2024-05-06 00:00:00",
+      "bar": 1,
+      "event": "OPEN",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-06 00:00:00",
+      "bar": 1,
+      "event": "OPEN",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-06 00:00:00",
+      "bar": 2,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-06 00:00:00",
+      "bar": 4,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-06 00:00:00",
+      "bar": 5,
+      "event": "OPEN",
+      "instance_id": "SM12_4_DL_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-06 00:00:00",
+      "bar": 7,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-07 00:00:00",
+      "bar": 8,
+      "event": "OPEN",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-07 00:00:00",
+      "bar": 8,
+      "event": "OPEN",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-07 00:00:00",
+      "bar": 9,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-07 00:00:00",
+      "bar": 10,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-07 00:00:00",
+      "bar": 11,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-07 00:00:00",
+      "bar": 12,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-07 00:00:00",
+      "bar": 13,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-08 00:00:00",
+      "bar": 14,
+      "event": "OPEN",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-08 00:00:00",
+      "bar": 15,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-08 00:00:00",
+      "bar": 18,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-08 00:00:00",
+      "bar": 23,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-08 00:00:00",
+      "bar": 24,
+      "event": "OPEN",
+      "instance_id": "SM12_4_DL_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-08 00:00:00",
+      "bar": 25,
+      "event": "OPEN",
+      "instance_id": "SM7_1_MOMENTUM_BREAKOUT_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-09 00:00:00",
+      "bar": 29,
+      "event": "OPEN",
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-10 00:00:00",
+      "bar": 33,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-10 00:00:00",
+      "bar": 35,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-10 00:00:00",
+      "bar": 37,
+      "event": "OPEN",
+      "instance_id": "SM12_4_DL_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-10 00:00:00",
+      "bar": 38,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-10 00:00:00",
+      "bar": 39,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-10 00:00:00",
+      "bar": 40,
+      "event": "OPEN",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-13 00:00:00",
+      "bar": 41,
+      "event": "OPEN",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-13 00:00:00",
+      "bar": 42,
+      "event": "OPEN",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-13 00:00:00",
+      "bar": 43,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-13 00:00:00",
+      "bar": 44,
+      "event": "OPEN",
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-13 00:00:00",
+      "bar": 49,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-14 00:00:00",
+      "bar": 51,
+      "event": "OPEN",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-14 00:00:00",
+      "bar": 53,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-14 00:00:00",
+      "bar": 58,
+      "event": "OPEN",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-14 00:00:00",
+      "bar": 62,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-15 00:00:00",
+      "bar": 63,
+      "event": "OPEN",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-15 00:00:00",
+      "bar": 64,
+      "event": "OPEN",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-15 00:00:00",
+      "bar": 65,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-15 00:00:00",
+      "bar": 66,
+      "event": "OPEN",
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-15 00:00:00",
+      "bar": 73,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-15 00:00:00",
+      "bar": 74,
+      "event": "OPEN",
+      "instance_id": "SM12_3_SC_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-16 00:00:00",
+      "bar": 78,
+      "event": "OPEN",
+      "instance_id": "SM12_1_TFO_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-16 00:00:00",
+      "bar": 80,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-16 00:00:00",
+      "bar": 81,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-16 00:00:00",
+      "bar": 82,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-16 00:00:00",
+      "bar": 83,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-17 00:00:00",
+      "bar": 87,
+      "event": "OPEN",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-17 00:00:00",
+      "bar": 90,
+      "event": "OPEN",
+      "instance_id": "SM12_4_DL_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-17 00:00:00",
+      "bar": 91,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-17 00:00:00",
+      "bar": 94,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-17 00:00:00",
+      "bar": 95,
+      "event": "OPEN",
+      "instance_id": "SM12_4_DL_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-17 00:00:00",
+      "bar": 96,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-20 00:00:00",
+      "bar": 97,
+      "event": "OPEN",
+      "instance_id": "SM7_1_MOMENTUM_BREAKOUT_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-20 00:00:00",
+      "bar": 98,
+      "event": "OPEN",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-20 00:00:00",
+      "bar": 99,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-20 00:00:00",
+      "bar": 102,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-20 00:00:00",
+      "bar": 105,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-20 00:00:00",
+      "bar": 107,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-21 00:00:00",
+      "bar": 109,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-21 00:00:00",
+      "bar": 110,
+      "event": "OPEN",
+      "instance_id": "SM10_1_MTR_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-21 00:00:00",
+      "bar": 111,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-21 00:00:00",
+      "bar": 112,
+      "event": "OPEN",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-21 00:00:00",
+      "bar": 114,
+      "event": "OPEN",
+      "instance_id": "SM10_1_MTR_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-22 00:00:00",
+      "bar": 115,
+      "event": "OPEN",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-22 00:00:00",
+      "bar": 117,
+      "event": "OPEN",
+      "instance_id": "SM12_4_DL_WDO",
+      "asset": "WDO",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    },
+    {
+      "date": "2024-05-22 00:00:00",
+      "bar": 119,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-22 00:00:00",
+      "bar": 120,
+      "event": "OPEN",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-22 00:00:00",
+      "bar": 121,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-22 00:00:00",
+      "bar": 122,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-23 00:00:00",
+      "bar": 123,
+      "event": "OPEN",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-23 00:00:00",
+      "bar": 125,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-23 00:00:00",
+      "bar": 128,
+      "event": "OPEN",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-23 00:00:00",
+      "bar": 130,
+      "event": "OPEN",
+      "instance_id": "SM12_3_SC_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-23 00:00:00",
+      "bar": 133,
+      "event": "OPEN",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-24 00:00:00",
+      "bar": 134,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-24 00:00:00",
+      "bar": 135,
+      "event": "OPEN",
+      "instance_id": "SM10_1_MTR_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-24 00:00:00",
+      "bar": 137,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-24 00:00:00",
+      "bar": 138,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-24 00:00:00",
+      "bar": 143,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-24 00:00:00",
+      "bar": 144,
+      "event": "OPEN",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-27 00:00:00",
+      "bar": 146,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-27 00:00:00",
+      "bar": 147,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-27 00:00:00",
+      "bar": 149,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-27 00:00:00",
+      "bar": 150,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-28 00:00:00",
+      "bar": 151,
+      "event": "OPEN",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-28 00:00:00",
+      "bar": 152,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-28 00:00:00",
+      "bar": 154,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-28 00:00:00",
+      "bar": 155,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-28 00:00:00",
+      "bar": 156,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-28 00:00:00",
+      "bar": 157,
+      "event": "OPEN",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-29 00:00:00",
+      "bar": 158,
+      "event": "OPEN",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-29 00:00:00",
+      "bar": 159,
+      "event": "OPEN",
+      "instance_id": "SM12_2_MC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-29 00:00:00",
+      "bar": 164,
+      "event": "OPEN",
+      "instance_id": "SM12_3_SC_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-29 00:00:00",
+      "bar": 165,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-29 00:00:00",
+      "bar": 167,
+      "event": "OPEN",
+      "instance_id": "SM10_1_MTR_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-29 00:00:00",
+      "bar": 168,
+      "event": "OPEN",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-31 00:00:00",
+      "bar": 169,
+      "event": "OPEN",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-31 00:00:00",
+      "bar": 171,
+      "event": "OPEN",
+      "instance_id": "SM12_6_RO_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 0,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-31 00:00:00",
+      "bar": 174,
+      "event": "OPEN",
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "asset": "WDO",
+      "win_positions": 0,
+      "wdo_positions": 1,
+      "total_positions": 1
+    },
+    {
+      "date": "2024-05-31 00:00:00",
+      "bar": 175,
+      "event": "OPEN",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "asset": "WIN",
+      "win_positions": 1,
+      "wdo_positions": 1,
+      "total_positions": 2
+    }
+  ],
+  "decision_log_sample": [
+    {
+      "bar": 1,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 1,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": 1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 1,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM12_1_TFO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 2,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 3,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 4,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 5,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM12_4_DL_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 6,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 7,
+      "date": "2024-05-06 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 8,
+      "date": "2024-05-07 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "Lote reduzido por correla\u00e7\u00e3o WIN\u00d7WDO (10 \u2192 5)",
+      "adjusted_qty": 5
+    },
+    {
+      "bar": 8,
+      "date": "2024-05-07 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": -1,
+      "qty": 8,
+      "approved": true,
+      "reason": "Lote reduzido por correla\u00e7\u00e3o WIN\u00d7WDO (8 \u2192 4)",
+      "adjusted_qty": 4
+    },
+    {
+      "bar": 9,
+      "date": "2024-05-07 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 10,
+      "date": "2024-05-07 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 11,
+      "date": "2024-05-07 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 12,
+      "date": "2024-05-07 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 13,
+      "date": "2024-05-07 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 14,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 14,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": 1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 14,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_1_TFO_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 15,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 16,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 17,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 18,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 19,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 20,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 21,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 22,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 23,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 24,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_4_DL_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 25,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM7_1_MOMENTUM_BREAKOUT_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 25,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 26,
+      "date": "2024-05-08 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 27,
+      "date": "2024-05-09 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 28,
+      "date": "2024-05-09 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 28,
+      "date": "2024-05-09 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 29,
+      "date": "2024-05-09 00:00:00",
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 30,
+      "date": "2024-05-09 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 31,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": -1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 32,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 32,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM1_2_CLASSICA_TREND_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 33,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 34,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 35,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 36,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 37,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM12_4_DL_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 38,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 39,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 40,
+      "date": "2024-05-10 00:00:00",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 41,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "direction": -1,
+      "qty": 20,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 41,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM12_1_TFO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 42,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 43,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 44,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 44,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 45,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 45,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 46,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 47,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 48,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 49,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 50,
+      "date": "2024-05-13 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 51,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 52,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM3_2_MOMENTUM_VOLTADINHA_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 53,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 53,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 54,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 55,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 55,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 56,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 57,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 58,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 59,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 60,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 60,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 60,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 5
+    },
+    {
+      "bar": 60,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WDO atingido (1)",
+      "adjusted_qty": 5
+    },
+    {
+      "bar": 61,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 61,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WDO atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 62,
+      "date": "2024-05-14 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 63,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 64,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 64,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 65,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 66,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 67,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 68,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 68,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 69,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 70,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 71,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 72,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 73,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 74,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM12_3_SC_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 75,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 76,
+      "date": "2024-05-15 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 77,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": -1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 78,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 78,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM12_1_TFO_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 79,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM1_2_CLASSICA_TREND_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WDO atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 80,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 81,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 82,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 83,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 84,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 85,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 86,
+      "date": "2024-05-16 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 87,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "direction": -1,
+      "qty": 20,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 87,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_1_TFO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 88,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 89,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 90,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_4_DL_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 91,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 92,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 93,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 94,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 95,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_4_DL_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 96,
+      "date": "2024-05-17 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 97,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM7_1_MOMENTUM_BREAKOUT_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 98,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": 1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 98,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM12_1_TFO_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 98,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM12_1_TFO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 99,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 100,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 101,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 102,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 103,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 104,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 105,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 106,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 107,
+      "date": "2024-05-20 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 108,
+      "date": "2024-05-21 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 109,
+      "date": "2024-05-21 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 110,
+      "date": "2024-05-21 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 111,
+      "date": "2024-05-21 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 112,
+      "date": "2024-05-21 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 113,
+      "date": "2024-05-21 00:00:00",
+      "instance_id": "SM12_3_SC_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 114,
+      "date": "2024-05-21 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 115,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 115,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": 1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 116,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM2_1_TDB_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 117,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM12_4_DL_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 118,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 119,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 120,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 121,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 122,
+      "date": "2024-05-22 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 123,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": -1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 124,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WDO atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 125,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 126,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 127,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 127,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 128,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Inst\u00e2ncia j\u00e1 tem ordens pendentes no mercado",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 128,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Inst\u00e2ncia j\u00e1 tem ordens pendentes no mercado",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 129,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 130,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM12_3_SC_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 131,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 132,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 133,
+      "date": "2024-05-23 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 134,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 135,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 135,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 136,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 137,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 138,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 139,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 140,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 141,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 142,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 143,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 144,
+      "date": "2024-05-24 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 145,
+      "date": "2024-05-27 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 145,
+      "date": "2024-05-27 00:00:00",
+      "instance_id": "SM1_2_CLASSICA_TREND_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 146,
+      "date": "2024-05-27 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 147,
+      "date": "2024-05-27 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 148,
+      "date": "2024-05-27 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 149,
+      "date": "2024-05-27 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 150,
+      "date": "2024-05-27 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 151,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "direction": -1,
+      "qty": 8,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 151,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM12_1_TFO_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Perdeu preced\u00eancia para outra inst\u00e2ncia",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 152,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 153,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 154,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 155,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 156,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 157,
+      "date": "2024-05-28 00:00:00",
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 158,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 159,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 160,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 161,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 162,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 163,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM12_3_SC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 164,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM12_3_SC_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 165,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 166,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM12_2_MC_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": false,
+      "reason": "Limite de posi\u00e7\u00f5es WIN atingido (1)",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 167,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM10_1_MTR_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 168,
+      "date": "2024-05-29 00:00:00",
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 169,
+      "date": "2024-05-31 00:00:00",
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 170,
+      "date": "2024-05-31 00:00:00",
+      "instance_id": "SM12_4_DL_WDO",
+      "direction": -1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    },
+    {
+      "bar": 171,
+      "date": "2024-05-31 00:00:00",
+      "instance_id": "SM12_6_RO_WIN",
+      "direction": 1,
+      "qty": 10,
+      "approved": true,
+      "reason": "",
+      "adjusted_qty": 0
+    }
+  ]
+}

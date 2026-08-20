@@ -1,0 +1,1115 @@
+{
+  "diagnostics": {
+    "SM10_1_MTR_WIN": {
+      "sm_family": "SM10",
+      "asset": "WIN",
+      "n_trades": 170,
+      "total_pnl": 1687.5,
+      "win_rate": 0.2529411764705882,
+      "avg_win": 712.4418604651163,
+      "avg_loss": -227.93307086614172,
+      "rr_real": 3.1256625366290622,
+      "profit_factor": 1.05829518956732,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 9,
+          "pnl": 2675.0,
+          "win_rate": 0.4444444444444444,
+          "avg_pnl": 297.22222222222223
+        },
+        "TTR": {
+          "count": 21,
+          "pnl": -995.0,
+          "win_rate": 0.23809523809523808,
+          "avg_pnl": -47.38095238095238
+        },
+        "TIGHT_CHANNEL": {
+          "count": 2,
+          "pnl": 1570.0,
+          "win_rate": 1.0,
+          "avg_pnl": 785.0
+        },
+        "PULLBACK": {
+          "count": 14,
+          "pnl": 60.0,
+          "win_rate": 0.2857142857142857,
+          "avg_pnl": 4.285714285714286
+        },
+        "BROAD_CHANNEL": {
+          "count": 37,
+          "pnl": -1177.5,
+          "win_rate": 0.21621621621621623,
+          "avg_pnl": -31.824324324324323
+        },
+        "BROAD_TR": {
+          "count": 47,
+          "pnl": 515.0,
+          "win_rate": 0.2127659574468085,
+          "avg_pnl": 10.957446808510639
+        },
+        "TRANSICAO": {
+          "count": 40,
+          "pnl": -960.0,
+          "win_rate": 0.25,
+          "avg_pnl": -24.0
+        }
+      }
+    },
+    "SM11_1_WEDGE_WIN": {
+      "sm_family": "SM11",
+      "asset": "WIN",
+      "n_trades": 203,
+      "total_pnl": 4952.5,
+      "win_rate": 0.27586206896551724,
+      "avg_win": 835.3125,
+      "avg_loss": -284.5238095238095,
+      "rr_real": 2.935826359832636,
+      "profit_factor": 1.1184100418410041,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 12,
+          "pnl": 680.0,
+          "win_rate": 0.25,
+          "avg_pnl": 56.666666666666664
+        },
+        "TTR": {
+          "count": 4,
+          "pnl": -260.0,
+          "win_rate": 0.25,
+          "avg_pnl": -65.0
+        },
+        "TIGHT_CHANNEL": {
+          "count": 70,
+          "pnl": -5870.0,
+          "win_rate": 0.22857142857142856,
+          "avg_pnl": -83.85714285714286
+        },
+        "PULLBACK": {
+          "count": 43,
+          "pnl": 5222.5,
+          "win_rate": 0.37209302325581395,
+          "avg_pnl": 121.45348837209302
+        },
+        "BROAD_CHANNEL": {
+          "count": 27,
+          "pnl": 2945.0,
+          "win_rate": 0.2962962962962963,
+          "avg_pnl": 109.07407407407408
+        },
+        "BROAD_TR": {
+          "count": 10,
+          "pnl": 1230.0,
+          "win_rate": 0.3,
+          "avg_pnl": 123.0
+        },
+        "TRANSICAO": {
+          "count": 37,
+          "pnl": 1005.0,
+          "win_rate": 0.24324324324324326,
+          "avg_pnl": 27.16216216216216
+        }
+      }
+    },
+    "SM12_1_TFO_WDO": {
+      "sm_family": "SM12",
+      "asset": "WDO",
+      "n_trades": 16,
+      "total_pnl": 2466.0,
+      "win_rate": 0.4375,
+      "avg_win": 1304.5714285714287,
+      "avg_loss": -740.6666666666666,
+      "rr_real": 1.7613475633277615,
+      "profit_factor": 1.36993699369937,
+      "diagnosis": "SAUDAVEL (ganha em todos os estados)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 7,
+          "pnl": 2332.0,
+          "win_rate": 0.5714285714285714,
+          "avg_pnl": 333.14285714285717
+        },
+        "TIGHT_CHANNEL": {
+          "count": 4,
+          "pnl": 2354.0,
+          "win_rate": 0.5,
+          "avg_pnl": 588.5
+        },
+        "BROAD_CHANNEL": {
+          "count": 2,
+          "pnl": -2248.0,
+          "win_rate": 0.0,
+          "avg_pnl": -1124.0
+        },
+        "TRANSICAO": {
+          "count": 3,
+          "pnl": 28.0,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": 9.333333333333334
+        }
+      }
+    },
+    "SM12_1_TFO_WIN": {
+      "sm_family": "SM12",
+      "asset": "WIN",
+      "n_trades": 16,
+      "total_pnl": 640.0,
+      "win_rate": 0.3125,
+      "avg_win": 793.0,
+      "avg_loss": -302.27272727272725,
+      "rr_real": 2.6234586466165415,
+      "profit_factor": 1.1924812030075187,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "TIGHT_CHANNEL": {
+          "count": 2,
+          "pnl": 1427.5,
+          "win_rate": 0.5,
+          "avg_pnl": 713.75
+        },
+        "PULLBACK": {
+          "count": 1,
+          "pnl": 735.0,
+          "win_rate": 1.0,
+          "avg_pnl": 735.0
+        },
+        "BROAD_CHANNEL": {
+          "count": 5,
+          "pnl": 1335.0,
+          "win_rate": 0.6,
+          "avg_pnl": 267.0
+        },
+        "BROAD_TR": {
+          "count": 2,
+          "pnl": -820.0,
+          "win_rate": 0.0,
+          "avg_pnl": -410.0
+        },
+        "TRANSICAO": {
+          "count": 6,
+          "pnl": -2037.5,
+          "win_rate": 0.0,
+          "avg_pnl": -339.5833333333333
+        }
+      }
+    },
+    "SM12_2_MC_WIN": {
+      "sm_family": "SM12",
+      "asset": "WIN",
+      "n_trades": 515,
+      "total_pnl": 11167.5,
+      "win_rate": 0.3300970873786408,
+      "avg_win": 595.1617647058823,
+      "avg_loss": -260.8985507246377,
+      "rr_real": 2.281199964709803,
+      "profit_factor": 1.1240695478280192,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 26,
+          "pnl": 6750.0,
+          "win_rate": 0.5,
+          "avg_pnl": 259.61538461538464
+        },
+        "TTR": {
+          "count": 14,
+          "pnl": -1710.0,
+          "win_rate": 0.21428571428571427,
+          "avg_pnl": -122.14285714285714
+        },
+        "TIGHT_CHANNEL": {
+          "count": 101,
+          "pnl": 2525.0,
+          "win_rate": 0.3564356435643564,
+          "avg_pnl": 25.0
+        },
+        "PULLBACK": {
+          "count": 80,
+          "pnl": -4757.5,
+          "win_rate": 0.25,
+          "avg_pnl": -59.46875
+        },
+        "BROAD_CHANNEL": {
+          "count": 117,
+          "pnl": 7367.5,
+          "win_rate": 0.36752136752136755,
+          "avg_pnl": 62.97008547008547
+        },
+        "BROAD_TR": {
+          "count": 53,
+          "pnl": -2775.0,
+          "win_rate": 0.2830188679245283,
+          "avg_pnl": -52.35849056603774
+        },
+        "TRANSICAO": {
+          "count": 124,
+          "pnl": 3767.5,
+          "win_rate": 0.3225806451612903,
+          "avg_pnl": 30.383064516129032
+        }
+      }
+    },
+    "SM12_3_SC_WDO": {
+      "sm_family": "SM12",
+      "asset": "WDO",
+      "n_trades": 56,
+      "total_pnl": 8106.0,
+      "win_rate": 0.32142857142857145,
+      "avg_win": 1728.7777777777778,
+      "avg_loss": -605.578947368421,
+      "rr_real": 2.8547521100102364,
+      "profit_factor": 1.352250999478533,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 8,
+          "pnl": 358.0,
+          "win_rate": 0.25,
+          "avg_pnl": 44.75
+        },
+        "TTR": {
+          "count": 2,
+          "pnl": 1452.0,
+          "win_rate": 0.5,
+          "avg_pnl": 726.0
+        },
+        "TIGHT_CHANNEL": {
+          "count": 8,
+          "pnl": 7158.0,
+          "win_rate": 0.5,
+          "avg_pnl": 894.75
+        },
+        "PULLBACK": {
+          "count": 12,
+          "pnl": -3388.0,
+          "win_rate": 0.25,
+          "avg_pnl": -282.3333333333333
+        },
+        "BROAD_CHANNEL": {
+          "count": 9,
+          "pnl": -266.0,
+          "win_rate": 0.2222222222222222,
+          "avg_pnl": -29.555555555555557
+        },
+        "BROAD_TR": {
+          "count": 7,
+          "pnl": -868.0,
+          "win_rate": 0.14285714285714285,
+          "avg_pnl": -124.0
+        },
+        "TRANSICAO": {
+          "count": 10,
+          "pnl": 3660.0,
+          "win_rate": 0.5,
+          "avg_pnl": 366.0
+        }
+      }
+    },
+    "SM12_3_SC_WIN": {
+      "sm_family": "SM12",
+      "asset": "WIN",
+      "n_trades": 63,
+      "total_pnl": 3095.0,
+      "win_rate": 0.25396825396825395,
+      "avg_win": 935.0,
+      "avg_loss": -252.4468085106383,
+      "rr_real": 3.703750526759376,
+      "profit_factor": 1.2608512431521282,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 6,
+          "pnl": 1350.0,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": 225.0
+        },
+        "TTR": {
+          "count": 4,
+          "pnl": -1530.0,
+          "win_rate": 0.0,
+          "avg_pnl": -382.5
+        },
+        "TIGHT_CHANNEL": {
+          "count": 7,
+          "pnl": 3365.0,
+          "win_rate": 0.42857142857142855,
+          "avg_pnl": 480.7142857142857
+        },
+        "PULLBACK": {
+          "count": 13,
+          "pnl": -375.0,
+          "win_rate": 0.23076923076923078,
+          "avg_pnl": -28.846153846153847
+        },
+        "BROAD_CHANNEL": {
+          "count": 15,
+          "pnl": 1245.0,
+          "win_rate": 0.26666666666666666,
+          "avg_pnl": 83.0
+        },
+        "BROAD_TR": {
+          "count": 9,
+          "pnl": -1335.0,
+          "win_rate": 0.1111111111111111,
+          "avg_pnl": -148.33333333333334
+        },
+        "TRANSICAO": {
+          "count": 9,
+          "pnl": 375.0,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": 41.666666666666664
+        }
+      }
+    },
+    "SM12_4_DL_WDO": {
+      "sm_family": "SM12",
+      "asset": "WDO",
+      "n_trades": 180,
+      "total_pnl": -16696.0,
+      "win_rate": 0.2611111111111111,
+      "avg_win": 1267.4893617021276,
+      "avg_loss": -573.4436090225564,
+      "rr_real": 2.210312124434664,
+      "profit_factor": 0.7810877432212724,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 20,
+          "pnl": 7420.0,
+          "win_rate": 0.4,
+          "avg_pnl": 371.0
+        },
+        "TTR": {
+          "count": 5,
+          "pnl": 130.0,
+          "win_rate": 0.4,
+          "avg_pnl": 26.0
+        },
+        "TIGHT_CHANNEL": {
+          "count": 31,
+          "pnl": -294.0,
+          "win_rate": 0.2903225806451613,
+          "avg_pnl": -9.483870967741936
+        },
+        "PULLBACK": {
+          "count": 24,
+          "pnl": -2114.0,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": -88.08333333333333
+        },
+        "BROAD_CHANNEL": {
+          "count": 34,
+          "pnl": 196.0,
+          "win_rate": 0.35294117647058826,
+          "avg_pnl": 5.764705882352941
+        },
+        "BROAD_TR": {
+          "count": 22,
+          "pnl": -13578.0,
+          "win_rate": 0.045454545454545456,
+          "avg_pnl": -617.1818181818181
+        },
+        "TRANSICAO": {
+          "count": 44,
+          "pnl": -8456.0,
+          "win_rate": 0.1590909090909091,
+          "avg_pnl": -192.1818181818182
+        }
+      }
+    },
+    "SM12_6_RO_WIN": {
+      "sm_family": "SM12",
+      "asset": "WIN",
+      "n_trades": 491,
+      "total_pnl": 17627.5,
+      "win_rate": 0.26476578411405294,
+      "avg_win": 867.25,
+      "avg_loss": -263.4764542936288,
+      "rr_real": 3.291565473374336,
+      "profit_factor": 1.185328286810703,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 34,
+          "pnl": 9840.0,
+          "win_rate": 0.38235294117647056,
+          "avg_pnl": 289.4117647058824
+        },
+        "TTR": {
+          "count": 27,
+          "pnl": -5015.0,
+          "win_rate": 0.14814814814814814,
+          "avg_pnl": -185.74074074074073
+        },
+        "TIGHT_CHANNEL": {
+          "count": 34,
+          "pnl": 7102.5,
+          "win_rate": 0.38235294117647056,
+          "avg_pnl": 208.89705882352942
+        },
+        "PULLBACK": {
+          "count": 60,
+          "pnl": -7340.0,
+          "win_rate": 0.15,
+          "avg_pnl": -122.33333333333333
+        },
+        "BROAD_CHANNEL": {
+          "count": 114,
+          "pnl": 7150.0,
+          "win_rate": 0.2982456140350877,
+          "avg_pnl": 62.719298245614034
+        },
+        "BROAD_TR": {
+          "count": 96,
+          "pnl": 8200.0,
+          "win_rate": 0.3125,
+          "avg_pnl": 85.41666666666667
+        },
+        "TRANSICAO": {
+          "count": 126,
+          "pnl": -2310.0,
+          "win_rate": 0.21428571428571427,
+          "avg_pnl": -18.333333333333332
+        }
+      }
+    },
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "sm_family": "SM1",
+      "asset": "WIN",
+      "n_trades": 116,
+      "total_pnl": -846.5102810667304,
+      "win_rate": 0.16379310344827586,
+      "avg_win": 304.7285015616033,
+      "avg_loss": -68.41599804883704,
+      "rr_real": 4.4540532953137735,
+      "profit_factor": 0.8724434289789865,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 1,
+          "pnl": 847.8293615006842,
+          "win_rate": 1.0,
+          "avg_pnl": 847.8293615006842
+        },
+        "TIGHT_CHANNEL": {
+          "count": 20,
+          "pnl": 764.4608374845411,
+          "win_rate": 0.2,
+          "avg_pnl": 38.22304187422706
+        },
+        "PULLBACK": {
+          "count": 16,
+          "pnl": -431.2493915145169,
+          "win_rate": 0.1875,
+          "avg_pnl": -26.953086969657306
+        },
+        "BROAD_CHANNEL": {
+          "count": 27,
+          "pnl": -1545.186877553555,
+          "win_rate": 0.07407407407407407,
+          "avg_pnl": -57.22914361309463
+        },
+        "BROAD_TR": {
+          "count": 21,
+          "pnl": -553.6067272155196,
+          "win_rate": 0.14285714285714285,
+          "avg_pnl": -26.362225105500936
+        },
+        "TRANSICAO": {
+          "count": 31,
+          "pnl": 71.2425162316359,
+          "win_rate": 0.1935483870967742,
+          "avg_pnl": 2.2981456848914807
+        }
+      }
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "sm_family": "SM1",
+      "asset": "WDO",
+      "n_trades": 85,
+      "total_pnl": 6491.71663904394,
+      "win_rate": 0.2,
+      "avg_win": 979.0822406928029,
+      "avg_loss": -149.30413901078987,
+      "rr_real": 6.557636293137506,
+      "profit_factor": 1.6394090732843767,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 4,
+          "pnl": 4553.111965670545,
+          "win_rate": 0.75,
+          "avg_pnl": 1138.2779914176363
+        },
+        "TIGHT_CHANNEL": {
+          "count": 9,
+          "pnl": -221.41999999995824,
+          "win_rate": 0.1111111111111111,
+          "avg_pnl": -24.60222222221758
+        },
+        "PULLBACK": {
+          "count": 18,
+          "pnl": 1129.5287712481058,
+          "win_rate": 0.2222222222222222,
+          "avg_pnl": 62.75159840267255
+        },
+        "BROAD_CHANNEL": {
+          "count": 16,
+          "pnl": -364.44080997733545,
+          "win_rate": 0.1875,
+          "avg_pnl": -22.777550623583465
+        },
+        "BROAD_TR": {
+          "count": 16,
+          "pnl": -451.1791842309867,
+          "win_rate": 0.125,
+          "avg_pnl": -28.19869901443667
+        },
+        "TRANSICAO": {
+          "count": 22,
+          "pnl": 1846.1158963335693,
+          "win_rate": 0.18181818181818182,
+          "avg_pnl": 83.91435892425315
+        }
+      }
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "sm_family": "SM2",
+      "asset": "WIN",
+      "n_trades": 39,
+      "total_pnl": -6444.999999999971,
+      "win_rate": 0.2564102564102564,
+      "avg_win": 460.0000000000029,
+      "avg_loss": -380.86206896551727,
+      "rr_real": 1.2077863286555077,
+      "profit_factor": 0.41647804436396824,
+      "diagnosis": "PROBLEMA_INTERNO (perde em todos os estados)",
+      "state_analysis": {
+        "TTR": {
+          "count": 3,
+          "pnl": 65.0,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": 21.666666666666668
+        },
+        "TIGHT_CHANNEL": {
+          "count": 8,
+          "pnl": -2453.333333333343,
+          "win_rate": 0.125,
+          "avg_pnl": -306.6666666666679
+        },
+        "PULLBACK": {
+          "count": 4,
+          "pnl": -1630.0,
+          "win_rate": 0.0,
+          "avg_pnl": -407.5
+        },
+        "BROAD_CHANNEL": {
+          "count": 16,
+          "pnl": -913.3333333332848,
+          "win_rate": 0.375,
+          "avg_pnl": -57.0833333333303
+        },
+        "BROAD_TR": {
+          "count": 2,
+          "pnl": 200.0,
+          "win_rate": 0.5,
+          "avg_pnl": 100.0
+        },
+        "TRANSICAO": {
+          "count": 6,
+          "pnl": -1713.333333333343,
+          "win_rate": 0.16666666666666666,
+          "avg_pnl": -285.5555555555572
+        }
+      }
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "sm_family": "SM2",
+      "asset": "WDO",
+      "n_trades": 36,
+      "total_pnl": -8597.272949583807,
+      "win_rate": 0.2777777777777778,
+      "avg_win": 1437.6727050416193,
+      "avg_loss": -883.6153846153846,
+      "rr_real": 1.627034488164103,
+      "profit_factor": 0.6257824954477319,
+      "diagnosis": "PROBLEMA_INTERNO (perde em todos os estados)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 3,
+          "pnl": 1401.812038235883,
+          "win_rate": 0.6666666666666666,
+          "avg_pnl": 467.270679411961
+        },
+        "TTR": {
+          "count": 1,
+          "pnl": 292.66666666660603,
+          "win_rate": 1.0,
+          "avg_pnl": 292.66666666660603
+        },
+        "TIGHT_CHANNEL": {
+          "count": 11,
+          "pnl": -7014.0,
+          "win_rate": 0.18181818181818182,
+          "avg_pnl": -637.6363636363636
+        },
+        "PULLBACK": {
+          "count": 3,
+          "pnl": -1722.0,
+          "win_rate": 0.0,
+          "avg_pnl": -574.0
+        },
+        "BROAD_CHANNEL": {
+          "count": 9,
+          "pnl": -3532.666666666697,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": -392.5185185185219
+        },
+        "BROAD_TR": {
+          "count": 3,
+          "pnl": 6944.666666666606,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": 2314.8888888888687
+        },
+        "TRANSICAO": {
+          "count": 6,
+          "pnl": -4967.751654486205,
+          "win_rate": 0.16666666666666666,
+          "avg_pnl": -827.9586090810341
+        }
+      }
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "sm_family": "SM3",
+      "asset": "WDO",
+      "n_trades": 42,
+      "total_pnl": -12446.0,
+      "win_rate": 0.23809523809523808,
+      "avg_win": 1297.2,
+      "avg_loss": -794.3125,
+      "rr_real": 1.6331103942088285,
+      "profit_factor": 0.5103469981902589,
+      "diagnosis": "PROBLEMA_INTERNO (perde em todos os estados)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 1,
+          "pnl": 1176.0,
+          "win_rate": 1.0,
+          "avg_pnl": 1176.0
+        },
+        "TIGHT_CHANNEL": {
+          "count": 4,
+          "pnl": -3446.0,
+          "win_rate": 0.0,
+          "avg_pnl": -861.5
+        },
+        "PULLBACK": {
+          "count": 3,
+          "pnl": 578.0,
+          "win_rate": 0.3333333333333333,
+          "avg_pnl": 192.66666666666666
+        },
+        "BROAD_CHANNEL": {
+          "count": 13,
+          "pnl": -6450.0,
+          "win_rate": 0.15384615384615385,
+          "avg_pnl": -496.15384615384613
+        },
+        "BROAD_TR": {
+          "count": 8,
+          "pnl": -2942.0,
+          "win_rate": 0.25,
+          "avg_pnl": -367.75
+        },
+        "TRANSICAO": {
+          "count": 13,
+          "pnl": -1362.0,
+          "win_rate": 0.3076923076923077,
+          "avg_pnl": -104.76923076923077
+        }
+      }
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "sm_family": "SM5",
+      "asset": "WIN",
+      "n_trades": 58,
+      "total_pnl": 17991.6901363035,
+      "win_rate": 0.5344827586206896,
+      "avg_win": 1147.0706495581774,
+      "avg_loss": -650.6481481481482,
+      "rr_real": 1.7629661328060788,
+      "profit_factor": 2.0241463006292015,
+      "diagnosis": "SAUDAVEL (ganha em todos os estados)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 1,
+          "pnl": 1118.333333333314,
+          "win_rate": 1.0,
+          "avg_pnl": 1118.333333333314
+        },
+        "TIGHT_CHANNEL": {
+          "count": 7,
+          "pnl": 5509.999999999942,
+          "win_rate": 0.5714285714285714,
+          "avg_pnl": 787.1428571428488
+        },
+        "PULLBACK": {
+          "count": 5,
+          "pnl": 1968.6261686836951,
+          "win_rate": 0.4,
+          "avg_pnl": 393.725233736739
+        },
+        "BROAD_CHANNEL": {
+          "count": 15,
+          "pnl": 4142.294980761086,
+          "win_rate": 0.6,
+          "avg_pnl": 276.1529987174057
+        },
+        "BROAD_TR": {
+          "count": 7,
+          "pnl": 1882.0,
+          "win_rate": 0.5714285714285714,
+          "avg_pnl": 268.85714285714283
+        },
+        "TRANSICAO": {
+          "count": 23,
+          "pnl": 3370.435653525463,
+          "win_rate": 0.4782608695652174,
+          "avg_pnl": 146.5406805880636
+        }
+      }
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "sm_family": "SM5",
+      "asset": "WDO",
+      "n_trades": 43,
+      "total_pnl": 8090.4384359433,
+      "win_rate": 0.5581395348837209,
+      "avg_win": 1273.7349348309715,
+      "avg_loss": -1183.115789473685,
+      "rr_real": 1.0765936404226326,
+      "profit_factor": 1.3599077563233253,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 3,
+          "pnl": 641.0666666666859,
+          "win_rate": 0.6666666666666666,
+          "avg_pnl": 213.68888888889532
+        },
+        "TIGHT_CHANNEL": {
+          "count": 9,
+          "pnl": 5395.733333333271,
+          "win_rate": 0.6666666666666666,
+          "avg_pnl": 599.525925925919
+        },
+        "PULLBACK": {
+          "count": 5,
+          "pnl": -2052.3183843127176,
+          "win_rate": 0.4,
+          "avg_pnl": -410.46367686254354
+        },
+        "BROAD_CHANNEL": {
+          "count": 12,
+          "pnl": 3249.4234869226602,
+          "win_rate": 0.5833333333333334,
+          "avg_pnl": 270.78529057688837
+        },
+        "BROAD_TR": {
+          "count": 5,
+          "pnl": 744.0,
+          "win_rate": 0.6,
+          "avg_pnl": 148.8
+        },
+        "TRANSICAO": {
+          "count": 9,
+          "pnl": 112.53333333340083,
+          "win_rate": 0.4444444444444444,
+          "avg_pnl": 12.503703703711203
+        }
+      }
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "sm_family": "SM6",
+      "asset": "WIN",
+      "n_trades": 152,
+      "total_pnl": -10870.0,
+      "win_rate": 0.19736842105263158,
+      "avg_win": 607.3333333333334,
+      "avg_loss": -238.44262295081967,
+      "rr_real": 2.5470837630342618,
+      "profit_factor": 0.6263320728772774,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 8,
+          "pnl": 1370.0,
+          "win_rate": 0.25,
+          "avg_pnl": 171.25
+        },
+        "TTR": {
+          "count": 6,
+          "pnl": -1490.0,
+          "win_rate": 0.0,
+          "avg_pnl": -248.33333333333334
+        },
+        "TIGHT_CHANNEL": {
+          "count": 49,
+          "pnl": -345.0,
+          "win_rate": 0.2857142857142857,
+          "avg_pnl": -7.040816326530612
+        },
+        "PULLBACK": {
+          "count": 28,
+          "pnl": -1570.0,
+          "win_rate": 0.21428571428571427,
+          "avg_pnl": -56.07142857142857
+        },
+        "BROAD_CHANNEL": {
+          "count": 31,
+          "pnl": -5055.0,
+          "win_rate": 0.0967741935483871,
+          "avg_pnl": -163.06451612903226
+        },
+        "BROAD_TR": {
+          "count": 4,
+          "pnl": -300.0,
+          "win_rate": 0.25,
+          "avg_pnl": -75.0
+        },
+        "TRANSICAO": {
+          "count": 26,
+          "pnl": -3480.0,
+          "win_rate": 0.15384615384615385,
+          "avg_pnl": -133.84615384615384
+        }
+      }
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "sm_family": "SM7",
+      "asset": "WIN",
+      "n_trades": 79,
+      "total_pnl": 2815.0,
+      "win_rate": 0.31645569620253167,
+      "avg_win": 499.4,
+      "avg_loss": -179.07407407407408,
+      "rr_real": 2.7887900723888315,
+      "profit_factor": 1.2911065149948293,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 8,
+          "pnl": 3630.0,
+          "win_rate": 0.875,
+          "avg_pnl": 453.75
+        },
+        "TTR": {
+          "count": 7,
+          "pnl": -335.0,
+          "win_rate": 0.2857142857142857,
+          "avg_pnl": -47.857142857142854
+        },
+        "TIGHT_CHANNEL": {
+          "count": 4,
+          "pnl": -330.0,
+          "win_rate": 0.25,
+          "avg_pnl": -82.5
+        },
+        "PULLBACK": {
+          "count": 13,
+          "pnl": -815.0,
+          "win_rate": 0.15384615384615385,
+          "avg_pnl": -62.69230769230769
+        },
+        "BROAD_CHANNEL": {
+          "count": 9,
+          "pnl": 2535.0,
+          "win_rate": 0.7777777777777778,
+          "avg_pnl": 281.6666666666667
+        },
+        "BROAD_TR": {
+          "count": 14,
+          "pnl": -1220.0,
+          "win_rate": 0.14285714285714285,
+          "avg_pnl": -87.14285714285714
+        },
+        "TRANSICAO": {
+          "count": 24,
+          "pnl": -650.0,
+          "win_rate": 0.16666666666666666,
+          "avg_pnl": -27.083333333333332
+        }
+      }
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "sm_family": "SM8",
+      "asset": "WDO",
+      "n_trades": 108,
+      "total_pnl": 2899.201102960804,
+      "win_rate": 0.3888888888888889,
+      "avg_win": 929.7166408517849,
+      "avg_loss": -547.7105729214267,
+      "rr_real": 1.6974597293106481,
+      "profit_factor": 1.080201645924958,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 13,
+          "pnl": 9560.299176134038,
+          "win_rate": 0.46153846153846156,
+          "avg_pnl": 735.4076289333875
+        },
+        "TTR": {
+          "count": 1,
+          "pnl": -724.0,
+          "win_rate": 0.0,
+          "avg_pnl": -724.0
+        },
+        "TIGHT_CHANNEL": {
+          "count": 19,
+          "pnl": -1574.0675636423985,
+          "win_rate": 0.47368421052631576,
+          "avg_pnl": -82.84566124433677
+        },
+        "PULLBACK": {
+          "count": 17,
+          "pnl": 335.5290524831544,
+          "win_rate": 0.29411764705882354,
+          "avg_pnl": 19.737003087244375
+        },
+        "BROAD_CHANNEL": {
+          "count": 20,
+          "pnl": 2770.0,
+          "win_rate": 0.5,
+          "avg_pnl": 138.5
+        },
+        "BROAD_TR": {
+          "count": 18,
+          "pnl": -4338.691216764557,
+          "win_rate": 0.2777777777777778,
+          "avg_pnl": -241.03840093136427
+        },
+        "TRANSICAO": {
+          "count": 20,
+          "pnl": -3129.8683452494333,
+          "win_rate": 0.35,
+          "avg_pnl": -156.49341726247167
+        }
+      }
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "sm_family": "SM9",
+      "asset": "WIN",
+      "n_trades": 85,
+      "total_pnl": -5543.944005378187,
+      "win_rate": 0.5058823529411764,
+      "avg_win": 260.2906976744186,
+      "avg_loss": -398.486762032814,
+      "rr_real": 0.6531978536666786,
+      "profit_factor": 0.6687501835158852,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "TTR": {
+          "count": 5,
+          "pnl": -2171.870674013422,
+          "win_rate": 0.0,
+          "avg_pnl": -434.3741348026844
+        },
+        "TIGHT_CHANNEL": {
+          "count": 23,
+          "pnl": -2933.897258344892,
+          "win_rate": 0.4782608695652174,
+          "avg_pnl": -127.5607503628214
+        },
+        "PULLBACK": {
+          "count": 19,
+          "pnl": 1640.3895217621466,
+          "win_rate": 0.7368421052631579,
+          "avg_pnl": 86.33629061906035
+        },
+        "BROAD_CHANNEL": {
+          "count": 9,
+          "pnl": -1728.7594428473676,
+          "win_rate": 0.4444444444444444,
+          "avg_pnl": -192.0843825385964
+        },
+        "BROAD_TR": {
+          "count": 3,
+          "pnl": -24.280257321428564,
+          "win_rate": 0.6666666666666666,
+          "avg_pnl": -8.093419107142855
+        },
+        "TRANSICAO": {
+          "count": 26,
+          "pnl": -325.5258946132235,
+          "win_rate": 0.46153846153846156,
+          "avg_pnl": -12.520226715893212
+        }
+      }
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "sm_family": "SM9",
+      "asset": "WDO",
+      "n_trades": 57,
+      "total_pnl": -5881.023262653123,
+      "win_rate": 0.38596491228070173,
+      "avg_win": 708.3636363636364,
+      "avg_loss": -613.2863789329464,
+      "rr_real": 1.1550291359741502,
+      "profit_factor": 0.7260183140408946,
+      "diagnosis": "PROBLEMA_CONTEXTO (ganha em alguns, perde em outros)",
+      "state_analysis": {
+        "SPIKE": {
+          "count": 4,
+          "pnl": 2804.0,
+          "win_rate": 1.0,
+          "avg_pnl": 701.0
+        },
+        "TTR": {
+          "count": 6,
+          "pnl": -533.6313438679499,
+          "win_rate": 0.5,
+          "avg_pnl": -88.93855731132498
+        },
+        "TIGHT_CHANNEL": {
+          "count": 11,
+          "pnl": -2555.8026416193134,
+          "win_rate": 0.09090909090909091,
+          "avg_pnl": -232.34569469266486
+        },
+        "PULLBACK": {
+          "count": 7,
+          "pnl": 2882.0,
+          "win_rate": 0.7142857142857143,
+          "avg_pnl": 411.7142857142857
+        },
+        "BROAD_CHANNEL": {
+          "count": 12,
+          "pnl": -3040.3211280112155,
+          "win_rate": 0.4166666666666667,
+          "avg_pnl": -253.36009400093462
+        },
+        "BROAD_TR": {
+          "count": 3,
+          "pnl": -1522.0,
+          "win_rate": 0.0,
+          "avg_pnl": -507.3333333333333
+        },
+        "TRANSICAO": {
+          "count": 13,
+          "pnl": -4191.268149154645,
+          "win_rate": 0.23076923076923078,
+          "avg_pnl": -322.40524224266494
+        }
+      }
+    }
+  },
+  "summary": {
+    "total_instances": 21,
+    "problema_interno": 3,
+    "problema_contexto": 16,
+    "saudavel": 2,
+    "investigar": 0
+  }
+}

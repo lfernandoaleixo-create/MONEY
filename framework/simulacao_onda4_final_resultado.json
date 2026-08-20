@@ -1,0 +1,29 @@
+{
+  "simulacoes": [
+    {
+      "name": "SM10 MTR WIN",
+      "asset": "WIN",
+      "lot_size": 10,
+      "trades": 48,
+      "pf": 1.64,
+      "wr": 35.4,
+      "equity": 4510.0,
+      "max_dd": 2855.0
+    },
+    {
+      "name": "SM11 Wedge WIN",
+      "asset": "WIN",
+      "lot_size": 10,
+      "trades": 71,
+      "pf": 1.76,
+      "wr": 32.4,
+      "equity": 8605.0,
+      "max_dd": 2695.0
+    }
+  ],
+  "consolidado": {
+    "total_trades": 119,
+    "total_equity": 13115.0,
+    "media_mensal": 2185.83
+  }
+}

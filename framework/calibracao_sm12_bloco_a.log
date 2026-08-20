@@ -1,0 +1,60 @@
+nohup: ignoring input
+
+============================================================
+SM12.1 TFO — WIN
+============================================================
+  Combinações: 432
+  Testados: 432 | Aprovados: 324
+  MELHOR: PF=1.80 | Trades=21 | WR=0.4% | Eq=R$444
+  Params: {'spike_max_bar_index': 5, 'spike_body_pct': 0.5, 'spike_min_range_atr': 0.5, 'stop_atr_mult': 0.8, 'target_rr': 2.5, 'time_stop_bars': 20, 'spike_min_bars': 2, 'use_spike_midpoint_stop': True, 'trail_trigger_mult': 1.0, 'expiracao_barras': 2, 'time_start': datetime.time(9, 5), 'time_end': datetime.time(10, 30)}
+
+============================================================
+SM12.1 TFO — WDO
+============================================================
+  Combinações: 432
+  Testados: 432 | Aprovados: 36
+  MELHOR: PF=1.66 | Trades=15 | WR=0.5% | Eq=R$464
+  Params: {'spike_max_bar_index': 5, 'spike_body_pct': 0.5, 'spike_min_range_atr': 0.5, 'stop_atr_mult': 0.8, 'target_rr': 1.5, 'time_stop_bars': 15, 'spike_min_bars': 2, 'use_spike_midpoint_stop': True, 'trail_trigger_mult': 1.0, 'expiracao_barras': 2, 'time_start': datetime.time(9, 5), 'time_end': datetime.time(10, 30)}
+
+============================================================
+SM12.3 SPIKE & CHANNEL — WIN
+============================================================
+  Combinações: 864
+  Testados: 864 | Aprovados: 70
+  MELHOR: PF=2.55 | Trades=24 | WR=0.4% | Eq=R$629
+  Params: {'spike_min_bars': 3, 'spike_body_pct': 0.45, 'spike_min_range_atr': 0.7, 'spike_same_dir_pct': 0.75, 'channel_min_bars': 6, 'pullback_max_depth_atr': 1.5, 'stop_atr_mult': 1.2, 'target_rr': 2.5, 'tight_ema_side_pct': 0.65, 'signal_min_body_pct': 0.3, 'signal_close_favor': True, 'use_measured_move': False, 'trail_trigger_mult': 1.0, 'time_stop_bars': 25, 'expiracao_barras': 2, 'veto_three_pushes': True, 'max_trades_per_channel': 2, 'time_start': datetime.time(9, 15), 'time_end': datetime.time(16, 30)}
+
+============================================================
+SM12.3 SPIKE & CHANNEL — WDO
+============================================================
+  Combinações: 864
+  Testados: 864 | Aprovados: 52
+  MELHOR: PF=2.60 | Trades=21 | WR=0.5% | Eq=R$1210
+  Params: {'spike_min_bars': 2, 'spike_body_pct': 0.55, 'spike_min_range_atr': 0.5, 'spike_same_dir_pct': 0.75, 'channel_min_bars': 8, 'pullback_max_depth_atr': 1.5, 'stop_atr_mult': 1.2, 'target_rr': 2.5, 'tight_ema_side_pct': 0.65, 'signal_min_body_pct': 0.3, 'signal_close_favor': True, 'use_measured_move': False, 'trail_trigger_mult': 1.0, 'time_stop_bars': 25, 'expiracao_barras': 2, 'veto_three_pushes': True, 'max_trades_per_channel': 2, 'time_start': datetime.time(9, 15), 'time_end': datetime.time(16, 30)}
+
+============================================================
+SM12.6 RETORNO À ORIGEM — WIN
+============================================================
+  Combinações: 648
+  Testados: 648 | Aprovados: 3
+  MELHOR: PF=1.35 | Trades=136 | WR=0.3% | Eq=R$966
+  Params: {'channel_min_bars': 10, 'channel_ema_side_pct': 0.55, 'max_bars_for_signal': 5, 'stop_atr_mult': 1.2, 'target_rr': 2.5, 'time_stop_bars': 20, 'tl_break_ema_cross': True, 'max_bars_for_tl_break': 20, 'signal_min_body_pct': 0.3, 'use_origin_target': True, 'trail_trigger_mult': 1.0, 'expiracao_barras': 3, 'time_start': datetime.time(9, 30), 'time_end': datetime.time(16, 30)}
+
+============================================================
+SM12.6 RETORNO À ORIGEM — WDO
+============================================================
+  Combinações: 648
+  Testados: 648 | Aprovados: 0
+
+
+============================================================
+RESUMO FINAL — SM12 BLOCO A
+============================================================
+  SM12_1_TFO_WIN           : APROVADO   | Aprovados: 324 | Melhor PF: 1.80 | Trades: 21
+  SM12_1_TFO_WDO           : APROVADO   | Aprovados:  36 | Melhor PF: 1.66 | Trades: 15
+  SM12_3_SC_WIN            : APROVADO   | Aprovados:  70 | Melhor PF: 2.55 | Trades: 24
+  SM12_3_SC_WDO            : APROVADO   | Aprovados:  52 | Melhor PF: 2.60 | Trades: 21
+  SM12_6_RO_WIN            : APROVADO   | Aprovados:   3 | Melhor PF: 1.35 | Trades: 136
+  SM12_6_RO_WDO            : REPROVADO  | Aprovados:   0 | Melhor PF: 0.00 | Trades: 0
+
+Resultados salvos em calibracao_sm12_bloco_a_resultado.json

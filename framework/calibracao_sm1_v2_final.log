@@ -1,0 +1,163 @@
+================================================================================
+  CALIBRAÇÃO SM1 v2 FINAL — A Clássica + Stop Adaptativo + Trailing BE
+  Início: 2026-07-21 23:41:32
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Trend WIN (SM1_1_CLASSICA_TREND_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Trend WIN
+  Combinações: 64
+  Tempo: 218.1s
+  Resultados com >=5 trades: 64
+    #1: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=12
+    #2: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=16
+    #3: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=20
+    #4: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=25
+    #5: PF=1.53, Trades=48, WR=27.1% | body=0.8, range_mult=1.2, time_stop=25
+  FASE 2 — Clássica Trend WIN
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 383.9s
+  Resultados com >=5 trades: 108
+    #1: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #3: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Trend WDO (SM1_2_CLASSICA_TREND_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Trend WDO
+  Combinações: 64
+  Tempo: 215.1s
+  Resu  Tempo: 216.1s
+  Resultados com >=5 trades: 64
+    #1: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=12
+    #2: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=16
+    #3: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=20
+    #4: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=25
+    #5: PF=1.98, Trades=36, WR=25.0% | body=0.65, range_mult=2.0, time_stop=12
+  FASE 2 — Clássica Trend WDO
+  Combinações: 108 (top 3   Tempo: 381.1s
+  Resu  Tempo: 383.4s
+  Resultados com >=5 trades: 108
+    #1: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #3: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Consol WIN (SM1_3_CLASSICA_CONSOL_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Consol WI  Tempo: 222.9s
+  Resu  Tempo: 222.7s
+  Resultados com >=5 trades: 0
+  Sem resultados da Fase 1. Pulando.
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Consol WDO (SM1_4_CLASSICA_CONSOL_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Consol WD  Tempo: 221.3s
+  Resu  Tempo: 221.5s
+  Resultados com >=5 trades: 0
+  Sem resultados da Fase 1. Pulando.
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Emendada WIN (SM1_9_CLASSICA_EMENDADA_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Emendada WI  Tempo: 220.2s
+  Resu  Tempo: 219.6s
+  Resultados com >=5 trades: 64
+    #1: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=12
+    #2: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=16
+    #3: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=20
+    #4: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=25
+    #5: PF=1.53, Trades=48, WR=27.1% | body=0.8, range_mult=1.2, time_stop=25
+  FASE 2 — Clássica Emendada WIN
+  Combinações: 108 (top 3   Tempo: 383.6s
+  Resultados com >=5 trades: 108
+    #1: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #3: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Emendada WDO (SM1_10_CLASSICA_EMENDADA_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Emendada WDO
+  Combinações: 64
+  Tempo: 216.7s
+  Resultados com >=5 trades: 64
+    #1: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=12
+    #2: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=16
+    #3: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=20
+    #4: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=25
+    #5: PF=1.73, Trades=45, WR=24.4% | body=0.55, range_mult=2.0, time_stop=12
+  FASE 2 — Clássica Emendada WDO
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 378.2s
+  Resultados com >=5 trades: 108
+    #1: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #3: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+
+================================================================================
+  CALIBRAÇÃO SM1 v2 CONCLUÍDA — 47.4 minutos
+================================================================================
+  Clássica Trend WIN:
+    MELHOR: PF=3.17, Trades=35, WR=20.0%
+  Clássica Trend WDO:
+    MELHOR: PF=4.70, Trades=29, WR=24.1%
+  Clássica Consol WIN: SEM RESULTADOS
+  Clássica Consol WDO: SEM RESULTADOS
+  Clássica Emendada WIN:
+    MELHOR: PF=3.17, Trades=35, WR=20.0%
+  Clássica Emendada WDO:
+    MELHOR: PF=3.83, Trades=29, WR=24.1%
+  Resultados salvos em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_sm1_v2
+cao_resultados_sm1_v2

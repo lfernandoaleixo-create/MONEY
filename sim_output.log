@@ -1,0 +1,71 @@
+======================================================================
+SIMULAÇÃO COMPLETA — RELATÓRIO ATUALIZADO (21 INSTÂNCIAS)
+======================================================================
+
+======================================================================
+[SIMULAÇÃO] FASE 1: SM1-SM11 via DualAssetRunner (contínuo)
+======================================================================
+[DualRunner] Dados WIN: /home/ubuntu/projeto_trading/framework/calibracao_dados/WIN_6MESES_REPRESENTATIVOS.parquet (13824 barras)
+[DualRunner] Dados WDO: /home/ubuntu/projeto_trading/framework/calibracao_dados/WDO_6MESES_REPRESENTATIVOS.parquet (13824 barras)
+[DualRunner] Estratégias WIN: 8
+[DualRunner] Estratégias WDO: 6
+[DualRunner] Total instâncias: 14
+  [DualRunner] Dia 20: 2024-05-29 00:00:00 | Equity: R$ 1,153.38 | Trades: 48
+  [DualRunner] Dia 40: 2024-08-27 00:00:00 | Equity: R$ 13,790.03 | Trades: 125
+  [DualRunner] Dia 60: 2024-10-23 00:00:00 | Equity: R$ 21,178.06 | Trades: 196
+  [DualRunner] Dia 80: 2024-12-19 00:00:00 | Equity: R$ 33,031.97 | Trades: 269
+  [DualRunner] Dia 100: 2025-02-21 00:00:00 | Equity: R$ 48,237.64 | Trades: 366
+  [DualRunner] Dia 120: 2025-07-21 00:00:00 | Equity: R$ 52,506.87 | Trades: 429
+  → SM1-SM11: 467 trades, Equity: R$ 55,627.45
+
+======================================================================
+[SIMULAÇÃO] FASE 2: SM12 via simulação mês a mês (com reset)
+======================================================================
+  [SM12 Mensal] SM12_1_TFO_WIN (WIN, 10 minis)...
+    → SM12_1_TFO_WIN: 21 trades, R$ 2,525, MaxDD=R$ 2,465
+  [SM12 Mensal] SM12_1_TFO_WDO (WDO, 10 minis)...
+    → SM12_1_TFO_WDO: 15 trades, R$ 5,490, MaxDD=R$ 4,070
+  [SM12 Mensal] SM12_3_SC_WIN (WIN, 10 minis)...
+    → SM12_3_SC_WIN: 22 trades, R$ 5,480, MaxDD=R$ 1,775
+  [SM12 Mensal] SM12_3_SC_WDO (WDO, 10 minis)...
+    → SM12_3_SC_WDO: 18 trades, R$ 10,218, MaxDD=R$ 1,798
+  [SM12 Mensal] SM12_6_RO_WIN (WIN, 10 minis)...
+    → SM12_6_RO_WIN: 146 trades, R$ 15,990, MaxDD=R$ 4,680
+  [SM12 Mensal] SM12_2_MC_WIN (WIN, 10 minis)...
+    → SM12_2_MC_WIN: 176 trades, R$ 9,240, MaxDD=R$ 5,235
+  [SM12 Mensal] SM12_4_DL_WDO (WDO, 10 minis)...
+    → SM12_4_DL_WDO: 67 trades, R$ 12,792, MaxDD=R$ 5,208
+
+======================================================================
+[COMPILAÇÃO] Gerando dados para o relatório...
+======================================================================
+
+======================================================================
+RESUMO FINAL
+======================================================================
+  SM1 — A Clássica               WIN  | Trades=  33 | Resultado=R$      1,701 | MaxDD=R$      518 | Acertos=18%
+  SM1 — A Clássica               WDO  | Trades=  28 | Resultado=R$      6,218 | MaxDD=R$    1,680 | Acertos=17%
+  SM2 — Trade da Bunda           WIN  | Trades=  10 | Resultado=R$        623 | MaxDD=R$    1,588 | Acertos=50%
+  SM2 — Trade da Bunda           WDO  | Trades=  13 | Resultado=R$      2,392 | MaxDD=R$    3,842 | Acertos=38%
+  SM3 — Momentum                 WDO  | Trades=  14 | Resultado=R$      5,014 | MaxDD=R$    2,272 | Acertos=50%
+  SM5 — Segunda Barra            WIN  | Trades=  35 | Resultado=R$       -323 | MaxDD=R$    4,123 | Acertos=51%
+  SM5 — Segunda Barra            WDO  | Trades=  27 | Resultado=R$      3,531 | MaxDD=R$    4,469 | Acertos=48%
+  SM6 — Pullback Trend           WIN  | Trades=  43 | Resultado=R$      3,198 | MaxDD=R$    1,765 | Acertos=34%
+  SM7 — Momentum Breakout        WIN  | Trades=  24 | Resultado=R$      1,490 | MaxDD=R$      770 | Acertos=41%
+  SM8 — Range Fader              WDO  | Trades=  43 | Resultado=R$      5,177 | MaxDD=R$    8,648 | Acertos=37%
+  SM9 — Breakout Mode            WIN  | Trades=  37 | Resultado=R$      5,010 | MaxDD=R$    1,155 | Acertos=75%
+  SM9 — Breakout Mode            WDO  | Trades=  51 | Resultado=R$     11,886 | MaxDD=R$    2,332 | Acertos=47%
+  SM10 — MTR                     WIN  | Trades=  43 | Resultado=R$      2,785 | MaxDD=R$    2,855 | Acertos=32%
+  SM11 — Wedge                   WIN  | Trades=  66 | Resultado=R$      6,928 | MaxDD=R$    3,808 | Acertos=33%
+  SM12.1 — Trend From Open       WIN  | Trades=  21 | Resultado=R$      2,525 | MaxDD=R$    2,465 | Acertos=38%
+  SM12.1 — Trend From Open       WDO  | Trades=  15 | Resultado=R$      5,490 | MaxDD=R$    4,070 | Acertos=46%
+  SM12.3 — Spike & Channel       WIN  | Trades=  22 | Resultado=R$      5,480 | MaxDD=R$    1,775 | Acertos=40%
+  SM12.3 — Spike & Channel       WDO  | Trades=  18 | Resultado=R$     10,218 | MaxDD=R$    1,798 | Acertos=50%
+  SM12.6 — Retorno à Origem      WIN  | Trades= 146 | Resultado=R$     15,990 | MaxDD=R$    4,680 | Acertos=33%
+  SM12.2 — Micro Canal           WIN  | Trades= 176 | Resultado=R$      9,240 | MaxDD=R$    5,235 | Acertos=35%
+  SM12.4 — Dueling Lines         WDO  | Trades=  67 | Resultado=R$     12,792 | MaxDD=R$    5,208 | Acertos=29%
+
+  TOTAL PORTFÓLIO                     | Trades= 932 | Resultado=R$    117,362
+
+  Resultado salvo em: /home/ubuntu/projeto_trading/sim_relatorio_resultado.json
+======================================================================

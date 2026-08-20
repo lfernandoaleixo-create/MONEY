@@ -1,0 +1,211 @@
+{
+  "meses_representativos": [
+    "2024-05",
+    "2024-08",
+    "2024-10",
+    "2024-12",
+    "2025-02",
+    "2025-07"
+  ],
+  "pnl_meses_no_lab": 76993.68,
+  "pnl_meses_fora_lab": -55943.48,
+  "instancias_robustas": [
+    "SM11_1_WEDGE_WIN",
+    "SM12_1_TFO_WDO",
+    "SM12_1_TFO_WIN",
+    "SM12_2_MC_WIN",
+    "SM12_3_SC_WIN",
+    "SM12_6_RO_WIN",
+    "SM1_2_CLASSICA_TREND_WDO",
+    "SM5_1_SEGUNDA_BARRA_WIN",
+    "SM5_2_SEGUNDA_BARRA_WDO",
+    "SM7_1_MOMENTUM_BREAKOUT_WIN"
+  ],
+  "instancias_frageis": [
+    "SM10_1_MTR_WIN",
+    "SM12_3_SC_WDO",
+    "SM12_4_DL_WDO",
+    "SM1_1_CLASSICA_TREND_WIN",
+    "SM2_1_TDB_TREND_WIN",
+    "SM2_2_TDB_TREND_WDO",
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO",
+    "SM8_1_RANGE_FADER_WDO",
+    "SM9_1_BREAKOUT_MODE_WIN",
+    "SM9_2_BREAKOUT_MODE_WDO"
+  ],
+  "instancias_ruins": [
+    "SM6_1_PULLBACK_TREND_WIN"
+  ],
+  "pnl_portfolio_robusto_18m": 67548.99,
+  "pf_portfolio_robusto_18m": 1.22,
+  "comparacao_instancias": [
+    {
+      "instance_id": "SM10_1_MTR_WIN",
+      "pnl_in_lab": 1762.5,
+      "pnl_out_lab": -245.0,
+      "delta": -2007.5,
+      "trades_in": 31,
+      "trades_out": 129
+    },
+    {
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "pnl_in_lab": 2282.5,
+      "pnl_out_lab": 1470.0,
+      "delta": -812.5,
+      "trades_in": 51,
+      "trades_out": 150
+    },
+    {
+      "instance_id": "SM12_1_TFO_WDO",
+      "pnl_in_lab": 2574.0,
+      "pnl_out_lab": 2066.0,
+      "delta": -508.0,
+      "trades_in": 12,
+      "trades_out": 16
+    },
+    {
+      "instance_id": "SM12_1_TFO_WIN",
+      "pnl_in_lab": 4982.5,
+      "pnl_out_lab": 1352.5,
+      "delta": -3630.0,
+      "trades_in": 14,
+      "trades_out": 15
+    },
+    {
+      "instance_id": "SM12_2_MC_WIN",
+      "pnl_in_lab": 6242.5,
+      "pnl_out_lab": 3637.5,
+      "delta": -2605.0,
+      "trades_in": 116,
+      "trades_out": 395
+    },
+    {
+      "instance_id": "SM12_3_SC_WDO",
+      "pnl_in_lab": 8790.0,
+      "pnl_out_lab": -684.0,
+      "delta": -9474.0,
+      "trades_in": 15,
+      "trades_out": 41
+    },
+    {
+      "instance_id": "SM12_3_SC_WIN",
+      "pnl_in_lab": 1400.0,
+      "pnl_out_lab": 1695.0,
+      "delta": 295.0,
+      "trades_in": 12,
+      "trades_out": 51
+    },
+    {
+      "instance_id": "SM12_4_DL_WDO",
+      "pnl_in_lab": 5592.0,
+      "pnl_out_lab": -20890.0,
+      "delta": -26482.0,
+      "trades_in": 42,
+      "trades_out": 136
+    },
+    {
+      "instance_id": "SM12_6_RO_WIN",
+      "pnl_in_lab": 7055.0,
+      "pnl_out_lab": 11722.5,
+      "delta": 4667.5,
+      "trades_in": 119,
+      "trades_out": 364
+    },
+    {
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "pnl_in_lab": 590.9684120702732,
+      "pnl_out_lab": -1422.4786931370036,
+      "delta": -2013.4471052072768,
+      "trades_in": 22,
+      "trades_out": 93
+    },
+    {
+      "instance_id": "SM1_2_CLASSICA_TREND_WDO",
+      "pnl_in_lab": 4859.593508692462,
+      "pnl_out_lab": 1887.1352338358865,
+      "delta": -2972.4582748565754,
+      "trades_in": 20,
+      "trades_out": 64
+    },
+    {
+      "instance_id": "SM2_1_TDB_TREND_WIN",
+      "pnl_in_lab": 1110.000000000029,
+      "pnl_out_lab": -6765.0,
+      "delta": -7875.000000000029,
+      "trades_in": 8,
+      "trades_out": 33
+    },
+    {
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "pnl_in_lab": 1359.812038235792,
+      "pnl_out_lab": -9957.084987819599,
+      "delta": -11316.89702605539,
+      "trades_in": 11,
+      "trades_out": 25
+    },
+    {
+      "instance_id": "SM3_2_MOMENTUM_VOLTADINHA_WDO",
+      "pnl_in_lab": 8.0,
+      "pnl_out_lab": -11380.0,
+      "delta": -11388.0,
+      "trades_in": 8,
+      "trades_out": 33
+    },
+    {
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "pnl_in_lab": 2604.6261686837242,
+      "pnl_out_lab": 3765.0000000000146,
+      "delta": 1160.3738313162903,
+      "trades_in": 13,
+      "trades_out": 24
+    },
+    {
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "pnl_in_lab": 2819.733333333212,
+      "pnl_out_lab": 2317.9051026099714,
+      "delta": -501.8282307232407,
+      "trades_in": 8,
+      "trades_out": 21
+    },
+    {
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "pnl_in_lab": -1150.0,
+      "pnl_out_lab": -9515.0,
+      "delta": -8365.0,
+      "trades_in": 30,
+      "trades_out": 123
+    },
+    {
+      "instance_id": "SM7_1_MOMENTUM_BREAKOUT_WIN",
+      "pnl_in_lab": 1715.0,
+      "pnl_out_lab": 1100.0,
+      "delta": -615.0,
+      "trades_in": 15,
+      "trades_out": 64
+    },
+    {
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "pnl_in_lab": 16221.159741313611,
+      "pnl_out_lab": -8905.66261915067,
+      "delta": -25126.82236046428,
+      "trades_in": 23,
+      "trades_out": 72
+    },
+    {
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "pnl_in_lab": 43.520931825900334,
+      "pnl_out_lab": -5453.046779837896,
+      "delta": -5496.567711663796,
+      "trades_in": 16,
+      "trades_out": 67
+    },
+    {
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "pnl_in_lab": 6130.264229186008,
+      "pnl_out_lab": -11739.74634376265,
+      "delta": -17870.01057294866,
+      "trades_in": 20,
+      "trades_out": 35
+    }
+  ]
+}

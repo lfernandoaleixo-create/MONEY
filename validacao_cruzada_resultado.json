@@ -1,0 +1,186 @@
+{
+  "integrated": {
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "trades": 35,
+      "pnl": 14590.82
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "trades": 27,
+      "pnl": 3530.54
+    },
+    "SM11_1_WEDGE_WIN": {
+      "trades": 66,
+      "pnl": 6927.5
+    },
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "trades": 33,
+      "pnl": 1700.65
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "trades": 24,
+      "pnl": 1490.0
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "trades": 13,
+      "pnl": 2391.67
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "trades": 43,
+      "pnl": 8295.47
+    },
+    "SM10_1_MTR_WIN": {
+      "trades": 43,
+      "pnl": 2785.0
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "trades": 14,
+      "pnl": 5014.0
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "trades": 37,
+      "pnl": 5010.11
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "trades": 28,
+      "pnl": 6218.09
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "trades": 43,
+      "pnl": 3197.5
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "trades": 51,
+      "pnl": 11885.95
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "trades": 10,
+      "pnl": 852.5
+    }
+  },
+  "individual": {
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "trades": 35,
+      "pnl": 1668.39
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "trades": 29,
+      "pnl": 6144.09
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "trades": 12,
+      "pnl": 719.17
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "trades": 13,
+      "pnl": 1954.67
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "trades": 15,
+      "pnl": 3890.0
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "trades": 38,
+      "pnl": 13955.48
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "trades": 29,
+      "pnl": 3270.0
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "trades": 47,
+      "pnl": 4335.0
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "trades": 30,
+      "pnl": 1410.0
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "trades": 45,
+      "pnl": 10547.47
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "trades": 39,
+      "pnl": 3445.59
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "trades": 51,
+      "pnl": 11061.95
+    },
+    "SM10_1_MTR_WIN": {
+      "trades": 48,
+      "pnl": 4510.0
+    },
+    "SM11_1_WEDGE_WIN": {
+      "trades": 71,
+      "pnl": 10165.0
+    }
+  },
+  "total_integrated_pnl": 73889.8,
+  "total_individual_pnl": 77076.81,
+  "delta_total": -3187.0099999999948,
+  "discrepancias": [
+    {
+      "id": "SM3_2_MOMENTUM_VOLTADINHA_WDO",
+      "delta_trades": -1,
+      "delta_pnl": 1124.0,
+      "integ_trades": 14,
+      "indiv_trades": 15
+    },
+    {
+      "id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "delta_trades": -3,
+      "delta_pnl": 635.3400000000001,
+      "integ_trades": 35,
+      "indiv_trades": 38
+    },
+    {
+      "id": "SM6_1_PULLBACK_TREND_WIN",
+      "delta_trades": -4,
+      "delta_pnl": -1137.5,
+      "integ_trades": 43,
+      "indiv_trades": 47
+    },
+    {
+      "id": "SM7_1_MOMENTUM_BREAKOUT_WIN",
+      "delta_trades": -6,
+      "delta_pnl": 80.0,
+      "integ_trades": 24,
+      "indiv_trades": 30
+    },
+    {
+      "id": "SM8_1_RANGE_FADER_WDO",
+      "delta_trades": -2,
+      "delta_pnl": -2252.0,
+      "integ_trades": 43,
+      "indiv_trades": 45
+    },
+    {
+      "id": "SM9_1_BREAKOUT_MODE_WIN",
+      "delta_trades": -2,
+      "delta_pnl": 1564.5199999999995,
+      "integ_trades": 37,
+      "indiv_trades": 39
+    },
+    {
+      "id": "SM9_2_BREAKOUT_MODE_WDO",
+      "delta_trades": 0,
+      "delta_pnl": 824.0,
+      "integ_trades": 51,
+      "indiv_trades": 51
+    },
+    {
+      "id": "SM10_1_MTR_WIN",
+      "delta_trades": -5,
+      "delta_pnl": -1725.0,
+      "integ_trades": 43,
+      "indiv_trades": 48
+    },
+    {
+      "id": "SM11_1_WEDGE_WIN",
+      "delta_trades": -5,
+      "delta_pnl": -3237.5,
+      "integ_trades": 66,
+      "indiv_trades": 71
+    }
+  ]
+}

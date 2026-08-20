@@ -1,0 +1,148 @@
+{
+  "instance_id": "SM1_5_CLASSICA_EMENDADA_WIN",
+  "asset": "WIN",
+  "status": "APROVADA_IS",
+  "baseline_pf": 0.875917190749385,
+  "baseline_trades": 147,
+  "calibrated_pf": 1.3332784901678625,
+  "calibrated_trades": 157,
+  "calibrated_win_rate": 0.2929936305732484,
+  "calibrated_max_dd": 329.3148247486038,
+  "calibrated_net_pnl": 426.04179916538993,
+  "default_params": {
+    "body_ratio_min": 0.7,
+    "range_multiplier": 1.5,
+    "min_range_forca": 150,
+    "zona_tolerancia": 25
+  },
+  "calibrated_params": {
+    "body_ratio_min": 0.8,
+    "range_multiplier": 1.2,
+    "min_range_forca": 130,
+    "zona_tolerancia": 15
+  },
+  "grid_density_pct": 0.4475,
+  "total_combinations": 400,
+  "top10": [
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 150,
+        "zona_tolerancia": 10
+      },
+      "pf": 1.3522027781960535,
+      "trades": 152,
+      "wr": 0.29605263157894735,
+      "pnl": 434.6670478421671
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 150,
+        "zona_tolerancia": 15
+      },
+      "pf": 1.3513752261642913,
+      "trades": 152,
+      "wr": 0.29605263157894735,
+      "pnl": 439.45768556869007
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 100,
+        "zona_tolerancia": 10
+      },
+      "pf": 1.3360904005865548,
+      "trades": 161,
+      "wr": 0.2919254658385093,
+      "pnl": 427.2260731102636
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 130,
+        "zona_tolerancia": 10
+      },
+      "pf": 1.3346431992822578,
+      "trades": 157,
+      "wr": 0.2929936305732484,
+      "pnl": 422.251161438867
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 180,
+        "zona_tolerancia": 15
+      },
+      "pf": 1.3333612186483805,
+      "trades": 138,
+      "wr": 0.30434782608695654,
+      "pnl": 391.0663500867436
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 130,
+        "zona_tolerancia": 15
+      },
+      "pf": 1.3332784901678625,
+      "trades": 157,
+      "wr": 0.2929936305732484,
+      "pnl": 426.04179916538993
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 100,
+        "zona_tolerancia": 15
+      },
+      "pf": 1.3332204947266857,
+      "trades": 161,
+      "wr": 0.2919254658385093,
+      "pnl": 429.32132890883094
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 180,
+        "zona_tolerancia": 10
+      },
+      "pf": 1.3318076167995823,
+      "trades": 138,
+      "wr": 0.3115942028985507,
+      "pnl": 384.27571236022055
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 150,
+        "zona_tolerancia": 20
+      },
+      "pf": 1.323861222816768,
+      "trades": 152,
+      "wr": 0.2894736842105263,
+      "pnl": 411.68703498608096
+    },
+    {
+      "params": {
+        "body_ratio_min": 0.8,
+        "range_multiplier": 1.2,
+        "min_range_forca": 180,
+        "zona_tolerancia": 20
+      },
+      "pf": 1.3064391986281947,
+      "trades": 138,
+      "wr": 0.30434782608695654,
+      "pnl": 365.2956995041344
+    }
+  ]
+}

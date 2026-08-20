@@ -1,0 +1,74 @@
+{
+  "SM8_WDO": {
+    "trades": 45,
+    "pf": 1.8192542355189296,
+    "wr": 0.35555555555555557,
+    "net": 10547.467486604291,
+    "max_dd": 6379.69225470932,
+    "params": {
+      "stop_buffer_atr": 0.2,
+      "target_mode": "rr",
+      "max_rr": 3.0,
+      "trail_be_trigger": 0.5,
+      "expiracao_barras": 2,
+      "gate_absorcao": false,
+      "tr_min_bars": 6,
+      "tr_max_amplitude_atr": 2.5,
+      "max_bars_to_fail": 2,
+      "min_breakout_pct": 0.2,
+      "min_body_pct": 0.4,
+      "target_rr": 2.0,
+      "time_stop_bars": 8
+    }
+  },
+  "SM9_WIN": {
+    "trades": 39,
+    "pf": 1.6387339811265074,
+    "wr": 0.717948717948718,
+    "net": 3445.5918155043328,
+    "max_dd": 1966.2737554413034,
+    "params": {
+      "compression_max_bars": 20,
+      "entry_mode": "bilateral_oco",
+      "entry_buffer_ticks": 1,
+      "expiracao_barras": 5,
+      "stop_buffer_atr": 0.1,
+      "target_mode": "measured_move",
+      "target_rr": 2.0,
+      "trail_be_trigger": 1.0,
+      "gate_macro": false,
+      "compression_min_bars": 5,
+      "compression_max_range_atr": 1.2,
+      "compression_min_overlap": 0.6,
+      "target_mm_mult": 1.0,
+      "time_stop_bars": 7,
+      "stop_mode": "estrutural"
+    }
+  },
+  "SM9_WDO": {
+    "trades": 50,
+    "pf": 2.0312947485355646,
+    "wr": 0.46,
+    "net": 11498.461009497623,
+    "max_dd": 2716.0,
+    "params": {
+      "compression_max_bars": 20,
+      "entry_mode": "bilateral_oco",
+      "entry_buffer_ticks": 1,
+      "expiracao_barras": 5,
+      "stop_buffer_atr": 0.1,
+      "target_mode": "measured_move",
+      "target_rr": 2.0,
+      "trail_be_trigger": 1.0,
+      "gate_macro": false,
+      "compression_min_bars": 5,
+      "compression_max_range_atr": 1.2,
+      "compression_min_overlap": 0.4,
+      "target_mm_mult": 2.0,
+      "time_stop_bars": 4,
+      "stop_mode": "estrutural",
+      "time_start": "09:30:00",
+      "time_end": "16:30:00"
+    }
+  }
+}

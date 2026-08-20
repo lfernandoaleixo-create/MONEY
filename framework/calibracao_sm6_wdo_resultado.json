@@ -1,0 +1,36 @@
+{
+  "final_params": {
+    "pullback_legs_target": 3,
+    "expiracao_barras": 2,
+    "profundidade_max_pct": 0.75,
+    "min_pullback_bars": 5,
+    "max_pullback_bars": 15,
+    "stop_mode": "money_management",
+    "target_rr": 1.5,
+    "trail_trigger_mult": 1.0,
+    "macro_filter_enabled": true,
+    "macro_gate_enabled": false,
+    "time_stop_bars": 20
+  },
+  "best": {
+    "params": {
+      "pullback_legs_target": 3,
+      "expiracao_barras": 2,
+      "profundidade_max_pct": 0.75,
+      "min_pullback_bars": 5,
+      "max_pullback_bars": 15,
+      "stop_mode": "money_management",
+      "target_rr": 1.5,
+      "trail_trigger_mult": 1.0,
+      "macro_filter_enabled": true,
+      "macro_gate_enabled": false,
+      "time_stop_bars": 20
+    },
+    "pf": 1.2004172461752434,
+    "wr": 0.375,
+    "trades": 16,
+    "eq": 144.1000000000002,
+    "dd": 564.3999999999999
+  },
+  "gate_passed": false
+}

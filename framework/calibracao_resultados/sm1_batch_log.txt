@@ -1,0 +1,273 @@
+nohup: ignoring input
+======================================================================
+  CALIBRAÇÃO BATCH — SM1 (instâncias 1.2 a 1.6)
+  Período IS: Jul/2023 a Dez/2024
+======================================================================
+  Preparando IS WIN...
+    → 40500 barras salvas em /tmp/IS_WIN_concat.parquet
+  Preparando IS WDO...
+    → 40500 barras salvas em /tmp/IS_WDO_concat.parquet
+
+======================================================================
+  CALIBRANDO: SM1_2_CLASSICA_TREND_WDO
+  Asset: WDO | Parâmetros: ['body_ratio_min', 'range_multiplier', 'min_range_forca', 'zona_tolerancia']
+======================================================================
+
+  [1/5] Rodando baseline (parâmetros default)...
+        PF=0.84 | Trades=165 | PnL=R$ -496.85
+
+  [2/5] Grid Search: 400 combinações (4 × 5 × 4 × 5)
+        Progresso: 20/400 (186.4s)
+        Progresso: 40/400 (370.8s)
+        Progresso: 60/400 (552.6s)
+        Progresso: 80/400 (734.8s)
+        Progresso: 100/400 (921.3s)
+        Progresso: 120/400 (1099.1s)
+        Progresso: 140/400 (1280.0s)
+        Progresso: 160/400 (1463.0s)
+        Progresso: 180/400 (1643.4s)
+        Progresso: 200/400 (1825.3s)
+        Progresso: 220/400 (2005.9s)
+        Progresso: 240/400 (2272.3s)
+        Progresso: 260/400 (2456.6s)
+        Progresso: 280/400 (2638.6s)
+        Progresso: 300/400 (2823.4s)
+        Progresso: 320/400 (3004.4s)
+        Progresso: 340/400 (3185.7s)
+        Progresso: 360/400 (3367.8s)
+        Progresso: 380/400 (3551.6s)
+        Progresso: 400/400 (3736.9s)
+        Concluído em 3736.9s | Densidade: 4.5% com PF > 1.0
+
+  [3/5] Análise de Robustez (Teste de Vizinhança)...
+        Top 5 PFs: ['1.03', '1.02', '1.02', '1.02', '1.02']
+        body_ratio_min: 0.6 (ROBUSTO, densidade=0%)
+        range_multiplier: 1.5 (INSTÁVEL→DEFAULT, densidade=0%)
+        min_range_forca: 2.0 (INSTÁVEL→DEFAULT, densidade=0%)
+        zona_tolerancia: 0.5 (INSTÁVEL→DEFAULT, densidade=0%)
+
+  [4/5] Rodando backtest com parâmetros calibrados...
+        PF=0.89 | Trades=194 | WR=24.2% | PnL=R$ -401.48 | DD=R$ 1480.62
+
+  [5/5] Decisão Final...
+        ✗ PF < 1.3: 0.89
+        ✓ Trades ≥ 30: 194
+        ✗ WR < 25%: 24.2%
+
+  → RESULTADO: REPROVADA_IS (1/3 critérios)
+======================================================================
+
+
+======================================================================
+  CALIBRANDO: SM1_3_CLASSICA_RANGE_WIN
+  Asset: WIN | Parâmetros: ['body_ratio_min', 'range_multiplier', 'min_range_forca', 'zona_tolerancia']
+======================================================================
+
+  [1/5] Rodando baseline (parâmetros default)...
+        PF=0.90 | Trades=148 | PnL=R$ -145.11
+
+  [2/5] Grid Search: 400 combinações (4 × 5 × 4 × 5)
+        Progresso: 20/400 (177.2s)
+        Progresso: 40/400 (355.7s)
+        Progresso: 60/400 (532.4s)
+        Progresso: 80/400 (710.6s)
+        Progresso: 100/400 (894.7s)
+        Progresso: 120/400 (1074.2s)
+        Progresso: 140/400 (1255.4s)
+        Progresso: 160/400 (1436.5s)
+        Progresso: 180/400 (1622.8s)
+        Progresso: 200/400 (1806.8s)
+        Progresso: 220/400 (1987.3s)
+        Progresso: 240/400 (2188.5s)
+        Progresso: 260/400 (2371.4s)
+        Progresso: 280/400 (2554.7s)
+        Progresso: 300/400 (2739.2s)
+        Progresso: 320/400 (2927.3s)
+        Progresso: 340/400 (3114.1s)
+        Progresso: 360/400 (3423.4s)
+        Progresso: 380/400 (3611.4s)
+        Progresso: 400/400 (3796.6s)
+        Concluído em 3796.6s | Densidade: 54.5% com PF > 1.0
+
+  [3/5] Análise de Robustez (Teste de Vizinhança)...
+        Top 5 PFs: ['1.43', '1.43', '1.41', '1.41', '1.39']
+        body_ratio_min: 0.9 (ROBUSTO, densidade=50%)
+        range_multiplier: 2.0 (ROBUSTO, densidade=60%)
+        min_range_forca: 130 (ROBUSTO, densidade=100%)
+        zona_tolerancia: 15 (ROBUSTO, densidade=100%)
+
+  [4/5] Rodando backtest com parâmetros calibrados...
+        PF=1.41 | Trades=23 | WR=34.8% | PnL=R$ 88.64 | DD=R$ 100.81
+
+  [5/5] Decisão Final...
+        ✓ PF ≥ 1.3: 1.41
+        ✗ Trades < 30: 23
+        ✓ WR ≥ 25%: 34.8%
+
+  → RESULTADO: CONDICIONAL_IS (2/3 critérios)
+======================================================================
+
+
+======================================================================
+  CALIBRANDO: SM1_4_CLASSICA_RANGE_WDO
+  Asset: WDO | Parâmetros: ['body_ratio_min', 'range_multiplier', 'min_range_forca', 'zona_tolerancia']
+======================================================================
+
+  [1/5] Rodando baseline (parâmetros default)...
+        PF=0.86 | Trades=168 | PnL=R$ -418.04
+
+  [2/5] Grid Search: 400 combinações (4 × 5 × 4 × 5)
+        Progresso: 20/400 (176.8s)
+        Progresso: 40/400 (352.1s)
+        Progresso: 60/400 (534.5s)
+        Progresso: 80/400 (716.6s)
+        Progresso: 100/400 (895.5s)
+        Progresso: 120/400 (1076.5s)
+        Progresso: 140/400 (1255.4s)
+        Progresso: 160/400 (1439.3s)
+        Progresso: 180/400 (1627.8s)
+        Progresso: 200/400 (1809.9s)
+        Progresso: 220/400 (2034.5s)
+        Progresso: 240/400 (2219.2s)
+        Progresso: 260/400 (2402.0s)
+        Progresso: 280/400 (2584.6s)
+        Progresso: 300/400 (2768.9s)
+        Progresso: 320/400 (2952.9s)
+        Progresso: 340/400 (3139.3s)
+        Progresso: 360/400 (3327.6s)
+        Progresso: 380/400 (3519.5s)
+        Progresso: 400/400 (3705.7s)
+        Concluído em 3705.7s | Densidade: 5.5% com PF > 1.0
+
+  [3/5] Análise de Robustez (Teste de Vizinhança)...
+        Top 5 PFs: ['1.06', '1.06', '1.05', '1.05', '1.05']
+        body_ratio_min: 0.6 (ROBUSTO, densidade=0%)
+        range_multiplier: 1.0 (ROBUSTO, densidade=0%)
+        min_range_forca: 2.0 (INSTÁVEL→DEFAULT, densidade=0%)
+        zona_tolerancia: 0.5 (INSTÁVEL→DEFAULT, densidade=0%)
+
+  [4/5] Rodando backtest com parâmetros calibrados...
+        PF=1.05 | Trades=303 | WR=24.8% | PnL=R$ 269.11 | DD=R$ 895.63
+
+  [5/5] Decisão Final...
+        ✗ PF < 1.3: 1.05
+        ✓ Trades ≥ 30: 303
+        ✗ WR < 25%: 24.8%
+
+  → RESULTADO: REPROVADA_IS (1/3 critérios)
+======================================================================
+
+
+======================================================================
+  CALIBRANDO: SM1_5_CLASSICA_EMENDADA_WIN
+  Asset: WIN | Parâmetros: ['body_ratio_min', 'range_multiplier', 'min_range_forca', 'zona_tolerancia']
+======================================================================
+
+  [1/5] Rodando baseline (parâmetros default)...
+        PF=0.88 | Trades=147 | PnL=R$ -171.41
+
+  [2/5] Grid Search: 400 combinações (4 × 5 × 4 × 5)
+        Progresso: 20/400 (184.4s)
+        Progresso: 40/400 (379.5s)
+        Progresso: 60/400 (571.0s)
+        Progresso: 80/400 (760.8s)
+        Progresso: 100/400 (950.4s)
+        Progresso: 120/400 (1141.7s)
+        Progresso: 140/400 (1326.2s)
+        Progresso: 160/400 (1513.4s)
+        Progresso: 180/400 (1698.2s)
+        Progresso: 200/400 (1883.6s)
+        Progresso: 220/400 (2066.6s)
+        Progresso: 240/400 (2247.8s)
+        Progresso: 260/400 (2428.6s)
+        Progresso: 280/400 (2611.8s)
+        Progresso: 300/400 (2794.7s)
+        Progresso: 320/400 (2978.9s)
+        Progresso: 340/400 (3162.4s)
+        Progresso: 360/400 (3348.0s)
+        Progresso: 380/400 (3532.4s)
+        Progresso: 400/400 (3713.3s)
+        Concluído em 3713.3s | Densidade: 44.8% com PF > 1.0
+
+  [3/5] Análise de Robustez (Teste de Vizinhança)...
+        Top 5 PFs: ['1.35', '1.35', '1.34', '1.33', '1.33']
+        body_ratio_min: 0.8 (ROBUSTO, densidade=50%)
+        range_multiplier: 1.2 (ROBUSTO, densidade=40%)
+        min_range_forca: 130 (ROBUSTO, densidade=75%)
+        zona_tolerancia: 15 (ROBUSTO, densidade=40%)
+
+  [4/5] Rodando backtest com parâmetros calibrados...
+        PF=1.33 | Trades=157 | WR=29.3% | PnL=R$ 426.04 | DD=R$ 329.31
+
+  [5/5] Decisão Final...
+        ✓ PF ≥ 1.3: 1.33
+        ✓ Trades ≥ 30: 157
+        ✓ WR ≥ 25%: 29.3%
+
+  → RESULTADO: APROVADA_IS (3/3 critérios)
+======================================================================
+
+
+======================================================================
+  CALIBRANDO: SM1_6_CLASSICA_EMENDADA_WDO
+  Asset: WDO | Parâmetros: ['body_ratio_min', 'range_multiplier', 'min_range_forca', 'zona_tolerancia']
+======================================================================
+
+  [1/5] Rodando baseline (parâmetros default)...
+        PF=0.78 | Trades=165 | PnL=R$ -686.28
+
+  [2/5] Grid Search: 400 combinações (4 × 5 × 4 × 5)
+        Progresso: 20/400 (175.5s)
+        Progresso: 40/400 (356.6s)
+        Progresso: 60/400 (537.0s)
+        Progresso: 80/400 (719.8s)
+        Progresso: 100/400 (904.3s)
+        Progresso: 120/400 (1084.7s)
+        Progresso: 140/400 (1266.2s)
+        Progresso: 160/400 (1450.8s)
+        Progresso: 180/400 (1629.3s)
+        Progresso: 200/400 (1810.0s)
+        Progresso: 220/400 (1990.7s)
+        Progresso: 240/400 (2169.9s)
+        Progresso: 260/400 (2349.7s)
+        Progresso: 280/400 (2530.1s)
+        Progresso: 300/400 (2710.8s)
+        Progresso: 320/400 (2891.1s)
+        Progresso: 340/400 (3076.9s)
+        Progresso: 360/400 (3262.9s)
+        Progresso: 380/400 (3448.5s)
+        Progresso: 400/400 (3632.8s)
+        Concluído em 3632.8s | Densidade: 3.5% com PF > 1.0
+
+  [3/5] Análise de Robustez (Teste de Vizinhança)...
+        Top 5 PFs: ['1.03', '1.03', '1.02', '1.02', '1.02']
+        body_ratio_min: 0.6 (ROBUSTO, densidade=0%)
+        range_multiplier: 1.0 (ROBUSTO, densidade=0%)
+        min_range_forca: 2.0 (INSTÁVEL→DEFAULT, densidade=0%)
+        zona_tolerancia: 0.5 (INSTÁVEL→DEFAULT, densidade=0%)
+
+  [4/5] Rodando backtest com parâmetros calibrados...
+        PF=1.02 | Trades=287 | WR=24.4% | PnL=R$ 112.34 | DD=R$ 882.88
+
+  [5/5] Decisão Final...
+        ✗ PF < 1.3: 1.02
+        ✓ Trades ≥ 30: 287
+        ✗ WR < 25%: 24.4%
+
+  → RESULTADO: REPROVADA_IS (1/3 critérios)
+======================================================================
+
+
+======================================================================
+  RESUMO FINAL — SM1 Batch
+======================================================================
+
+  Tempo total: 312.8 minutos
+
+  Instância                           Status              PF  Trades     WR
+  ----------------------------------- --------------- ------ ------- ------
+  SM1_2_CLASSICA_TREND_WDO            REPROVADA_IS      0.89     194  24.2%
+  SM1_3_CLASSICA_RANGE_WIN            CONDICIONAL_IS    1.41      23  34.8%
+  SM1_4_CLASSICA_RANGE_WDO            REPROVADA_IS      1.05     303  24.8%
+  SM1_5_CLASSICA_EMENDADA_WIN         APROVADA_IS       1.33     157  29.3%
+  SM1_6_CLASSICA_EMENDADA_WDO         REPROVADA_IS      1.02     287  24.4%

@@ -1,0 +1,196 @@
+{
+  "instance_id": "SM2_2_TDB_TREND_WDO",
+  "instance_name": "TDB_Trend_WDO",
+  "asset": "WDO",
+  "regime": "trend",
+  "gate_status": "REPROVADA_POUCOS_TRADES",
+  "final_params": {
+    "min_payoff": 0.8,
+    "max_candles_bandeira": 3,
+    "max_depth_pct": 0.55,
+    "min_range_forca": 12.0,
+    "trailing_trigger_r": 0,
+    "time_stop_bars": 10
+  },
+  "final_metrics": {
+    "pf": 8.916094584286734,
+    "trades": 2,
+    "wr": 0.5,
+    "pnl": 691.8666666666606,
+    "avg_win": 779.2666666666606,
+    "avg_loss": 87.4,
+    "max_dd": 87.39999999999998
+  },
+  "plateaus_entry": {
+    "min_payoff": {
+      "value": 0.8,
+      "concentration": 0.3
+    },
+    "max_candles_bandeira": {
+      "value": 3,
+      "concentration": 1.0
+    },
+    "max_depth_pct": {
+      "value": 0.55,
+      "concentration": 1.0
+    },
+    "min_range_forca": {
+      "value": 12.0,
+      "concentration": 0.4
+    }
+  },
+  "plateaus_exit": {
+    "trailing_trigger_r": {
+      "value": 0,
+      "concentration": 0.4
+    },
+    "time_stop_bars": {
+      "value": 10,
+      "concentration": 0.3
+    }
+  },
+  "entry_top5": [
+    {
+      "params": {
+        "min_payoff": 0.8,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 1.0,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 1.5,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 0.6,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 4.230230230230185,
+      "trades": 4,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 0.8,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 3.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 3.2852726250702387,
+      "trades": 4,
+      "wr": 0.25
+    }
+  ],
+  "exit_top5": [
+    {
+      "params": {
+        "min_payoff": 0.8,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 10
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 0.8,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 15
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 0.8,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 20
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 0.8,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 0,
+        "time_stop_bars": 30
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    },
+    {
+      "params": {
+        "min_payoff": 0.8,
+        "max_candles_bandeira": 3,
+        "max_depth_pct": 0.55,
+        "min_range_forca": 12.0,
+        "trailing_trigger_r": 1.0,
+        "time_stop_bars": 10
+      },
+      "pf": 8.916094584286734,
+      "trades": 2,
+      "wr": 0.5
+    }
+  ],
+  "grid_stats": {
+    "entry_combos_total": 108,
+    "entry_combos_valid": 72,
+    "entry_pf_above_130": 46,
+    "entry_pf_above_140": 43,
+    "exit_combos_total": 16,
+    "exit_combos_valid": 16,
+    "exit_pf_above_130": 16,
+    "exit_pf_above_140": 16
+  }
+}

@@ -1,0 +1,109 @@
+nohup: ignoring input
+================================================================================
+  CALIBRAÇÃO SM2 v2 — Trade da Bunda + Stop Adaptativo + Trailing BE
+  Início: 2026-07-21 18:40:59
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  TDB Trend WIN (SM2_1_TDB_TREND_WIN)
+────────────────────────────────────────────────────────────────────────────────
+
+  FASE 1 — TDB Trend WIN
+  Combinações: 81
+  Tempo: 306.9s
+  Resultados com >=5 trades: 81
+    #1: PF=1.32, Trades=13, WR=61.5% | candles=8, depth=0.65, payoff=0.5, bars=3
+    #2: PF=1.31, Trades=13, WR=61.5% | candles=8, depth=0.65, payoff=0.5, bars=5
+    #3: PF=1.31, Trades=13, WR=61.5% | candles=8, depth=0.65, payoff=0.5, bars=6
+    #4: PF=0.94, Trades=17, WR=47.1% | candles=8, depth=0.75, payoff=0.5, bars=3
+    #5: PF=0.94, Trades=17, WR=47.1% | candles=8, depth=0.75, payoff=0.5, bars=5
+
+  FASE 2 — TDB Trend WIN
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 394.2s
+  Resultados com >=5 trades: 108
+    #1: PF=2.74, Trades=13, WR=76.9%
+         Entrada: candles=8, depth=0.65, payoff=0.5, bars=5
+         Saída:   mult_atr=1.0, mult_range=0.5, trail=1.5
+    #2: PF=2.74, Trades=13, WR=76.9%
+         Entrada: candles=8, depth=0.65, payoff=0.5, bars=5
+         Saída:   mult_atr=1.0, mult_range=0.5, trail=2.0
+    #3: PF=2.74, Trades=13, WR=76.9%
+         Entrada: candles=8, depth=0.65, payoff=0.5, bars=5
+         Saída:   mult_atr=1.2, mult_range=0.5, trail=1.5
+    #4: PF=2.74, Trades=13, WR=76.9%
+         Entrada: candles=8, depth=0.65, payoff=0.5, bars=5
+         Saída:   mult_atr=1.2, mult_range=0.5, trail=2.0
+    #5: PF=2.74, Trades=13, WR=76.9%
+         Entrada: candles=8, depth=0.65, payoff=0.5, bars=6
+         Saída:   mult_atr=1.0, mult_range=0.5, trail=1.5
+
+────────────────────────────────────────────────────────────────────────────────
+  TDB Trend WDO (SM2_2_TDB_TREND_WDO)
+────────────────────────────────────────────────────────────────────────────────
+
+  FASE 1 — TDB Trend WDO
+  Combinações: 81
+  Tempo: 309.1s
+  Resultados com >=5 trades: 63
+    #1: PF=1.21, Trades=13, WR=38.5% | candles=4, depth=0.75, payoff=0.5, bars=3
+    #2: PF=1.21, Trades=13, WR=38.5% | candles=4, depth=0.75, payoff=0.5, bars=5
+    #3: PF=1.21, Trades=13, WR=38.5% | candles=4, depth=0.75, payoff=0.5, bars=6
+    #4: PF=1.30, Trades=11, WR=36.4% | candles=4, depth=0.75, payoff=0.8, bars=3
+    #5: PF=1.30, Trades=11, WR=36.4% | candles=4, depth=0.75, payoff=0.8, bars=5
+
+  FASE 2 — TDB Trend WDO
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 392.0s
+  Resultados com >=5 trades: 108
+    #1: PF=1.70, Trades=13, WR=46.2%
+         Entrada: candles=4, depth=0.75, payoff=0.5, bars=3
+         Saída:   mult_atr=0.6, mult_range=0.7, trail=1.0
+    #2: PF=1.70, Trades=13, WR=46.2%
+         Entrada: candles=4, depth=0.75, payoff=0.5, bars=3
+         Saída:   mult_atr=0.6, mult_range=0.7, trail=1.5
+    #3: PF=1.70, Trades=13, WR=46.2%
+         Entrada: candles=4, depth=0.75, payoff=0.5, bars=3
+         Saída:   mult_atr=0.6, mult_range=0.7, trail=2.0
+    #4: PF=1.70, Trades=13, WR=46.2%
+         Entrada: candles=4, depth=0.75, payoff=0.5, bars=3
+         Saída:   mult_atr=0.8, mult_range=0.7, trail=1.0
+    #5: PF=1.70, Trades=13, WR=46.2%
+         Entrada: candles=4, depth=0.75, payoff=0.5, bars=3
+         Saída:   mult_atr=0.8, mult_range=0.7, trail=1.5
+
+────────────────────────────────────────────────────────────────────────────────
+  TDB Consol WIN (SM2_3_TDB_CONSOL_WIN)
+────────────────────────────────────────────────────────────────────────────────
+
+  FASE 1 — TDB Consol WIN
+  Combinações: 81
+  Tempo: 301.9s
+  Resultados com >=5 trades: 0
+
+  FASE 2 — TDB Consol WIN
+  Sem resultados da Fase 1. Pulando.
+
+────────────────────────────────────────────────────────────────────────────────
+  TDB Consol WDO (SM2_4_TDB_CONSOL_WDO)
+────────────────────────────────────────────────────────────────────────────────
+
+  FASE 1 — TDB Consol WDO
+  Combinações: 81
+  Tempo: 303.1s
+  Resultados com >=5 trades: 0
+
+  FASE 2 — TDB Consol WDO
+  Sem resultados da Fase 1. Pulando.
+
+================================================================================
+  CALIBRAÇÃO SM2 v2 CONCLUÍDA — 33.5 minutos
+================================================================================
+
+  TDB Trend WIN:
+    MELHOR: PF=2.74, Trades=13, WR=76.9%
+
+  TDB Trend WDO:
+    MELHOR: PF=1.70, Trades=13, WR=46.2%
+
+  Resultados salvos em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_sm2_v2

@@ -1,0 +1,867 @@
+[
+  {
+    "instance_id": "SM3_1_MOMENTUM_VOLTADINHA_WIN",
+    "instance_name": "Voltadinha_WIN",
+    "asset": "WIN",
+    "entry_type": "voltadinha",
+    "lotes_clonados": false,
+    "gate_status": "REPROVADA_PF",
+    "final_params": {
+      "limiar_assimetria": 2.0,
+      "stop_financeiro": 250,
+      "max_voltadinha_pct": 0.15,
+      "trailing_trigger_r": 0,
+      "time_stop_bars": 15
+    },
+    "final_metrics": {
+      "pf": 0.9870720612880057,
+      "trades": 96,
+      "wr": 0.4270833333333333,
+      "pnl": -27.0,
+      "avg_win": 50.28048780487805,
+      "avg_loss": 37.972727272727276,
+      "max_dd": 802.5
+    },
+    "plateaus_entry": {
+      "limiar_assimetria": {
+        "value": 1.5,
+        "concentration": 0.6
+      },
+      "stop_financeiro": {
+        "value": 250,
+        "concentration": 0.7
+      },
+      "max_voltadinha_pct": {
+        "value": 0.15,
+        "concentration": 0.3
+      }
+    },
+    "plateaus_exit": {
+      "trailing_trigger_r": {
+        "value": 0,
+        "concentration": 0.3
+      },
+      "time_stop_bars": {
+        "value": 15,
+        "concentration": 0.4
+      }
+    },
+    "entry_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.9456493336817351,
+        "trades": 96,
+        "wr": 0.4479166666666667
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.9201170117011701,
+        "trades": 111,
+        "wr": 0.44144144144144143
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.45,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.9103866317169069,
+        "trades": 125,
+        "wr": 0.392
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.3,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.9077919920252534,
+        "trades": 125,
+        "wr": 0.4
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.25,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8672302337145699,
+        "trades": 125,
+        "wr": 0.4
+      }
+    ],
+    "exit_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.9870720612880057,
+        "trades": 96,
+        "wr": 0.4270833333333333
+      },
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 1.0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.9870720612880057,
+        "trades": 96,
+        "wr": 0.4270833333333333
+      },
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 1.5,
+          "time_stop_bars": 15
+        },
+        "pf": 0.9870720612880057,
+        "trades": 96,
+        "wr": 0.4270833333333333
+      },
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 2.0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.9870720612880057,
+        "trades": 96,
+        "wr": 0.4270833333333333
+      },
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 250,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.9456493336817351,
+        "trades": 96,
+        "wr": 0.4479166666666667
+      }
+    ],
+    "grid_stats": {
+      "entry_combos_total": 100,
+      "entry_combos_valid": 100,
+      "entry_pf_above_130": 0,
+      "entry_pf_above_140": 0,
+      "exit_combos_total": 16,
+      "exit_combos_valid": 16,
+      "exit_pf_above_130": 0,
+      "exit_pf_above_140": 0
+    }
+  },
+  {
+    "instance_id": "SM3_2_MOMENTUM_VOLTADINHA_WDO",
+    "instance_name": "Voltadinha_WDO",
+    "asset": "WDO",
+    "entry_type": "voltadinha",
+    "lotes_clonados": false,
+    "gate_status": "REPROVADA_PF",
+    "final_params": {
+      "limiar_assimetria": 1.8,
+      "stop_financeiro": 15.0,
+      "max_voltadinha_pct": 0.15,
+      "trailing_trigger_r": 0,
+      "time_stop_bars": 6
+    },
+    "final_metrics": {
+      "pf": 1.0599979257415473,
+      "trades": 114,
+      "wr": 0.5,
+      "pnl": 231.4000000000004,
+      "avg_win": 71.72280701754386,
+      "avg_loss": 67.66315789473684,
+      "max_dd": 661.8
+    },
+    "plateaus_entry": {
+      "limiar_assimetria": {
+        "value": 2.0,
+        "concentration": 0.4
+      },
+      "stop_financeiro": {
+        "value": 15.0,
+        "concentration": 0.7
+      },
+      "max_voltadinha_pct": {
+        "value": 0.15,
+        "concentration": 0.5
+      }
+    },
+    "plateaus_exit": {
+      "trailing_trigger_r": {
+        "value": 0,
+        "concentration": 0.3
+      },
+      "time_stop_bars": {
+        "value": 6,
+        "concentration": 0.4
+      }
+    },
+    "entry_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.970965358369192,
+        "trades": 114,
+        "wr": 0.4649122807017544
+      },
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.9136087127158555,
+        "trades": 103,
+        "wr": 0.44660194174757284
+      },
+      {
+        "params": {
+          "limiar_assimetria": 2.0,
+          "stop_financeiro": 10.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8811458547623945,
+        "trades": 103,
+        "wr": 0.39805825242718446
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 10.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8677997284156116,
+        "trades": 114,
+        "wr": 0.41228070175438597
+      },
+      {
+        "params": {
+          "limiar_assimetria": 3.0,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8417424869037773,
+        "trades": 29,
+        "wr": 0.41379310344827586
+      }
+    ],
+    "exit_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 6
+        },
+        "pf": 1.0599979257415473,
+        "trades": 114,
+        "wr": 0.5
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 1.0,
+          "time_stop_bars": 6
+        },
+        "pf": 1.0599979257415473,
+        "trades": 114,
+        "wr": 0.5
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 1.5,
+          "time_stop_bars": 6
+        },
+        "pf": 1.0599979257415473,
+        "trades": 114,
+        "wr": 0.5
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 2.0,
+          "time_stop_bars": 6
+        },
+        "pf": 1.0599979257415473,
+        "trades": 114,
+        "wr": 0.5
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 15.0,
+          "max_voltadinha_pct": 0.15,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 15
+        },
+        "pf": 1.0078182052493663,
+        "trades": 114,
+        "wr": 0.41228070175438597
+      }
+    ],
+    "grid_stats": {
+      "entry_combos_total": 100,
+      "entry_combos_valid": 100,
+      "entry_pf_above_130": 0,
+      "entry_pf_above_140": 0,
+      "exit_combos_total": 16,
+      "exit_combos_valid": 16,
+      "exit_pf_above_130": 0,
+      "exit_pf_above_140": 0
+    }
+  },
+  {
+    "instance_id": "SM3_3_MOMENTUM_SUSTO_WIN",
+    "instance_name": "Susto_WIN",
+    "asset": "WIN",
+    "entry_type": "susto",
+    "lotes_clonados": false,
+    "gate_status": "REPROVADA_PF",
+    "final_params": {
+      "limiar_assimetria": 1.5,
+      "stop_financeiro": 250,
+      "trailing_trigger_r": 0,
+      "time_stop_bars": 15
+    },
+    "final_metrics": {
+      "pf": 0.8609116453325008,
+      "trades": 125,
+      "wr": 0.36,
+      "pnl": -445.5,
+      "avg_win": 61.27777777777778,
+      "avg_loss": 40.0375,
+      "max_dd": 1121.5
+    },
+    "plateaus_entry": {
+      "limiar_assimetria": {
+        "value": 1.5,
+        "concentration": 0.4
+      },
+      "stop_financeiro": {
+        "value": 250,
+        "concentration": 0.3
+      }
+    },
+    "plateaus_exit": {
+      "trailing_trigger_r": {
+        "value": 0,
+        "concentration": 0.3
+      },
+      "time_stop_bars": {
+        "value": 15,
+        "concentration": 0.4
+      }
+    },
+    "entry_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8274358544356867,
+        "trades": 125,
+        "wr": 0.384
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 150,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8036720216983101,
+        "trades": 125,
+        "wr": 0.288
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 200,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7877865329512894,
+        "trades": 125,
+        "wr": 0.344
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7498562392179413,
+        "trades": 117,
+        "wr": 0.41025641025641024
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 200,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7491941982272361,
+        "trades": 117,
+        "wr": 0.36752136752136755
+      }
+    ],
+    "exit_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 1.0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 1.5,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 2.0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 6
+        },
+        "pf": 0.860537378906964,
+        "trades": 125,
+        "wr": 0.4
+      }
+    ],
+    "grid_stats": {
+      "entry_combos_total": 25,
+      "entry_combos_valid": 25,
+      "entry_pf_above_130": 0,
+      "entry_pf_above_140": 0,
+      "exit_combos_total": 16,
+      "exit_combos_valid": 16,
+      "exit_pf_above_130": 0,
+      "exit_pf_above_140": 0
+    }
+  },
+  {
+    "instance_id": "SM3_4_MOMENTUM_SUSTO_WDO",
+    "instance_name": "Susto_WDO",
+    "asset": "WDO",
+    "entry_type": "susto",
+    "lotes_clonados": false,
+    "gate_status": "REPROVADA_PF",
+    "final_params": {
+      "limiar_assimetria": 1.5,
+      "stop_financeiro": 7.0,
+      "trailing_trigger_r": 0,
+      "time_stop_bars": 8
+    },
+    "final_metrics": {
+      "pf": 0.8300439063898717,
+      "trades": 126,
+      "wr": 0.3492063492063492,
+      "pnl": -797.4000000000033,
+      "avg_win": 88.50909090909092,
+      "avg_loss": 57.21707317073171,
+      "max_dd": 1453.6000000000029
+    },
+    "plateaus_entry": {
+      "limiar_assimetria": {
+        "value": 1.5,
+        "concentration": 0.4
+      },
+      "stop_financeiro": {
+        "value": 15.0,
+        "concentration": 0.4
+      }
+    },
+    "plateaus_exit": {
+      "trailing_trigger_r": {
+        "value": 0,
+        "concentration": 0.3
+      },
+      "time_stop_bars": {
+        "value": 8,
+        "concentration": 0.4
+      }
+    },
+    "entry_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 7.0,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8095754894185415,
+        "trades": 126,
+        "wr": 0.31746031746031744
+      },
+      {
+        "params": {
+          "limiar_assimetria": 3.0,
+          "stop_financeiro": 15.0,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8064614913489512,
+        "trades": 22,
+        "wr": 0.4090909090909091
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 5.0,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7774016288882347,
+        "trades": 126,
+        "wr": 0.31746031746031744
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 15.0,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7597121343373092,
+        "trades": 126,
+        "wr": 0.42857142857142855
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 10.0,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7208115007389493,
+        "trades": 126,
+        "wr": 0.35714285714285715
+      }
+    ],
+    "exit_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 7.0,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 8
+        },
+        "pf": 0.8300439063898717,
+        "trades": 126,
+        "wr": 0.3492063492063492
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 7.0,
+          "trailing_trigger_r": 1.0,
+          "time_stop_bars": 8
+        },
+        "pf": 0.8300439063898717,
+        "trades": 126,
+        "wr": 0.3492063492063492
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 7.0,
+          "trailing_trigger_r": 1.5,
+          "time_stop_bars": 8
+        },
+        "pf": 0.8300439063898717,
+        "trades": 126,
+        "wr": 0.3492063492063492
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 7.0,
+          "trailing_trigger_r": 2.0,
+          "time_stop_bars": 8
+        },
+        "pf": 0.8300439063898717,
+        "trades": 126,
+        "wr": 0.3492063492063492
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 7.0,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 6
+        },
+        "pf": 0.8268083770572672,
+        "trades": 126,
+        "wr": 0.3888888888888889
+      }
+    ],
+    "grid_stats": {
+      "entry_combos_total": 25,
+      "entry_combos_valid": 25,
+      "entry_pf_above_130": 0,
+      "entry_pf_above_140": 0,
+      "exit_combos_total": 16,
+      "exit_combos_valid": 16,
+      "exit_pf_above_130": 0,
+      "exit_pf_above_140": 0
+    }
+  },
+  {
+    "instance_id": "SM3_5_MOMENTUM_CLONADOS_WIN",
+    "instance_name": "Clonados_WIN",
+    "asset": "WIN",
+    "entry_type": "susto",
+    "lotes_clonados": true,
+    "gate_status": "REPROVADA_PF",
+    "final_params": {
+      "limiar_assimetria": 1.5,
+      "stop_financeiro": 250,
+      "trailing_trigger_r": 0,
+      "time_stop_bars": 15
+    },
+    "final_metrics": {
+      "pf": 0.8609116453325008,
+      "trades": 125,
+      "wr": 0.36,
+      "pnl": -445.5,
+      "avg_win": 61.27777777777778,
+      "avg_loss": 40.0375,
+      "max_dd": 1121.5
+    },
+    "plateaus_entry": {
+      "limiar_assimetria": {
+        "value": 1.5,
+        "concentration": 0.4
+      },
+      "stop_financeiro": {
+        "value": 250,
+        "concentration": 0.3
+      }
+    },
+    "plateaus_exit": {
+      "trailing_trigger_r": {
+        "value": 0,
+        "concentration": 0.3
+      },
+      "time_stop_bars": {
+        "value": 15,
+        "concentration": 0.4
+      }
+    },
+    "entry_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8274358544356867,
+        "trades": 125,
+        "wr": 0.384
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 150,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.8036720216983101,
+        "trades": 125,
+        "wr": 0.288
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 200,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7877865329512894,
+        "trades": 125,
+        "wr": 0.344
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7498562392179413,
+        "trades": 117,
+        "wr": 0.41025641025641024
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.8,
+          "stop_financeiro": 200,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 10
+        },
+        "pf": 0.7491941982272361,
+        "trades": 117,
+        "wr": 0.36752136752136755
+      }
+    ],
+    "exit_top5": [
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 1.0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 1.5,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 2.0,
+          "time_stop_bars": 15
+        },
+        "pf": 0.8609116453325008,
+        "trades": 125,
+        "wr": 0.36
+      },
+      {
+        "params": {
+          "limiar_assimetria": 1.5,
+          "stop_financeiro": 250,
+          "trailing_trigger_r": 0,
+          "time_stop_bars": 6
+        },
+        "pf": 0.860537378906964,
+        "trades": 125,
+        "wr": 0.4
+      }
+    ],
+    "grid_stats": {
+      "entry_combos_total": 25,
+      "entry_combos_valid": 25,
+      "entry_pf_above_130": 0,
+      "entry_pf_above_140": 0,
+      "exit_combos_total": 16,
+      "exit_combos_valid": 16,
+      "exit_pf_above_130": 0,
+      "exit_pf_above_140": 0
+    }
+  }
+]

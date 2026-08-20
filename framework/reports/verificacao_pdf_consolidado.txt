@@ -1,0 +1,17 @@
+Verificação visual do PDF CONSOLIDADO_ONDAS.pdf realizada em 03/08/2026.
+
+Conclusões principais da revisão:
+- O PDF foi gerado com sucesso em 5 páginas.
+- O título, autoria e introdução estão legíveis na página 1.
+- As tabelas da Onda 1 e da Onda 5 estão renderizadas corretamente e legíveis.
+- As seções das Ondas 2, 3 e 4 estão organizadas e semanticamente consistentes.
+- O resumo executivo e os próximos passos aparecem corretamente na página final.
+- Não foram observados cortes severos de conteúdo nem falhas graves de formatação na inspeção visual.
+
+Arquivos-fonte relacionados:
+- /home/ubuntu/projeto_trading/framework/reports/CONSOLIDADO_ONDAS.md
+- /home/ubuntu/projeto_trading/framework/reports/CONSOLIDADO_ONDAS.pdf
+- /home/ubuntu/projeto_trading/framework/reports/dados_ondas.txt
+- /home/ubuntu/projeto_trading/framework/reports/SM12_BLOCO_B_CALIBRACAO.md
+- Resultados de calibração e simulação localizados em /home/ubuntu/projeto_trading/framework/
+'}

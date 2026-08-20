@@ -1,0 +1,255 @@
+{
+  "total": 21,
+  "pass": 2,
+  "fail": 19,
+  "missing": 0,
+  "details": [
+    {
+      "key": "SM10_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'min_regime_confidence': JSON=0.3 vs Factory=0.4",
+        "  DIVERGE 'max_bars_after_exhaustion': JSON=20 vs Factory=15",
+        "  DIVERGE 'test_proximity_atr': JSON=1.5 vs Factory=1.0",
+        "  DIVERGE 'stop_atr_mult': JSON=1.0 vs Factory=1.2",
+        "  DIVERGE 'trail_trigger_mult': JSON=1.0 vs Factory=1.5"
+      ]
+    },
+    {
+      "key": "SM11_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'wedge_lookback': JSON=20 vs Factory=25",
+        "  DIVERGE 'min_wedge_bars': JSON=6 vs Factory=8",
+        "  DIVERGE 'min_push_size_atr': JSON=0.5 vs Factory=0.3",
+        "  DIVERGE 'signal_min_body_pct': JSON=0.25 vs Factory=0.33",
+        "  DIVERGE 'stop_atr_mult': JSON=0.8 vs Factory=1.0",
+        "  DIVERGE 'target_rr': JSON=2.5 vs Factory=2.0"
+      ]
+    },
+    {
+      "key": "SM12_1_TFO_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'spike_max_bar_index': JSON=5 vs Factory=6",
+        "  DIVERGE 'spike_min_range_atr': JSON=0.5 vs Factory=0.6",
+        "  DIVERGE 'stop_atr_mult': JSON=0.8 vs Factory=1.2",
+        "  DIVERGE 'target_rr': JSON=1.5 vs Factory=2.0",
+        "  DIVERGE 'time_stop_bars': JSON=15 vs Factory=20",
+        "  FALTANDO no factory: 'time_start' (esperado: 09:05:00)",
+        "  FALTANDO no factory: 'time_end' (esperado: 10:30:00)"
+      ]
+    },
+    {
+      "key": "SM12_1_TFO_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'spike_max_bar_index': JSON=5 vs Factory=6",
+        "  DIVERGE 'spike_min_range_atr': JSON=0.5 vs Factory=0.6",
+        "  DIVERGE 'stop_atr_mult': JSON=0.8 vs Factory=1.2",
+        "  DIVERGE 'target_rr': JSON=2.5 vs Factory=2.0",
+        "  FALTANDO no factory: 'time_start' (esperado: 09:05:00)",
+        "  FALTANDO no factory: 'time_end' (esperado: 10:30:00)"
+      ]
+    },
+    {
+      "key": "SM12_2_MC_WIN",
+      "status": "PASS",
+      "divergences": []
+    },
+    {
+      "key": "SM12_3_SC_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'spike_min_bars': JSON=2 vs Factory=3",
+        "  DIVERGE 'spike_min_range_atr': JSON=0.5 vs Factory=0.7",
+        "  DIVERGE 'stop_atr_mult': JSON=1.2 vs Factory=1.0",
+        "  DIVERGE 'target_rr': JSON=2.5 vs Factory=2.0",
+        "  DIVERGE 'tight_ema_side_pct': JSON=0.65 vs Factory=0.75",
+        "  DIVERGE 'signal_min_body_pct': JSON=0.3 vs Factory=0.33",
+        "  FALTANDO no factory: 'time_start' (esperado: 09:15:00)",
+        "  FALTANDO no factory: 'time_end' (esperado: 16:30:00)"
+      ]
+    },
+    {
+      "key": "SM12_3_SC_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'spike_body_pct': JSON=0.45 vs Factory=0.55",
+        "  DIVERGE 'channel_min_bars': JSON=6 vs Factory=8",
+        "  DIVERGE 'stop_atr_mult': JSON=1.2 vs Factory=1.0",
+        "  DIVERGE 'target_rr': JSON=2.5 vs Factory=2.0",
+        "  DIVERGE 'tight_ema_side_pct': JSON=0.65 vs Factory=0.75",
+        "  DIVERGE 'signal_min_body_pct': JSON=0.3 vs Factory=0.33",
+        "  FALTANDO no factory: 'time_start' (esperado: 09:15:00)",
+        "  FALTANDO no factory: 'time_end' (esperado: 16:30:00)"
+      ]
+    },
+    {
+      "key": "SM12_4_DL_WDO",
+      "status": "PASS",
+      "divergences": []
+    },
+    {
+      "key": "SM12_6_RO_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'channel_min_bars': JSON=10 vs Factory=15",
+        "  DIVERGE 'channel_ema_side_pct': JSON=0.55 vs Factory=0.65",
+        "  DIVERGE 'max_bars_for_signal': JSON=5 vs Factory=10",
+        "  DIVERGE 'target_rr': JSON=2.5 vs Factory=2.0",
+        "  DIVERGE 'time_stop_bars': JSON=20 vs Factory=30",
+        "  DIVERGE 'signal_min_body_pct': JSON=0.3 vs Factory=0.33",
+        "  FALTANDO no factory: 'time_start' (esperado: 09:30:00)",
+        "  FALTANDO no factory: 'time_end' (esperado: 16:30:00)"
+      ]
+    },
+    {
+      "key": "SM1_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'body_ratio' (esperado: 0.7)",
+        "  FALTANDO no factory: 'range_mult' (esperado: 2.0)",
+        "  FALTANDO no factory: 'time_stop' (esperado: 12)",
+        "  FALTANDO no factory: 'mult_atr' (esperado: 0.3)",
+        "  FALTANDO no factory: 'mult_range' (esperado: 0.3)",
+        "  FALTANDO no factory: 'trail_trigger' (esperado: 1.0)"
+      ]
+    },
+    {
+      "key": "SM1_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'body_ratio' (esperado: 0.65)",
+        "  FALTANDO no factory: 'range_mult' (esperado: 2.0)",
+        "  FALTANDO no factory: 'time_stop' (esperado: 12)",
+        "  FALTANDO no factory: 'mult_atr' (esperado: 0.3)",
+        "  FALTANDO no factory: 'mult_range' (esperado: 0.3)",
+        "  FALTANDO no factory: 'trail_trigger' (esperado: 1.0)"
+      ]
+    },
+    {
+      "key": "SM2_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'candles_band' (esperado: 4)",
+        "  FALTANDO no factory: 'depth_pct' (esperado: 0.75)",
+        "  DIVERGE 'min_payoff': JSON=0.5 vs Factory=1.0",
+        "  FALTANDO no factory: 'bars_valid' (esperado: 3)",
+        "  FALTANDO no factory: 'mult_atr' (esperado: 0.6)",
+        "  FALTANDO no factory: 'mult_range' (esperado: 0.7)",
+        "  FALTANDO no factory: 'trail_trigger' (esperado: 1.0)"
+      ]
+    },
+    {
+      "key": "SM2_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'candles_band' (esperado: 8)",
+        "  FALTANDO no factory: 'depth_pct' (esperado: 0.65)",
+        "  DIVERGE 'min_payoff': JSON=0.5 vs Factory=1.0",
+        "  FALTANDO no factory: 'bars_valid' (esperado: 5)",
+        "  FALTANDO no factory: 'mult_atr' (esperado: 1.0)",
+        "  FALTANDO no factory: 'mult_range' (esperado: 0.5)",
+        "  FALTANDO no factory: 'trail_trigger' (esperado: 1.5)"
+      ]
+    },
+    {
+      "key": "SM3_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'limiar' (esperado: 4.0)",
+        "  FALTANDO no factory: 'volt_pct' (esperado: 0.4)",
+        "  FALTANDO no factory: 'stop_fin' (esperado: 10.0)",
+        "  FALTANDO no factory: 'ts' (esperado: 12)",
+        "  FALTANDO no factory: 'max_daily' (esperado: 2)",
+        "  FALTANDO no factory: 'regime_filter' (esperado: None)",
+        "  FALTANDO no factory: 'hora_filter' (esperado: None)",
+        "  FALTANDO no factory: 'mult_atr' (esperado: 0.5)",
+        "  FALTANDO no factory: 'mult_range' (esperado: 0.7)",
+        "  FALTANDO no factory: 'trail' (esperado: 0.8)"
+      ]
+    },
+    {
+      "key": "SM5_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'params' (esperado: {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.4, 'min_payoff_ratio': 0.8, 'max_amplitude_megabarra': 40, 'min_amplitude_absoluta': 4})",
+        "  FALTANDO no factory: 'net_pnl' (esperado: 421.33)",
+        "  FALTANDO no factory: 'max_drawdown' (esperado: 0.0)"
+      ]
+    },
+    {
+      "key": "SM5_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'params' (esperado: {'tamanho_min_mult': 1.5, 'body_ratio_min': 0.3, 'stop_meia_barra_pct': 0.5, 'min_payoff_ratio': 1.5, 'max_amplitude_megabarra': 1000, 'min_amplitude_absoluta': 200})",
+        "  FALTANDO no factory: 'net_pnl' (esperado: 202.5)",
+        "  FALTANDO no factory: 'max_drawdown' (esperado: 0.0)"
+      ]
+    },
+    {
+      "key": "SM6_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'pullback_legs_target' (esperado: 3)",
+        "  DIVERGE 'expiracao_barras': JSON=3 vs Factory=2",
+        "  FALTANDO no factory: 'profundidade_max_pct' (esperado: 0.66)",
+        "  DIVERGE 'min_pullback_bars': JSON=5 vs Factory=8",
+        "  FALTANDO no factory: 'stop_mode' (esperado: pa)",
+        "  DIVERGE 'target_rr': JSON=3.0 vs Factory=2.0",
+        "  FALTANDO no factory: 'macro_filter_enabled' (esperado: True)",
+        "  FALTANDO no factory: 'macro_gate_enabled' (esperado: False)"
+      ]
+    },
+    {
+      "key": "SM7_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  FALTANDO no factory: 'min_breakout_score' (esperado: 3)",
+        "  FALTANDO no factory: 'min_bars_one_side' (esperado: 5)",
+        "  FALTANDO no factory: 'min_consecutive_trend' (esperado: 2)",
+        "  DIVERGE 'min_body_ratio': JSON=0.75 vs Factory=0.55",
+        "  FALTANDO no factory: 'regime_target' (esperado: trend_forte)",
+        "  DIVERGE 'entry_mode': JSON=market vs Factory=stop",
+        "  FALTANDO no factory: 'stop_mode' (esperado: estrutural)",
+        "  FALTANDO no factory: 'trail_mode' (esperado: bar_by_bar)",
+        "  FALTANDO no factory: 'min_range_bars' (esperado: 20)"
+      ]
+    },
+    {
+      "key": "SM8_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'target_mode': JSON=rr vs Factory=middle",
+        "  DIVERGE 'max_rr': JSON=3.0 vs Factory=2.5",
+        "  DIVERGE 'gate_absorcao': JSON=False vs Factory=True",
+        "  DIVERGE 'tr_min_bars': JSON=6 vs Factory=10",
+        "  DIVERGE 'max_bars_to_fail': JSON=2 vs Factory=3",
+        "  DIVERGE 'min_breakout_pct': JSON=0.2 vs Factory=0.3",
+        "  DIVERGE 'min_body_pct': JSON=0.4 vs Factory=0.5",
+        "  DIVERGE 'target_rr': JSON=2.0 vs Factory=1.5"
+      ]
+    },
+    {
+      "key": "SM9_WDO",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'gate_macro': JSON=False vs Factory=True",
+        "  DIVERGE 'compression_max_range_atr': JSON=1.2 vs Factory=1.0",
+        "  DIVERGE 'compression_min_overlap': JSON=0.4 vs Factory=0.6",
+        "  DIVERGE 'target_mm_mult': JSON=2.0 vs Factory=1.0",
+        "  DIVERGE 'time_stop_bars': JSON=4 vs Factory=5"
+      ]
+    },
+    {
+      "key": "SM9_WIN",
+      "status": "FAIL",
+      "divergences": [
+        "  DIVERGE 'gate_macro': JSON=False vs Factory=True",
+        "  DIVERGE 'compression_max_range_atr': JSON=1.2 vs Factory=1.0",
+        "  DIVERGE 'time_stop_bars': JSON=7 vs Factory=5"
+      ]
+    }
+  ]
+}

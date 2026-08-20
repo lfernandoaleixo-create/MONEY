@@ -1,0 +1,34 @@
+nohup: ignoring input
+======================================================================
+CALIBRAÇÃO MASTER — TODAS AS ESTRATÉGIAS
+======================================================================
+Scripts: 4
+
+
+======================================================================
+INICIANDO: calibracao_sm1_6meses.py
+Log: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM1_6MESES_LOG.TXT
+======================================================================
+  ✅ CONCLUÍDO em 116.7 min
+
+======================================================================
+INICIANDO: calibracao_sm2_6meses.py
+Log: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM2_6MESES_LOG.TXT
+======================================================================
+  ✅ CONCLUÍDO em 29.4 min
+
+======================================================================
+INICIANDO: calibracao_sm3_6meses.py
+Log: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM3_6MESES_LOG.TXT
+======================================================================
+  ✅ CONCLUÍDO em 15.1 min
+
+======================================================================
+INICIANDO: calibracao_sm4_6meses.py
+Log: /home/ubuntu/projeto_trading/framework/calibracao_resultados_6meses/CALIBRACAO_SM4_6MESES_LOG.TXT
+======================================================================
+  ✅ CONCLUÍDO em 5.2 min
+
+======================================================================
+CALIBRAÇÃO MASTER CONCLUÍDA — Tempo total: 166.4 min
+======================================================================

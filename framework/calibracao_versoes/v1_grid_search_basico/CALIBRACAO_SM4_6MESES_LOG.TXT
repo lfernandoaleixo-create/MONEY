@@ -1,0 +1,47 @@
+======================================================================
+CALIBRAÇÃO SM4 — PEDALA ROBINHO — 6 MESES REPRESENTATIVOS
+======================================================================
+  Grid entrada: 24 combinações
+  Grid saída: 20 combinações
+  Instâncias: 4 | Workers: 2
+
+
+======================================================================
+CALIBRANDO: SM4_1_PEDALA_RANGE_WIN — Pedala_Range_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (24 combinações)...
+  Tempo: 80s | Válidos: 0/24
+
+======================================================================
+CALIBRANDO: SM4_2_PEDALA_RANGE_WDO — Pedala_Range_WDO
+======================================================================
+
+[ETAPA 1] ENTRADA (24 combinações)...
+  Tempo: 80s | Válidos: 0/24
+
+======================================================================
+CALIBRANDO: SM4_3_PEDALA_ABSORCAO_WIN — Pedala_Absorcao_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (24 combinações)...
+  Tempo: 75s | Válidos: 0/24
+
+======================================================================
+CALIBRANDO: SM4_4_PEDALA_ABSORCAO_WDO — Pedala_Absorcao_WDO
+======================================================================
+
+[ETAPA 1] ENTRADA (24 combinações)...
+  Tempo: 76s | Válidos: 0/24
+
+======================================================================
+RESUMO SM4 — Tempo total: 5.2 min
+======================================================================
+Instância                           Status                     PF  Trades     WR
+--------------------------------------------------------------------------------
+SM4_1_PEDALA_RANGE_WIN              ERRO                  
+SM4_2_PEDALA_RANGE_WDO              ERRO                  
+SM4_3_PEDALA_ABSORCAO_WIN           ERRO                  
+SM4_4_PEDALA_ABSORCAO_WDO           ERRO                  
+
+CALIBRAÇÃO SM4 CONCLUÍDA!

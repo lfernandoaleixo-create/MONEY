@@ -1,0 +1,130 @@
+FORMATO DO PDF OFICIAL — NOTAS PARA REPLICAÇÃO FIEL
+==================================================
+Fonte visual: /home/ubuntu/upload/RELATORIO_RESULTADOS_5ONDAS(1)(2).pdf
+Páginas analisadas nesta etapa: 1 a 5
+
+1. CAPA
+- Título: "Relatório de Resultados — Estratégias de Day Trading (Ondas 1, 2, 3, 4 e 5)"
+- Subtítulo/linhas logo abaixo:
+  - "Período de Teste: 6 meses representativos (Mai/2024 a Jul/2025) Ativos: Mini Índice (WIN) e Mini Dólar (WDO) Contratos: 10 mini contratos por operação (exceto SM5 WDO: 8 minis)"
+  - "Capital Base: R$ 20.000 por instância"
+- Estilo limpo, fundo branco, tipografia serifada no título, layout simples e profissional.
+
+2. RESUMO EXECUTIVO
+- Título de seção: "Resumo Executivo"
+- Tabela com colunas:
+  - Estratégia
+  - Ativo
+  - Lucro Total
+  - Perda Máxima
+  - Média/Mês
+  - Trades
+- Estratégias aparecem uma por linha, com nome resumido (ex.: "SM1 — A Clássica", "SM12.3 — Spike & Channel").
+- Linha final em negrito: "TOTAL PORTFÓLIO"
+
+3. SEÇÃO DE RESULTADOS MÊS A MÊS
+- Título principal: "Resultados Mês a Mês"
+- Cada estratégia tem um bloco próprio com:
+  - Cabeçalho: "SMx — Nome (Mini Índice / WIN)" ou "(Mini Dólar / WDO)"
+  - Uma frase curta descritiva logo abaixo
+  - Tabela com colunas:
+    - Mês
+    - Trades
+    - Resultado
+    - Acertos
+  - Linha final: "Total"
+  - Linha abaixo da tabela: "Perda máxima no período: R$ ..."
+- Separação visual simples entre blocos.
+
+4. PADRÃO DE TEXTO E FORMATAÇÃO
+- Meses exibidos nesta ordem:
+  - Mai/2024
+  - Ago/2024
+  - Out/2024
+  - Dez/2024
+  - Fev/2025
+  - Jul/2025
+- Valores monetários no padrão brasileiro: "R$ 1.483", "R$ +832", "R$ -174"
+- Percentuais inteiros, sem casas: "20%", "58%"
+- Linha total em negrito nas tabelas mensais.
+
+5. EXEMPLOS CONFIRMADOS NAS PÁGINAS 1-5
+- Resumo Executivo inclui as primeiras linhas de SM1 até SM12.3 WIN
+- Página 3 conclui resumo com SM12.3 WDO, SM12.6 WIN, SM12.2 WIN, SM12.4 WDO e TOTAL PORTFÓLIO
+- Páginas 3-5 iniciam os blocos mensais de:
+  - SM1 WIN
+  - SM1 WDO
+  - SM2 WIN
+  - SM2 WDO
+  - SM3 WDO
+
+6. ATRIBUIÇÃO
+- O novo relatório deve manter o mesmo formato visual e estrutural do oficial.
+- Conforme regra do projeto, atribuir o relatório a "Manos e Fernando" sem alterar a estrutura principal.
+
+Próximo passo:
+- Ler as páginas restantes para capturar a sequência completa das estratégias, padrão das seções finais e eventuais tabelas de fechamento/conclusões.
+
+
+PÁGINAS FINAIS (15-17):
+=======================
+
+PÁGINA 15 — Portfólio Combinado — Visão Geral:
+Tabela com colunas: Métrica | Valor
+- Lucro Total (6 meses): R$ 121.938
+- Média Mensal: R$ 20.323
+- Projeção Anual: R$ 243.876
+- Trades Totais: 948
+- Média de Trades/Mês: 158
+- Instâncias Ativas: 21
+- Ativos Operados: WIN + WDO
+
+Portfólio Combinado — Resultado Mês a Mês:
+Tabela com colunas: Mês | Trades | Resultado Total
+- Mai/2024: 139, R$ +10.387
+- Ago/2024: 172, R$ +27.764
+- Out/2024: 170, R$ +19.089
+- Dez/2024: 156, R$ +31.853
+- Fev/2025: 161, R$ +26.366
+- Jul/2025: 172, R$ +10.488
+- Total: 948, R$ +121.938
+
+PÁGINA 16 — Composição por Onda:
+Tabela: Onda | Estratégias | Instâncias | Trades | Net (6m) | % do Total
+- Onda 1: SM1, SM2, SM3, SM5 | 7 | 154 | R$ 16.347 | 13%
+- Onda 2: SM6, SM7 | 2 | 76 | R$ 5.250 | 4%
+- Onda 3: SM8, SM9 | 3 | 134 | R$ 25.491 | 21%
+- Onda 4: SM10, SM11 | 2 | 119 | R$ 13.115 | 11%
+- Onda 5: SM12 | 7 | 465 | R$ 61.735 | 51%
+- Total: 10 estratégias | 21 | 948 | R$ 121.938 | 100%
+
+Composição por Ativo:
+- WIN: 12 instâncias, 671 trades, R$ 60.571, 50%
+- WDO: 9 instâncias, 277 trades, R$ 61.367, 50%
+- Total: 21, 948, R$ 121.938, 100%
+
+PÁGINA 16-17 — Observações Importantes:
+1. Meses negativos existem — normal e esperado
+2. Win Rate baixo não significa prejuízo — payoff assimétrico
+3. Perda máxima (MaxDD) — deve ser suportável
+4. Capital necessário — 3x a perda máxima
+5. Diversificação — 10 estratégias em 2 ativos, WIN 50% vs WDO 50%
+6. Onda 5 é a mais rentável — SM12 gerou R$ 61.735 (51%)
+7. SM12.6 Retorno à Origem — maior volume (146 trades, ~24/mês)
+8. SM12.3 Spike & Channel — mais eficiente (PF=2.55 WIN, PF=2.60 WDO)
+9. Projeção anual de R$ 243.876 — retorno de ~116% sobre capital de R$ 210k
+
+Rodapé:
+"Documento gerado em 03/08/2026. Autores: Manos e Fernando"
+"Resultados baseados em backtesting com dados reais de mercado (B3). Resultados passados não garantem resultados futuros."
+
+VERIFICAÇÃO FINAL DO PDF GERADO — RELATÓRIO ATUALIZADO:
+=====================================================
+Arquivo: /home/ubuntu/projeto_trading/RELATORIO_RESULTADOS_5ONDAS_ATUALIZADO.pdf (17 páginas)
+Validação visual confirmada nas páginas 1-3 e 15-17.
+
+Valores consolidados do relatório atualizado:
+- Trades totais: 932
+- Lucro total (6 meses): R$ 117.362
+- Média mensal: R$ 19.560
+- Projeção anual: R$ 234.724

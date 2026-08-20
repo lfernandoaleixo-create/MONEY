@@ -1,0 +1,77 @@
+Fonte: /home/ubuntu/upload/RELATORIO_RESULTADOS_5ONDAS(1)(1).pdf
+Extração manual via visualização do PDF.
+
+PÁGINA 2-3 — RESUMO EXECUTIVO (valores oficiais)
+- SM1 — A Clássica | WIN | Lucro Total R$ 1.483 | Perda Máxima R$ 1.124 | Média/Mês R$ 247 | Trades 35
+- SM1 — A Clássica | WDO | Lucro Total R$ 6.145 | Perda Máxima R$ 2.097 | Média/Mês R$ 1.024 | Trades 29
+- SM2 — Trade da Bunda | WIN | Lucro Total R$ 1.756 | Perda Máxima R$ 2.268 | Média/Mês R$ 293 | Trades 12
+- SM2 — Trade da Bunda | WDO | Lucro Total R$ 1.793 | Perda Máxima R$ 5.127 | Média/Mês R$ 299 | Trades 10
+- SM3 — Momentum | WDO | Lucro Total R$ 2.138 | Perda Máxima R$ 2.298 | Média/Mês R$ 356 | Trades 13
+- SM5 — Segunda Barra | WIN | Lucro Total R$ 2.286 | Perda Máxima R$ 2.673 | Média/Mês R$ 381 | Trades 25
+- SM5 — Segunda Barra | WDO | Lucro Total R$ 746 | Perda Máxima R$ 7.005 | Média/Mês R$ 124 | Trades 30
+- SM6 — Pullback Trend | WIN | Lucro Total R$ 4.335 | Perda Máxima R$ 1.780 | Média/Mês R$ 723 | Trades 47
+- SM7 — Momentum Breakout | WIN | Lucro Total R$ 915 | Perda Máxima R$ 960 | Média/Mês R$ 153 | Trades 29
+- SM8 — Range Fader | WDO | Lucro Total R$ 10.547 | Perda Máxima R$ 6.380 | Média/Mês R$ 1.758 | Trades 45
+- SM9 — Breakout Mode | WIN | Lucro Total R$ 3.446 | Perda Máxima R$ 1.966 | Média/Mês R$ 574 | Trades 39
+- SM9 — Breakout Mode | WDO | Lucro Total R$ 11.498 | Perda Máxima R$ 2.716 | Média/Mês R$ 1.916 | Trades 50
+- SM10 — MTR | WIN | Lucro Total R$ 4.510 | Perda Máxima R$ 2.855 | Média/Mês R$ 752 | Trades 48
+- SM11 — Wedge | WIN | Lucro Total R$ 8.605 | Perda Máxima R$ 2.695 | Média/Mês R$ 1.434 | Trades 71
+- SM12.1 — Trend From Open | WIN | Lucro Total R$ 2.525 | Perda Máxima R$ 2.465 | Média/Mês R$ 420 | Trades 21
+- SM12.1 — Trend From Open | WDO | Lucro Total R$ 5.490 | Perda Máxima R$ 2.124 | Média/Mês R$ 915 | Trades 15
+- SM12.3 — Spike & Channel | WIN | Lucro Total R$ 5.480 | Perda Máxima R$ 1.775 | Média/Mês R$ 913 | Trades 22
+- SM12.3 — Spike & Channel | WDO | Lucro Total R$ 10.218 | Perda Máxima R$ 1.798 | Média/Mês R$ 1.703 | Trades 18
+- SM12.6 — Retorno à Origem | WIN | Lucro Total R$ 15.990 | Perda Máxima R$ 4.680 | Média/Mês R$ 2.665 | Trades 146
+- SM12.2 — Micro Canal | WIN | Lucro Total R$ 9.240 | Perda Máxima R$ 4.215 | Média/Mês R$ 1.540 | Trades 176
+- SM12.4 — Dueling Lines | WDO | Lucro Total R$ 12.792 | Perda Máxima R$ 4.044 | Média/Mês R$ 2.132 | Trades 67
+- TOTAL PORTFÓLIO | Lucro Total R$ 121.938 | Média/Mês R$ 20.323 | Trades 948
+
+PÁGINAS 3-10 — Resultados mês a mês visíveis
+- SM1 WIN: total 35 trades, resultado R$ +1.483, acertos 26%, DD R$ 1.124
+- SM1 WDO: total 29 trades, resultado R$ +6.145, acertos 24%, DD R$ 2.097
+- SM2 WIN: total 12 trades, resultado R$ +1.756, acertos 58%, DD R$ 2.268
+- SM2 WDO: total 10 trades, resultado R$ +1.793, acertos 30%, DD R$ 5.127
+- SM3 WDO: total 13 trades, resultado R$ +2.138, acertos 38%, DD R$ 2.298
+- SM5 WIN: total 25 trades, resultado R$ +2.286, acertos 52%, DD R$ 2.673
+- SM5 WDO: total 30 trades, resultado R$ +746, acertos 40%, DD R$ 7.005
+- SM6 WIN: total 47 trades, resultado R$ +4.335, acertos 34%, DD R$ 1.780
+- SM7 WIN: total 29 trades, resultado R$ +915, acertos 38%, DD R$ 960
+- SM8 WDO: total 45 trades, resultado R$ +10.547, acertos 36%, DD R$ 6.380
+- SM9 WIN: total 39 trades, resultado R$ +3.446, acertos 72%, DD R$ 1.966
+- SM9 WDO: total 50 trades, resultado R$ +11.498, acertos 46%, DD R$ 2.716
+- SM10 WIN: total 48 trades, resultado R$ +4.510, acertos 35%, DD R$ 2.855
+- SM11 WIN: cabeçalho visível; tabela continua nas páginas seguintes.
+
+Observação crítica preliminar: os números oficiais do relatório divergem do primeiro teste do DualAssetRunner em várias instâncias (ex.: SM5 WIN 25 vs runner 35; SM6 WIN 47 vs runner 36; SM12.1 WIN 21 vs runner 4; SM12.2 WIN 176 vs runner 126; total 948 vs runner 791).
+
+Status: extração parcial salva. Faltam páginas 11-17 para completar SM11 e todas as SM12 mês a mês.
+
+PÁGINAS 11-15 — Continuação dos resultados mês a mês oficiais
+- SM11 WIN: total 71 trades, resultado R$ +8.605, acertos 32%, DD R$ 2.695
+- SM12.1 WIN: total 21 trades, resultado R$ +2.525, acertos 38%, DD R$ 2.465
+- SM12.1 WDO: total 15 trades, resultado R$ +5.490, acertos 47%, DD R$ 2.124
+- SM12.3 WIN: total 22 trades, resultado R$ +5.480, acertos 41%, DD R$ 1.775
+- SM12.3 WDO: total 18 trades, resultado R$ +10.218, acertos 50%, DD R$ 1.798
+- SM12.6 WIN: total 146 trades, resultado R$ +15.990, acertos 34%, DD R$ 4.680
+- SM12.2 WIN: total 176 trades, resultado R$ +9.240, acertos 35%, DD R$ 4.215
+- SM12.4 WDO: total 67 trades, resultado R$ +12.792, acertos 30%, DD R$ 4.044
+
+PÁGINA 15 — Portfólio combinado oficial
+- Lucro Total (6 meses): R$ 121.938
+- Média Mensal: R$ 20.323
+- Projeção Anual: R$ 243.876
+- Trades Totais: 948
+- Média de Trades/Mês: 158
+- Instâncias Ativas: 21
+- Ativos Operados: WIN + WDO
+
+PÁGINA 15 — Resultado mês a mês oficial do portfólio
+- Mai/2024: 139 trades | R$ +10.387
+- Ago/2024: 172 trades | R$ +27.764
+- Out/2024: 170 trades | R$ +19.089
+- Dez/2024: 156 trades | R$ +31.853
+- Fev/2025: 161 trades | R$ +26.366
+- Jul/2025: 172 trades | R$ +10.488
+- Total: 948 trades | R$ +121.938
+
+Conclusão parcial: o relatório oficial define uma meta exata e rígida. O DualAssetRunner atual ainda não reproduz esses números.
+

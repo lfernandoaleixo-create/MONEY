@@ -1,0 +1,138 @@
+{
+  "SM10_WIN": [
+    {
+      "scenario": "Baseline",
+      "trades": 48,
+      "pf": 1.644746247319514,
+      "wr": 0.3541666666666667,
+      "equity": 451.0,
+      "max_dd": 285.5
+    },
+    {
+      "scenario": "Hora 9h30-16h30",
+      "error": "'<' not supported between instances of 'datetime.time' and 'str'",
+      "trades": 0,
+      "pf": 0
+    },
+    {
+      "scenario": "S\u00f3 Manh\u00e3",
+      "error": "'<' not supported between instances of 'datetime.time' and 'str'",
+      "trades": 0,
+      "pf": 0
+    },
+    {
+      "scenario": "S\u00f3 Tarde",
+      "error": "'<' not supported between instances of 'datetime.time' and 'str'",
+      "trades": 0,
+      "pf": 0
+    },
+    {
+      "scenario": "Target 1.5:1",
+      "trades": 47,
+      "pf": 1.6362951807228916,
+      "wr": 0.40425531914893614,
+      "equity": 422.5,
+      "max_dd": 153.0
+    },
+    {
+      "scenario": "Target 2.5:1",
+      "trades": 48,
+      "pf": 1.4181431608788093,
+      "wr": 0.2708333333333333,
+      "equity": 295.0,
+      "max_dd": 288.5
+    },
+    {
+      "scenario": "Target 3.0:1",
+      "trades": 48,
+      "pf": 1.6080793763288448,
+      "wr": 0.2708333333333333,
+      "equity": 429.0,
+      "max_dd": 288.5
+    },
+    {
+      "scenario": "Trail 1.5",
+      "trades": 48,
+      "pf": 1.335461404526988,
+      "wr": 0.3541666666666667,
+      "equity": 289.0,
+      "max_dd": 285.5
+    },
+    {
+      "scenario": "Stop 1.5 ATR",
+      "trades": 48,
+      "pf": 1.1800766283524904,
+      "wr": 0.2916666666666667,
+      "equity": 188.0,
+      "max_dd": 312.5
+    }
+  ],
+  "SM11_WIN": [
+    {
+      "scenario": "Baseline",
+      "trades": 71,
+      "pf": 1.66710875331565,
+      "wr": 0.323943661971831,
+      "equity": 754.5,
+      "max_dd": 272.5
+    },
+    {
+      "scenario": "Hora 9h30-16h30",
+      "error": "'<' not supported between instances of 'datetime.time' and 'str'",
+      "trades": 0,
+      "pf": 0
+    },
+    {
+      "scenario": "S\u00f3 Manh\u00e3",
+      "error": "'<' not supported between instances of 'datetime.time' and 'str'",
+      "trades": 0,
+      "pf": 0
+    },
+    {
+      "scenario": "S\u00f3 Tarde",
+      "error": "'<' not supported between instances of 'datetime.time' and 'str'",
+      "trades": 0,
+      "pf": 0
+    },
+    {
+      "scenario": "Target 2.0:1",
+      "trades": 71,
+      "pf": 1.5415561450044208,
+      "wr": 0.323943661971831,
+      "equity": 612.5,
+      "max_dd": 290.5
+    },
+    {
+      "scenario": "Target 3.0:1",
+      "trades": 71,
+      "pf": 1.7608311229000884,
+      "wr": 0.323943661971831,
+      "equity": 860.5,
+      "max_dd": 269.5
+    },
+    {
+      "scenario": "Trail 1.5",
+      "trades": 71,
+      "pf": 1.473345259391771,
+      "wr": 0.3380281690140845,
+      "equity": 661.5,
+      "max_dd": 277.5
+    },
+    {
+      "scenario": "Stop 1.0 ATR",
+      "trades": 71,
+      "pf": 1.66710875331565,
+      "wr": 0.323943661971831,
+      "equity": 754.5,
+      "max_dd": 272.5
+    },
+    {
+      "scenario": "Stop 1.2 ATR",
+      "trades": 71,
+      "pf": 1.66710875331565,
+      "wr": 0.323943661971831,
+      "equity": 754.5,
+      "max_dd": 272.5
+    }
+  ]
+}

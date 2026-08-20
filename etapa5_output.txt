@@ -1,0 +1,37 @@
+======================================================================
+ETAPA 5 — ANÁLISE DE PRECEDÊNCIA
+======================================================================
+
+==================================================
+  Cenário 1/8: BASELINE (todas regras ativas)
+==================================================
+  Trades: 771
+  PnL: R$ 88,028.56
+  Win Rate: 35.1%
+  Profit Factor: 1.49
+  Max Drawdown: R$ 10,668.60
+
+==================================================
+  Cenário 2/8: SEM precedência (só limites de exposição)
+==================================================
+  Trades: 771
+  PnL: R$ 88,028.56
+  Win Rate: 35.1%
+  Profit Factor: 1.49
+  Max Drawdown: R$ 10,668.60
+
+==================================================
+  Cenário 3/8: SEM Regra 1 (SM10 vs SM12)
+==================================================
+Traceback (most recent call last):
+  File "/home/ubuntu/projeto_trading/framework/etapa5_analise_precedencia.py", line 383, in <module>
+    run_etapa5()
+  File "/home/ubuntu/projeto_trading/framework/etapa5_analise_precedencia.py", line 299, in run_etapa5
+    result = run_scenario(name, config, patch_func)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/projeto_trading/framework/etapa5_analise_precedencia.py", line 53, in run_scenario
+    patch_pm_func(runner.portfolio_manager)
+  File "/home/ubuntu/projeto_trading/framework/etapa5_analise_precedencia.py", line 81, in patch_disable_sm10_vs_sm12
+    original_resolve = pm._resolve_same_direction_conflict
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PortfolioManager' object has no attribute '_resolve_same_direction_conflict'. Did you mean: '_resolve_direction_conflict'?

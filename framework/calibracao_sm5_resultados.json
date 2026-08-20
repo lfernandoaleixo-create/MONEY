@@ -1,0 +1,654 @@
+{
+  "WIN": {
+    "asset": "WIN",
+    "total_combos": 1296,
+    "valid_results": 1288,
+    "approved": 512,
+    "top_10_pf": [
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 202.5,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 202.5,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 219.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 219.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 202.5,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 202.5,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.5,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 219.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.5,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 219.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.5,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 202.5,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.5,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 200
+        },
+        "trades": 2,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 202.5,
+        "max_drawdown": 0.0
+      }
+    ],
+    "top_10_trades": [
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 100
+        },
+        "trades": 38,
+        "profit_factor": 1.725,
+        "win_rate": 55.3,
+        "net_pnl": 553.54,
+        "max_drawdown": 222.8
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 150
+        },
+        "trades": 38,
+        "profit_factor": 1.725,
+        "win_rate": 55.3,
+        "net_pnl": 553.54,
+        "max_drawdown": 222.8
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 100
+        },
+        "trades": 38,
+        "profit_factor": 1.725,
+        "win_rate": 55.3,
+        "net_pnl": 553.54,
+        "max_drawdown": 222.8
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 150
+        },
+        "trades": 38,
+        "profit_factor": 1.725,
+        "win_rate": 55.3,
+        "net_pnl": 553.54,
+        "max_drawdown": 222.8
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 100
+        },
+        "trades": 38,
+        "profit_factor": 1.438,
+        "win_rate": 55.3,
+        "net_pnl": 400.94,
+        "max_drawdown": 286.9
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 150
+        },
+        "trades": 38,
+        "profit_factor": 1.438,
+        "win_rate": 55.3,
+        "net_pnl": 400.94,
+        "max_drawdown": 286.9
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 100
+        },
+        "trades": 38,
+        "profit_factor": 1.438,
+        "win_rate": 55.3,
+        "net_pnl": 400.94,
+        "max_drawdown": 286.9
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 1500,
+          "min_amplitude_absoluta": 150
+        },
+        "trades": 38,
+        "profit_factor": 1.438,
+        "win_rate": 55.3,
+        "net_pnl": 400.94,
+        "max_drawdown": 286.9
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.0,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 100
+        },
+        "trades": 37,
+        "profit_factor": 1.732,
+        "win_rate": 56.8,
+        "net_pnl": 556.34,
+        "max_drawdown": 237.5
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.5,
+          "min_payoff_ratio": 1.0,
+          "max_amplitude_megabarra": 1000,
+          "min_amplitude_absoluta": 150
+        },
+        "trades": 37,
+        "profit_factor": 1.732,
+        "win_rate": 56.8,
+        "net_pnl": 556.34,
+        "max_drawdown": 237.5
+      }
+    ],
+    "best_approved": {
+      "params": {
+        "tamanho_min_mult": 0.8,
+        "body_ratio_min": 0.5,
+        "stop_meia_barra_pct": 0.6,
+        "min_payoff_ratio": 1.5,
+        "max_amplitude_megabarra": 1000,
+        "min_amplitude_absoluta": 200
+      },
+      "trades": 16,
+      "profit_factor": 7.019,
+      "win_rate": 62.5,
+      "net_pnl": 694.6,
+      "max_drawdown": 65.5
+    },
+    "elapsed_s": 2858.1
+  },
+  "WDO": {
+    "asset": "WDO",
+    "total_combos": 1296,
+    "valid_results": 1296,
+    "approved": 49,
+    "top_10_pf": [
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 421.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 421.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 776.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 776.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 421.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 421.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 776.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 776.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.5,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 421.33,
+        "max_drawdown": 0.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 1.5,
+          "body_ratio_min": 0.5,
+          "stop_meia_barra_pct": 0.4,
+          "min_payoff_ratio": 0.8,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 5,
+        "profit_factor": Infinity,
+        "win_rate": 100.0,
+        "net_pnl": 421.33,
+        "max_drawdown": 0.0
+      }
+    ],
+    "top_10_trades": [
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 32,
+        "profit_factor": 1.139,
+        "win_rate": 43.8,
+        "net_pnl": 266.55,
+        "max_drawdown": 875.6
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 32,
+        "profit_factor": 1.139,
+        "win_rate": 43.8,
+        "net_pnl": 266.55,
+        "max_drawdown": 875.6
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 31,
+        "profit_factor": 1.068,
+        "win_rate": 45.2,
+        "net_pnl": 127.95,
+        "max_drawdown": 1014.2
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 31,
+        "profit_factor": 1.068,
+        "win_rate": 45.2,
+        "net_pnl": 127.95,
+        "max_drawdown": 1014.2
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 50,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 30,
+        "profit_factor": 1.126,
+        "win_rate": 43.3,
+        "net_pnl": 254.02,
+        "max_drawdown": 856.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 50,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 30,
+        "profit_factor": 1.126,
+        "win_rate": 43.3,
+        "net_pnl": 254.02,
+        "max_drawdown": 856.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 60,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 30,
+        "profit_factor": 1.126,
+        "win_rate": 43.3,
+        "net_pnl": 254.02,
+        "max_drawdown": 856.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.4,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.2,
+          "max_amplitude_megabarra": 60,
+          "min_amplitude_absoluta": 6
+        },
+        "trades": 30,
+        "profit_factor": 1.126,
+        "win_rate": 43.3,
+        "net_pnl": 254.02,
+        "max_drawdown": 856.0
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 40,
+          "min_amplitude_absoluta": 8
+        },
+        "trades": 30,
+        "profit_factor": 1.049,
+        "win_rate": 40.0,
+        "net_pnl": 93.25,
+        "max_drawdown": 875.6
+      },
+      {
+        "params": {
+          "tamanho_min_mult": 0.8,
+          "body_ratio_min": 0.3,
+          "stop_meia_barra_pct": 0.6,
+          "min_payoff_ratio": 1.5,
+          "max_amplitude_megabarra": 50,
+          "min_amplitude_absoluta": 4
+        },
+        "trades": 29,
+        "profit_factor": 1.537,
+        "win_rate": 51.7,
+        "net_pnl": 871.42,
+        "max_drawdown": 630.0
+      }
+    ],
+    "best_approved": {
+      "params": {
+        "tamanho_min_mult": 1.0,
+        "body_ratio_min": 0.5,
+        "stop_meia_barra_pct": 0.6,
+        "min_payoff_ratio": 1.5,
+        "max_amplitude_megabarra": 50,
+        "min_amplitude_absoluta": 4
+      },
+      "trades": 16,
+      "profit_factor": 1.651,
+      "win_rate": 56.2,
+      "net_pnl": 653.27,
+      "max_drawdown": 689.6
+    },
+    "elapsed_s": 2174.4
+  }
+}

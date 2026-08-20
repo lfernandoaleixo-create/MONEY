@@ -1,0 +1,32 @@
+{
+  "WIN": {
+    "label": "WIN",
+    "trades_total": 38,
+    "trades_normal": 19,
+    "trades_boost": 19,
+    "win_rate": 55.26315789473685,
+    "profit_factor": 2.38,
+    "pnl_total": 13090.29,
+    "pnl_normal": -2019.46,
+    "pnl_boost": 15109.75,
+    "max_drawdown": 2437.0,
+    "max_drawdown_pct": 12.2,
+    "retorno_dd": 5.37,
+    "retorno_capital_pct": 65.5
+  },
+  "WDO": {
+    "label": "WDO",
+    "trades_total": 29,
+    "trades_normal": 6,
+    "trades_boost": 23,
+    "win_rate": 51.724137931034484,
+    "profit_factor": 1.51,
+    "pnl_total": 15072.34,
+    "pnl_normal": 2356.0,
+    "pnl_boost": 12716.34,
+    "max_drawdown": 16242.0,
+    "max_drawdown_pct": 81.2,
+    "retorno_dd": 0.93,
+    "retorno_capital_pct": 75.4
+  }
+}

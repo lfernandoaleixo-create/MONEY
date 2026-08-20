@@ -1,0 +1,61 @@
+nohup: ignoring input
+======================================================================
+  CALIBRAÇÃO SM1.1 — GRID COMPLETO (400 combinações)
+  Período IS: Jul/2023 a Dez/2024 (40.500 barras)
+======================================================================
+IS dataset: 40500 barras, 375 dias
+
+
+======================================================================
+  CALIBRANDO: SM1_1_CLASSICA_TREND_WIN
+  Asset: WIN | Parâmetros: ['body_ratio_min', 'range_multiplier', 'min_range_forca', 'zona_tolerancia']
+======================================================================
+
+  [1/5] Rodando baseline (parâmetros default)...
+        PF=0.91 | Trades=147 | PnL=R$ -125.87
+
+  [2/5] Grid Search: 400 combinações (4 × 5 × 4 × 5)
+        Progresso: 20/400 (181.7s)
+        Progresso: 40/400 (365.0s)
+        Progresso: 60/400 (545.8s)
+        Progresso: 80/400 (730.3s)
+        Progresso: 100/400 (912.9s)
+        Progresso: 120/400 (1095.3s)
+        Progresso: 140/400 (1278.7s)
+        Progresso: 160/400 (1460.7s)
+        Progresso: 180/400 (1645.8s)
+        Progresso: 200/400 (1832.6s)
+        Progresso: 220/400 (2016.5s)
+        Progresso: 240/400 (2200.4s)
+        Progresso: 260/400 (2385.4s)
+        Progresso: 280/400 (2572.2s)
+        Progresso: 300/400 (2758.8s)
+        Progresso: 320/400 (2943.1s)
+        Progresso: 340/400 (3129.6s)
+        Progresso: 360/400 (3314.5s)
+        Progresso: 380/400 (3502.2s)
+        Progresso: 400/400 (3692.4s)
+        Concluído em 3692.4s | Densidade: 37.8% com PF > 1.0
+
+  [3/5] Análise de Robustez (Teste de Vizinhança)...
+        Top 5 PFs: ['1.37', '1.35', '1.35', '1.35', '1.34']
+        body_ratio_min: 0.7 (INSTÁVEL→DEFAULT, densidade=25%)
+        range_multiplier: 1.5 (INSTÁVEL→DEFAULT, densidade=20%)
+        min_range_forca: 150 (INSTÁVEL→DEFAULT, densidade=0%)
+        zona_tolerancia: 25 (INSTÁVEL→DEFAULT, densidade=0%)
+
+  [4/5] Rodando backtest com parâmetros calibrados...
+        PF=0.91 | Trades=147 | WR=25.2% | PnL=R$ -125.87 | DD=R$ 504.83
+
+  [5/5] Decisão Final...
+        ✗ PF < 1.3: 0.91
+        ✓ Trades ≥ 30: 147
+        ✓ WR ≥ 25%: 25.2%
+
+  → RESULTADO: CONDICIONAL_IS (2/3 critérios)
+======================================================================
+
+
+Tempo total: 62.2 minutos
+Relatório salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados/CALIBRACAO_SM1_1_CLASSICA_TREND_WIN.md
+JSON salvo: /home/ubuntu/projeto_trading/framework/calibracao_resultados/SM1_1_calibracao_detalhado.json

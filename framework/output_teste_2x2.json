@@ -1,0 +1,271 @@
+{
+  "timestamp": "2026-08-04T23:25:02.530276",
+  "cenario_1x1": {
+    "label": "1 WIN + 1 WDO",
+    "max_win": 1,
+    "max_wdo": 1,
+    "trades": 763,
+    "wins": 265,
+    "losses": 498,
+    "win_rate": 0.3473132372214941,
+    "profit_factor": 1.5182276030914177,
+    "pnl_total": 90427.43652061572,
+    "gross_profit": 264921.1068330092,
+    "gross_loss": 174493.6703123935,
+    "max_drawdown": 8885.399999999998,
+    "max_dd_runner": 9300.400000000001,
+    "avg_trade": 118.51564419477815,
+    "meses_positivos": 6,
+    "total_meses": 6,
+    "pior_dia": -3892.0,
+    "melhor_dia": 16145.761067243482,
+    "monthly_pnl": {
+      "2024-05": 4020.5048796340843,
+      "2024-08": 21697.31359852057,
+      "2024-10": 6981.8534429217925,
+      "2024-12": 28014.096351453612,
+      "2025-02": 12203.161566468374,
+      "2025-07": 17510.506681617295
+    }
+  },
+  "cenario_2x2": {
+    "label": "2 WIN + 2 WDO",
+    "max_win": 2,
+    "max_wdo": 2,
+    "trades": 902,
+    "wins": 321,
+    "losses": 581,
+    "win_rate": 0.3558758314855876,
+    "profit_factor": 1.6231766351183143,
+    "pnl_total": 120257.2279556266,
+    "gross_profit": 313231.77349967585,
+    "gross_loss": 192974.5455440493,
+    "max_drawdown": 8095.399999999994,
+    "max_dd_runner": 8510.399999999994,
+    "avg_trade": 133.32286913040642,
+    "meses_positivos": 6,
+    "total_meses": 6,
+    "pior_dia": -3892.0,
+    "melhor_dia": 21326.761067243482,
+    "monthly_pnl": {
+      "2024-05": 6449.171546300741,
+      "2024-08": 30317.313598520566,
+      "2024-10": 7595.853442921791,
+      "2024-12": 39743.22111979781,
+      "2025-02": 17753.161566468374,
+      "2025-07": 18398.506681617295
+    }
+  },
+  "per_instance_2x2": {
+    "SM1_1_CLASSICA_TREND_WIN": {
+      "trades": 35,
+      "equity": 1675.8905038705561,
+      "pf": 2.4148234123258163,
+      "win_rate": 0.17142857142857143,
+      "wins": 6,
+      "losses": 29,
+      "gross_profit": 2860.4132430833415,
+      "gross_loss": 1184.5227392127854
+    },
+    "SM2_1_TDB_TREND_WIN": {
+      "trades": 11,
+      "equity": 1474.1689544992114,
+      "pf": 1.6233272534880387,
+      "win_rate": 0.5454545454545454,
+      "wins": 6,
+      "losses": 5,
+      "gross_profit": 3839.1689544992114,
+      "gross_loss": 2365.0
+    },
+    "SM5_1_SEGUNDA_BARRA_WIN": {
+      "trades": 23,
+      "equity": 5992.482633629028,
+      "pf": 1.7058283431836312,
+      "win_rate": 0.391304347826087,
+      "wins": 9,
+      "losses": 14,
+      "gross_profit": 14482.482633629028,
+      "gross_loss": 8490.0
+    },
+    "SM6_1_PULLBACK_TREND_WIN": {
+      "trades": 45,
+      "equity": 3995.0,
+      "pf": 1.581090909090909,
+      "win_rate": 0.35555555555555557,
+      "wins": 16,
+      "losses": 29,
+      "gross_profit": 10870.0,
+      "gross_loss": 6875.0
+    },
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+      "trades": 28,
+      "equity": 1600.0,
+      "pf": 1.4923076923076923,
+      "win_rate": 0.42857142857142855,
+      "wins": 12,
+      "losses": 16,
+      "gross_profit": 4850.0,
+      "gross_loss": 3250.0
+    },
+    "SM9_1_BREAKOUT_MODE_WIN": {
+      "trades": 27,
+      "equity": 3610.2004509355756,
+      "pf": 2.2514562587568374,
+      "win_rate": 0.7037037037037037,
+      "wins": 19,
+      "losses": 8,
+      "gross_profit": 6495.0,
+      "gross_loss": 2884.7995490644244
+    },
+    "SM10_1_MTR_WIN": {
+      "trades": 48,
+      "equity": 4667.5,
+      "pf": 1.6826325411334553,
+      "win_rate": 0.3541666666666667,
+      "wins": 17,
+      "losses": 31,
+      "gross_profit": 11505.0,
+      "gross_loss": 6837.5
+    },
+    "SM11_1_WEDGE_WIN": {
+      "trades": 70,
+      "equity": 10117.5,
+      "pf": 1.891017173051519,
+      "win_rate": 0.32857142857142857,
+      "wins": 23,
+      "losses": 47,
+      "gross_profit": 21472.5,
+      "gross_loss": 11355.0
+    },
+    "SM12_1_TFO_WIN": {
+      "trades": 13,
+      "equity": 4797.5,
+      "pf": 2.944275582573455,
+      "win_rate": 0.5384615384615384,
+      "wins": 7,
+      "losses": 6,
+      "gross_profit": 7265.0,
+      "gross_loss": 2467.5
+    },
+    "SM12_3_SC_WIN": {
+      "trades": 23,
+      "equity": 6817.5,
+      "pf": 2.929936305732484,
+      "win_rate": 0.43478260869565216,
+      "wins": 10,
+      "losses": 13,
+      "gross_profit": 10350.0,
+      "gross_loss": 3532.5
+    },
+    "SM12_6_RO_WIN": {
+      "trades": 153,
+      "equity": 9925.0,
+      "pf": 1.3156806615776082,
+      "win_rate": 0.30718954248366015,
+      "wins": 47,
+      "losses": 106,
+      "gross_profit": 41365.0,
+      "gross_loss": 31440.0
+    },
+    "SM12_2_MC_WIN": {
+      "trades": 179,
+      "equity": 6010.0,
+      "pf": 1.1904158415841584,
+      "win_rate": 0.33519553072625696,
+      "wins": 60,
+      "losses": 119,
+      "gross_profit": 37572.5,
+      "gross_loss": 31562.5
+    },
+    "SM1_2_CLASSICA_TREND_WDO": {
+      "trades": 29,
+      "equity": 6393.593508692462,
+      "pf": 3.8487383791572767,
+      "win_rate": 0.1724137931034483,
+      "wins": 5,
+      "losses": 24,
+      "gross_profit": 8637.95317171769,
+      "gross_loss": 2244.3596630252287
+    },
+    "SM2_2_TDB_TREND_WDO": {
+      "trades": 13,
+      "equity": 1954.666666666606,
+      "pf": 1.2149875348291472,
+      "win_rate": 0.38461538461538464,
+      "wins": 5,
+      "losses": 8,
+      "gross_profit": 11046.666666666606,
+      "gross_loss": 9092.0
+    },
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+      "trades": 14,
+      "equity": 5014.0,
+      "pf": 1.989344909234412,
+      "win_rate": 0.5,
+      "wins": 7,
+      "losses": 7,
+      "gross_profit": 10082.0,
+      "gross_loss": 5068.0
+    },
+    "SM5_2_SEGUNDA_BARRA_WDO": {
+      "trades": 16,
+      "equity": 4545.74718232185,
+      "pf": 1.6094802078625223,
+      "win_rate": 0.375,
+      "wins": 6,
+      "losses": 10,
+      "gross_profit": 12004.147182321873,
+      "gross_loss": 7458.400000000022
+    },
+    "SM8_1_RANGE_FADER_WDO": {
+      "trades": 40,
+      "equity": 13217.467486604291,
+      "pf": 2.4093409289702787,
+      "win_rate": 0.375,
+      "wins": 15,
+      "losses": 25,
+      "gross_profit": 22595.941647758118,
+      "gross_loss": 9378.474161153827
+    },
+    "SM9_2_BREAKOUT_MODE_WDO": {
+      "trades": 30,
+      "equity": 2257.0105684070004,
+      "pf": 1.3378257953431374,
+      "win_rate": 0.43333333333333335,
+      "wins": 13,
+      "losses": 17,
+      "gross_profit": 8938.0,
+      "gross_loss": 6680.989431593
+    },
+    "SM12_1_TFO_WDO": {
+      "trades": 14,
+      "equity": 3326.0,
+      "pf": 1.4807747904018502,
+      "win_rate": 0.5,
+      "wins": 7,
+      "losses": 7,
+      "gross_profit": 10244.0,
+      "gross_loss": 6918.0
+    },
+    "SM12_3_SC_WDO": {
+      "trades": 20,
+      "equity": 10170.0,
+      "pf": 2.348806366047745,
+      "win_rate": 0.5,
+      "wins": 10,
+      "losses": 10,
+      "gross_profit": 17710.0,
+      "gross_loss": 7540.0
+    },
+    "SM12_4_DL_WDO": {
+      "trades": 71,
+      "equity": 12696.0,
+      "pf": 1.481821631878558,
+      "win_rate": 0.29577464788732394,
+      "wins": 21,
+      "losses": 50,
+      "gross_profit": 39046.0,
+      "gross_loss": 26350.0
+    }
+  }
+}

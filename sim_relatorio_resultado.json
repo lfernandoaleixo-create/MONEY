@@ -1,0 +1,890 @@
+{
+  "SM1_1_CLASSICA_TREND_WIN": {
+    "nome": "SM1 — A Clássica",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 5,
+        "resultado": -67.5,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 6,
+        "resultado": -435.0,
+        "acertos": "0%"
+      },
+      "Out/2024": {
+        "trades": 4,
+        "resultado": 381.221185484319,
+        "acertos": "25%"
+      },
+      "Dez/2024": {
+        "trades": 2,
+        "resultado": -164.25993062098863,
+        "acertos": "50%"
+      },
+      "Fev/2025": {
+        "trades": 8,
+        "resultado": 1047.7416666666686,
+        "acertos": "25%"
+      },
+      "Jul/2025": {
+        "trades": 8,
+        "resultado": 938.451988219982,
+        "acertos": "25%"
+      }
+    },
+    "total_trades": 33,
+    "total_resultado": 1700.654909749981,
+    "total_acertos": "18%",
+    "max_dd": 517.5,
+    "media_mes": 283.44248495833017
+  },
+  "SM1_2_CLASSICA_TREND_WDO": {
+    "nome": "SM1 — A Clássica",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 1,
+        "resultado": -74.0,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 8,
+        "resultado": -417.0,
+        "acertos": "12%"
+      },
+      "Out/2024": {
+        "trades": 5,
+        "resultado": -662.8596630252287,
+        "acertos": "0%"
+      },
+      "Dez/2024": {
+        "trades": 5,
+        "resultado": 5837.953171717691,
+        "acertos": "60%"
+      },
+      "Fev/2025": {
+        "trades": 5,
+        "resultado": 1830.0,
+        "acertos": "20%"
+      },
+      "Jul/2025": {
+        "trades": 4,
+        "resultado": -296.0,
+        "acertos": "0%"
+      }
+    },
+    "total_trades": 28,
+    "total_resultado": 6218.093508692462,
+    "total_acertos": "17%",
+    "max_dd": 1679.8596630252287,
+    "media_mes": 1036.3489181154102
+  },
+  "SM2_1_TDB_TREND_WIN": {
+    "nome": "SM2 — Trade da Bunda",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 0,
+        "resultado": 0,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 2,
+        "resultado": 1360.0,
+        "acertos": "100%"
+      },
+      "Out/2024": {
+        "trades": 3,
+        "resultado": -158.33333333331387,
+        "acertos": "33%"
+      },
+      "Dez/2024": {
+        "trades": 0,
+        "resultado": 0,
+        "acertos": "0%"
+      },
+      "Fev/2025": {
+        "trades": 3,
+        "resultado": -625.0,
+        "acertos": "33%"
+      },
+      "Jul/2025": {
+        "trades": 2,
+        "resultado": 275.83562116586836,
+        "acertos": "50%"
+      }
+    },
+    "total_trades": 10,
+    "total_resultado": 852.5022878325544,
+    "total_acertos": "50%",
+    "max_dd": 1588.333333333314,
+    "media_mes": 142.08371463875906
+  },
+  "SM2_2_TDB_TREND_WDO": {
+    "nome": "SM2 — Trade da Bunda",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 3,
+        "resultado": -1222.0,
+        "acertos": "33%"
+      },
+      "Ago/2024": {
+        "trades": 2,
+        "resultado": -464.666666666697,
+        "acertos": "50%"
+      },
+      "Out/2024": {
+        "trades": 2,
+        "resultado": 318.666666666697,
+        "acertos": "50%"
+      },
+      "Dez/2024": {
+        "trades": 3,
+        "resultado": 4394.666666666606,
+        "acertos": "33%"
+      },
+      "Fev/2025": {
+        "trades": 2,
+        "resultado": -198.0,
+        "acertos": "50%"
+      },
+      "Jul/2025": {
+        "trades": 1,
+        "resultado": -437.0,
+        "acertos": "0%"
+      }
+    },
+    "total_trades": 13,
+    "total_resultado": 2391.666666666606,
+    "total_acertos": "38%",
+    "max_dd": 3842.0,
+    "media_mes": 398.611111111101
+  },
+  "SM3_2_MOMENTUM_VOLTADINHA_WDO": {
+    "nome": "SM3 — Momentum",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 1,
+        "resultado": -1174.0,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 3,
+        "resultado": 2178.0,
+        "acertos": "66%"
+      },
+      "Out/2024": {
+        "trades": 1,
+        "resultado": 1276.0,
+        "acertos": "100%"
+      },
+      "Dez/2024": {
+        "trades": 3,
+        "resultado": -2272.0,
+        "acertos": "0%"
+      },
+      "Fev/2025": {
+        "trades": 2,
+        "resultado": 3052.0,
+        "acertos": "100%"
+      },
+      "Jul/2025": {
+        "trades": 4,
+        "resultado": 1954.0,
+        "acertos": "50%"
+      }
+    },
+    "total_trades": 14,
+    "total_resultado": 5014.0,
+    "total_acertos": "50%",
+    "max_dd": 2272.0,
+    "media_mes": 835.6666666666666
+  },
+  "SM5_1_SEGUNDA_BARRA_WIN": {
+    "nome": "SM5 — Segunda Barra",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 4,
+        "resultado": 2694.418790002732,
+        "acertos": "75%"
+      },
+      "Ago/2024": {
+        "trades": 6,
+        "resultado": 3994.3333333332557,
+        "acertos": "66%"
+      },
+      "Out/2024": {
+        "trades": 12,
+        "resultado": 574.0,
+        "acertos": "41%"
+      },
+      "Dez/2024": {
+        "trades": 6,
+        "resultado": 4820.52594718663,
+        "acertos": "33%"
+      },
+      "Fev/2025": {
+        "trades": 2,
+        "resultado": -578.0,
+        "acertos": "0%"
+      },
+      "Jul/2025": {
+        "trades": 5,
+        "resultado": 3085.537896439666,
+        "acertos": "80%"
+      }
+    },
+    "total_trades": 35,
+    "total_resultado": 14590.815966962284,
+    "total_acertos": "51%",
+    "max_dd": 3817.0,
+    "media_mes": 2431.8026611603805
+  },
+  "SM5_2_SEGUNDA_BARRA_WDO": {
+    "nome": "SM5 — Segunda Barra",
+    "ativo": "WDO",
+    "lotes": 8,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 9,
+        "resultado": 755.6035789921922,
+        "acertos": "44%"
+      },
+      "Ago/2024": {
+        "trades": 7,
+        "resultado": 6455.466666666621,
+        "acertos": "71%"
+      },
+      "Out/2024": {
+        "trades": 5,
+        "resultado": -1349.3333333332848,
+        "acertos": "40%"
+      },
+      "Dez/2024": {
+        "trades": 3,
+        "resultado": -1081.6000000000142,
+        "acertos": "33%"
+      },
+      "Fev/2025": {
+        "trades": 1,
+        "resultado": -251.19999999997088,
+        "acertos": "0%"
+      },
+      "Jul/2025": {
+        "trades": 2,
+        "resultado": -998.4000000000001,
+        "acertos": "50%"
+      }
+    },
+    "total_trades": 27,
+    "total_resultado": 3530.5369123255427,
+    "total_acertos": "48%",
+    "max_dd": 4469.333333333298,
+    "media_mes": 588.4228187209238
+  },
+  "SM6_1_PULLBACK_TREND_WIN": {
+    "nome": "SM6 — Pullback Trend",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 4,
+        "resultado": -250.0,
+        "acertos": "25%"
+      },
+      "Ago/2024": {
+        "trades": 8,
+        "resultado": 190.0,
+        "acertos": "37%"
+      },
+      "Out/2024": {
+        "trades": 5,
+        "resultado": 1107.5,
+        "acertos": "60%"
+      },
+      "Dez/2024": {
+        "trades": 9,
+        "resultado": -515.0,
+        "acertos": "22%"
+      },
+      "Fev/2025": {
+        "trades": 8,
+        "resultado": 3320.0,
+        "acertos": "62%"
+      },
+      "Jul/2025": {
+        "trades": 9,
+        "resultado": -655.0,
+        "acertos": "11%"
+      }
+    },
+    "total_trades": 43,
+    "total_resultado": 3197.5,
+    "total_acertos": "34%",
+    "max_dd": 1765.0,
+    "media_mes": 532.9166666666666
+  },
+  "SM7_1_MOMENTUM_BREAKOUT_WIN": {
+    "nome": "SM7 — Momentum Breakout",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 3,
+        "resultado": 35.0,
+        "acertos": "33%"
+      },
+      "Ago/2024": {
+        "trades": 2,
+        "resultado": 260.0,
+        "acertos": "50%"
+      },
+      "Out/2024": {
+        "trades": 2,
+        "resultado": -240.0,
+        "acertos": "0%"
+      },
+      "Dez/2024": {
+        "trades": 4,
+        "resultado": 800.0,
+        "acertos": "50%"
+      },
+      "Fev/2025": {
+        "trades": 5,
+        "resultado": 335.0,
+        "acertos": "40%"
+      },
+      "Jul/2025": {
+        "trades": 8,
+        "resultado": 300.0,
+        "acertos": "50%"
+      }
+    },
+    "total_trades": 24,
+    "total_resultado": 1490.0,
+    "total_acertos": "41%",
+    "max_dd": 770.0,
+    "media_mes": 248.33333333333334
+  },
+  "SM8_1_RANGE_FADER_WDO": {
+    "nome": "SM8 — Range Fader",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 3,
+        "resultado": 228.0,
+        "acertos": "66%"
+      },
+      "Ago/2024": {
+        "trades": 11,
+        "resultado": 8300.246931853995,
+        "acertos": "45%"
+      },
+      "Out/2024": {
+        "trades": 5,
+        "resultado": 858.7585871292322,
+        "acertos": "40%"
+      },
+      "Dez/2024": {
+        "trades": 6,
+        "resultado": 2936.154222330384,
+        "acertos": "33%"
+      },
+      "Fev/2025": {
+        "trades": 11,
+        "resultado": -4625.880100198323,
+        "acertos": "9%"
+      },
+      "Jul/2025": {
+        "trades": 7,
+        "resultado": 598.1878454890029,
+        "acertos": "42%"
+      }
+    },
+    "total_trades": 43,
+    "total_resultado": 8295.467486604291,
+    "total_acertos": "34%",
+    "max_dd": 6379.69225470932,
+    "media_mes": 1382.5779144340486
+  },
+  "SM9_1_BREAKOUT_MODE_WIN": {
+    "nome": "SM9 — Breakout Mode",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 2,
+        "resultado": -694.1610926905123,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 4,
+        "resultado": 1022.5,
+        "acertos": "75%"
+      },
+      "Out/2024": {
+        "trades": 6,
+        "resultado": 780.0,
+        "acertos": "83%"
+      },
+      "Dez/2024": {
+        "trades": 7,
+        "resultado": 820.7416456065548,
+        "acertos": "71%"
+      },
+      "Fev/2025": {
+        "trades": 7,
+        "resultado": 1705.0,
+        "acertos": "85%"
+      },
+      "Jul/2025": {
+        "trades": 11,
+        "resultado": 1376.0266636361484,
+        "acertos": "81%"
+      }
+    },
+    "total_trades": 37,
+    "total_resultado": 5010.107216552191,
+    "total_acertos": "75%",
+    "max_dd": 1155.0,
+    "media_mes": 835.0178694253651
+  },
+  "SM9_2_BREAKOUT_MODE_WDO": {
+    "nome": "SM9 — Breakout Mode",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 1,
+        "resultado": 776.0,
+        "acertos": "100%"
+      },
+      "Ago/2024": {
+        "trades": 10,
+        "resultado": -690.5079368417573,
+        "acertos": "50%"
+      },
+      "Out/2024": {
+        "trades": 8,
+        "resultado": 4058.0,
+        "acertos": "37%"
+      },
+      "Dez/2024": {
+        "trades": 14,
+        "resultado": 5774.461009497623,
+        "acertos": "50%"
+      },
+      "Fev/2025": {
+        "trades": 11,
+        "resultado": 1436.0,
+        "acertos": "36%"
+      },
+      "Jul/2025": {
+        "trades": 7,
+        "resultado": 532.0,
+        "acertos": "57%"
+      }
+    },
+    "total_trades": 51,
+    "total_resultado": 11885.953072655866,
+    "total_acertos": "47%",
+    "max_dd": 2332.0,
+    "media_mes": 1980.9921787759777
+  },
+  "SM10_1_MTR_WIN": {
+    "nome": "SM10 — MTR",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 6,
+        "resultado": 600.0,
+        "acertos": "33%"
+      },
+      "Ago/2024": {
+        "trades": 5,
+        "resultado": 925.0,
+        "acertos": "60%"
+      },
+      "Out/2024": {
+        "trades": 11,
+        "resultado": 1035.0,
+        "acertos": "27%"
+      },
+      "Dez/2024": {
+        "trades": 7,
+        "resultado": -1205.0,
+        "acertos": "14%"
+      },
+      "Fev/2025": {
+        "trades": 6,
+        "resultado": 1130.0,
+        "acertos": "50%"
+      },
+      "Jul/2025": {
+        "trades": 8,
+        "resultado": 300.0,
+        "acertos": "25%"
+      }
+    },
+    "total_trades": 43,
+    "total_resultado": 2785.0,
+    "total_acertos": "32%",
+    "max_dd": 2855.0,
+    "media_mes": 464.1666666666667
+  },
+  "SM11_1_WEDGE_WIN": {
+    "nome": "SM11 — Wedge",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 12,
+        "resultado": 1380.0,
+        "acertos": "33%"
+      },
+      "Ago/2024": {
+        "trades": 15,
+        "resultado": -637.5,
+        "acertos": "26%"
+      },
+      "Out/2024": {
+        "trades": 11,
+        "resultado": 85.0,
+        "acertos": "36%"
+      },
+      "Dez/2024": {
+        "trades": 8,
+        "resultado": 750.0,
+        "acertos": "37%"
+      },
+      "Fev/2025": {
+        "trades": 11,
+        "resultado": 4605.0,
+        "acertos": "45%"
+      },
+      "Jul/2025": {
+        "trades": 9,
+        "resultado": 745.0,
+        "acertos": "22%"
+      }
+    },
+    "total_trades": 66,
+    "total_resultado": 6927.5,
+    "total_acertos": "33%",
+    "max_dd": 3807.5,
+    "media_mes": 1154.5833333333333
+  },
+  "SM12_1_TFO_WIN": {
+    "nome": "SM12.1 — Trend From Open",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 4,
+        "resultado": 1000.0,
+        "acertos": "50%"
+      },
+      "Ago/2024": {
+        "trades": 6,
+        "resultado": -1030.0,
+        "acertos": "16%"
+      },
+      "Out/2024": {
+        "trades": 5,
+        "resultado": 1815.0,
+        "acertos": "60%"
+      },
+      "Dez/2024": {
+        "trades": 3,
+        "resultado": 1045.0,
+        "acertos": "33%"
+      },
+      "Fev/2025": {
+        "trades": 0,
+        "resultado": 0,
+        "acertos": "0%"
+      },
+      "Jul/2025": {
+        "trades": 3,
+        "resultado": -305.0,
+        "acertos": "33%"
+      }
+    },
+    "total_trades": 21,
+    "total_resultado": 2525.0,
+    "total_acertos": "38%",
+    "max_dd": 2465.0,
+    "media_mes": 420.8333333333333
+  },
+  "SM12_1_TFO_WDO": {
+    "nome": "SM12.1 — Trend From Open",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 4,
+        "resultado": 1754.0,
+        "acertos": "50%"
+      },
+      "Ago/2024": {
+        "trades": 4,
+        "resultado": 4104.0,
+        "acertos": "50%"
+      },
+      "Out/2024": {
+        "trades": 2,
+        "resultado": -348.0,
+        "acertos": "50%"
+      },
+      "Dez/2024": {
+        "trades": 1,
+        "resultado": -2124.0,
+        "acertos": "0%"
+      },
+      "Fev/2025": {
+        "trades": 3,
+        "resultado": 2678.0,
+        "acertos": "66%"
+      },
+      "Jul/2025": {
+        "trades": 1,
+        "resultado": -574.0,
+        "acertos": "0%"
+      }
+    },
+    "total_trades": 15,
+    "total_resultado": 5490.0,
+    "total_acertos": "46%",
+    "max_dd": 4070.0,
+    "media_mes": 915.0
+  },
+  "SM12_3_SC_WIN": {
+    "nome": "SM12.3 — Spike & Channel",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 2,
+        "resultado": -610.0,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 3,
+        "resultado": 935.0,
+        "acertos": "66%"
+      },
+      "Out/2024": {
+        "trades": 8,
+        "resultado": -350.0,
+        "acertos": "25%"
+      },
+      "Dez/2024": {
+        "trades": 2,
+        "resultado": 1450.0,
+        "acertos": "50%"
+      },
+      "Fev/2025": {
+        "trades": 3,
+        "resultado": 2485.0,
+        "acertos": "66%"
+      },
+      "Jul/2025": {
+        "trades": 4,
+        "resultado": 1570.0,
+        "acertos": "50%"
+      }
+    },
+    "total_trades": 22,
+    "total_resultado": 5480.0,
+    "total_acertos": "40%",
+    "max_dd": 1775.0,
+    "media_mes": 913.3333333333334
+  },
+  "SM12_3_SC_WDO": {
+    "nome": "SM12.3 — Spike & Channel",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 2,
+        "resultado": -1098.0,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 1,
+        "resultado": 2676.0,
+        "acertos": "100%"
+      },
+      "Out/2024": {
+        "trades": 5,
+        "resultado": 1830.0,
+        "acertos": "60%"
+      },
+      "Dez/2024": {
+        "trades": 6,
+        "resultado": 6456.0,
+        "acertos": "50%"
+      },
+      "Fev/2025": {
+        "trades": 3,
+        "resultado": 228.0,
+        "acertos": "33%"
+      },
+      "Jul/2025": {
+        "trades": 1,
+        "resultado": 126.0,
+        "acertos": "100%"
+      }
+    },
+    "total_trades": 18,
+    "total_resultado": 10218.0,
+    "total_acertos": "50%",
+    "max_dd": 1798.0,
+    "media_mes": 1703.0
+  },
+  "SM12_6_RO_WIN": {
+    "nome": "SM12.6 — Retorno à Origem",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 31,
+        "resultado": 7065.0,
+        "acertos": "41%"
+      },
+      "Ago/2024": {
+        "trades": 24,
+        "resultado": 290.0,
+        "acertos": "33%"
+      },
+      "Out/2024": {
+        "trades": 23,
+        "resultado": 1465.0,
+        "acertos": "30%"
+      },
+      "Dez/2024": {
+        "trades": 26,
+        "resultado": -780.0,
+        "acertos": "26%"
+      },
+      "Fev/2025": {
+        "trades": 20,
+        "resultado": 340.0,
+        "acertos": "20%"
+      },
+      "Jul/2025": {
+        "trades": 22,
+        "resultado": 7610.0,
+        "acertos": "45%"
+      }
+    },
+    "total_trades": 146,
+    "total_resultado": 15990.0,
+    "total_acertos": "33%",
+    "max_dd": 4680.0,
+    "media_mes": 2665.0
+  },
+  "SM12_2_MC_WIN": {
+    "nome": "SM12.2 — Micro Canal",
+    "ativo": "WIN",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 28,
+        "resultado": 3520.0,
+        "acertos": "42%"
+      },
+      "Ago/2024": {
+        "trades": 32,
+        "resultado": -500.0,
+        "acertos": "31%"
+      },
+      "Out/2024": {
+        "trades": 32,
+        "resultado": -2630.0,
+        "acertos": "25%"
+      },
+      "Dez/2024": {
+        "trades": 22,
+        "resultado": 6620.0,
+        "acertos": "50%"
+      },
+      "Fev/2025": {
+        "trades": 28,
+        "resultado": 3750.0,
+        "acertos": "46%"
+      },
+      "Jul/2025": {
+        "trades": 34,
+        "resultado": -1520.0,
+        "acertos": "23%"
+      }
+    },
+    "total_trades": 176,
+    "total_resultado": 9240.0,
+    "total_acertos": "35%",
+    "max_dd": 5235.0,
+    "media_mes": 1540.0
+  },
+  "SM12_4_DL_WDO": {
+    "nome": "SM12.4 — Dueling Lines",
+    "ativo": "WDO",
+    "lotes": 10,
+    "monthly": {
+      "Mai/2024": {
+        "trades": 7,
+        "resultado": -3268.0,
+        "acertos": "0%"
+      },
+      "Ago/2024": {
+        "trades": 12,
+        "resultado": 62.0,
+        "acertos": "25%"
+      },
+      "Out/2024": {
+        "trades": 9,
+        "resultado": 1634.0,
+        "acertos": "44%"
+      },
+      "Dez/2024": {
+        "trades": 13,
+        "resultado": 5838.0,
+        "acertos": "30%"
+      },
+      "Fev/2025": {
+        "trades": 12,
+        "resultado": 762.0,
+        "acertos": "25%"
+      },
+      "Jul/2025": {
+        "trades": 14,
+        "resultado": 7764.0,
+        "acertos": "42%"
+      }
+    },
+    "total_trades": 67,
+    "total_resultado": 12792.0,
+    "total_acertos": "29%",
+    "max_dd": 5208.0,
+    "media_mes": 2132.0
+  },
+  "_totals": {
+    "total_trades": 932,
+    "total_resultado": 135624.79802804178,
+    "media_mensal": 22604.13300467363,
+    "projecao_anual": 271249.59605608357
+  }
+}

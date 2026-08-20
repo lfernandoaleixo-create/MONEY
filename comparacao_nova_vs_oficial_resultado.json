@@ -1,0 +1,1164 @@
+{
+  "SM1 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 5,
+          "pnl": -75.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 7,
+          "pnl": -450.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 4,
+          "pnl": 381.22
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 3,
+          "pnl": -174.02
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 8,
+          "pnl": 1047.74
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 8,
+          "pnl": 938.45
+        }
+      ],
+      "total_pnl": 1668.39,
+      "total_trades": 35,
+      "pf": 2.4,
+      "wr": 17.1,
+      "max_dd": 540.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 5,
+          "pnl": -75.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 7,
+          "pnl": -450.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 4,
+          "pnl": 381.22
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 3,
+          "pnl": -174.02
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 8,
+          "pnl": 1047.74
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 8,
+          "pnl": 938.45
+        }
+      ],
+      "total_pnl": 1668.39,
+      "total_trades": 35,
+      "pf": 2.4,
+      "wr": 17.1,
+      "max_dd": 540.0
+    },
+    "delta_pnl": 0.0,
+    "delta_trades": 0,
+    "melhor": "IGUAL"
+  },
+  "SM1 WDO": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": -74.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 8,
+          "pnl": -417.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 5,
+          "pnl": -662.86
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": 5763.95
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 5,
+          "pnl": 1830.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 4,
+          "pnl": -296.0
+        }
+      ],
+      "total_pnl": 6144.09,
+      "total_trades": 29,
+      "pf": 3.46,
+      "wr": 17.2,
+      "max_dd": 1679.86
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": -74.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 8,
+          "pnl": -417.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 5,
+          "pnl": -662.86
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": 5763.95
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 5,
+          "pnl": 1830.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 4,
+          "pnl": -296.0
+        }
+      ],
+      "total_pnl": 6144.09,
+      "total_trades": 29,
+      "pf": 3.46,
+      "wr": 17.2,
+      "max_dd": 1679.86
+    },
+    "delta_pnl": 0.0,
+    "delta_trades": 0,
+    "melhor": "IGUAL"
+  },
+  "SM2 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": 561.67
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 2,
+          "pnl": 1360.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 3,
+          "pnl": -158.33
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 1,
+          "pnl": -695.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 3,
+          "pnl": -625.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 2,
+          "pnl": 275.84
+        }
+      ],
+      "total_pnl": 719.17,
+      "total_trades": 12,
+      "pf": 1.23,
+      "wr": 50.0,
+      "max_dd": 2283.33
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": 561.67
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 2,
+          "pnl": 1360.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 3,
+          "pnl": -158.33
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 1,
+          "pnl": -695.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 3,
+          "pnl": -855.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 3,
+          "pnl": 390.84
+        }
+      ],
+      "total_pnl": 604.17,
+      "total_trades": 13,
+      "pf": 1.19,
+      "wr": 53.8,
+      "max_dd": 2283.33
+    },
+    "delta_pnl": -115.0,
+    "delta_trades": 1,
+    "melhor": "OFICIAL"
+  },
+  "SM2 WDO": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 2,
+          "pnl": -1848.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 1,
+          "pnl": -1124.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 2,
+          "pnl": 318.67
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 3,
+          "pnl": 4394.67
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 1,
+          "pnl": 926.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 1,
+          "pnl": -874.0
+        }
+      ],
+      "total_pnl": 1793.33,
+      "total_trades": 10,
+      "pf": 1.23,
+      "wr": 30.0,
+      "max_dd": 5127.33
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 3,
+          "pnl": -1222.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 2,
+          "pnl": -464.67
+        },
+        {
+          "month": "Out/2024",
+          "trades": 2,
+          "pnl": 318.67
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 3,
+          "pnl": 4394.67
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 2,
+          "pnl": -198.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 1,
+          "pnl": -874.0
+        }
+      ],
+      "total_pnl": 1954.67,
+      "total_trades": 13,
+      "pf": 1.21,
+      "wr": 38.5,
+      "max_dd": 3842.0
+    },
+    "delta_pnl": 161.34,
+    "delta_trades": 3,
+    "melhor": "NOVA"
+  },
+  "SM3 WDO": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": -1174.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 3,
+          "pnl": 1878.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 1,
+          "pnl": 1276.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 3,
+          "pnl": -2272.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 2,
+          "pnl": 1802.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 5,
+          "pnl": 480.0
+        }
+      ],
+      "total_pnl": 1990.0,
+      "total_trades": 15,
+      "pf": 1.32,
+      "wr": 33.3,
+      "max_dd": 2298.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": -1174.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 3,
+          "pnl": 2178.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 1,
+          "pnl": 1276.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 3,
+          "pnl": -2272.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 2,
+          "pnl": 3052.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 5,
+          "pnl": 830.0
+        }
+      ],
+      "total_pnl": 3890.0,
+      "total_trades": 15,
+      "pf": 1.63,
+      "wr": 46.7,
+      "max_dd": 2272.0
+    },
+    "delta_pnl": 1900.0,
+    "delta_trades": 0,
+    "melhor": "NOVA"
+  },
+  "SM5 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": 555.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 4,
+          "pnl": 2834.33
+        },
+        {
+          "month": "Out/2024",
+          "trades": 10,
+          "pnl": 6115.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 4,
+          "pnl": -800.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 2,
+          "pnl": -578.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 4,
+          "pnl": -579.0
+        }
+      ],
+      "total_pnl": 7547.33,
+      "total_trades": 25,
+      "pf": 2.26,
+      "wr": 52.0,
+      "max_dd": 2362.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 4,
+          "pnl": 2694.42
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 8,
+          "pnl": 4784.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 12,
+          "pnl": 574.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": 4820.53
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 2,
+          "pnl": -578.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 6,
+          "pnl": 1660.54
+        }
+      ],
+      "total_pnl": 13955.48,
+      "total_trades": 38,
+      "pf": 1.97,
+      "wr": 50.0,
+      "max_dd": 3817.0
+    },
+    "delta_pnl": 6408.15,
+    "delta_trades": 13,
+    "melhor": "NOVA"
+  },
+  "SM5 WDO": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 7,
+          "pnl": 787.61
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 8,
+          "pnl": 6174.4
+        },
+        {
+          "month": "Out/2024",
+          "trades": 6,
+          "pnl": -115.2
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 5,
+          "pnl": -2968.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 1,
+          "pnl": -251.2
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 3,
+          "pnl": -2881.6
+        }
+      ],
+      "total_pnl": 746.01,
+      "total_trades": 30,
+      "pf": 1.05,
+      "wr": 40.0,
+      "max_dd": 7004.8
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 9,
+          "pnl": 534.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 8,
+          "pnl": 6931.73
+        },
+        {
+          "month": "Out/2024",
+          "trades": 5,
+          "pnl": -1349.33
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 4,
+          "pnl": -1596.8
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 1,
+          "pnl": -251.2
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 2,
+          "pnl": -998.4
+        }
+      ],
+      "total_pnl": 3270.0,
+      "total_trades": 29,
+      "pf": 1.2,
+      "wr": 48.3,
+      "max_dd": 4984.53
+    },
+    "delta_pnl": 2523.99,
+    "delta_trades": -1,
+    "melhor": "NOVA"
+  },
+  "SM6 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 6,
+          "pnl": 270.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 8,
+          "pnl": 190.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 5,
+          "pnl": 1515.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 10,
+          "pnl": -530.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 9,
+          "pnl": 3305.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": -415.0
+        }
+      ],
+      "total_pnl": 4335.0,
+      "total_trades": 47,
+      "pf": 1.66,
+      "wr": 34.0,
+      "max_dd": 1780.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 6,
+          "pnl": 270.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 8,
+          "pnl": 190.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 5,
+          "pnl": 1515.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 10,
+          "pnl": -530.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 9,
+          "pnl": 3305.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": -415.0
+        }
+      ],
+      "total_pnl": 4335.0,
+      "total_trades": 47,
+      "pf": 1.66,
+      "wr": 34.0,
+      "max_dd": 1780.0
+    },
+    "delta_pnl": 0.0,
+    "delta_trades": 0,
+    "melhor": "IGUAL"
+  },
+  "SM7 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 3,
+          "pnl": 35.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 3,
+          "pnl": 65.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 4,
+          "pnl": -280.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": 1310.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 5,
+          "pnl": 335.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": -175.0
+        }
+      ],
+      "total_pnl": 1290.0,
+      "total_trades": 30,
+      "pf": 1.37,
+      "wr": 36.7,
+      "max_dd": 770.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 3,
+          "pnl": 35.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 3,
+          "pnl": 65.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 4,
+          "pnl": -340.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": 1310.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 5,
+          "pnl": 335.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": 5.0
+        }
+      ],
+      "total_pnl": 1410.0,
+      "total_trades": 30,
+      "pf": 1.41,
+      "wr": 40.0,
+      "max_dd": 785.0
+    },
+    "delta_pnl": 120.0,
+    "delta_trades": 0,
+    "melhor": "NOVA"
+  },
+  "SM8 WDO": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 4,
+          "pnl": 154.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 12,
+          "pnl": 10626.25
+        },
+        {
+          "month": "Out/2024",
+          "trades": 5,
+          "pnl": 858.76
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": 2936.15
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 11,
+          "pnl": -4625.88
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 7,
+          "pnl": 598.19
+        }
+      ],
+      "total_pnl": 10547.47,
+      "total_trades": 45,
+      "pf": 1.82,
+      "wr": 35.6,
+      "max_dd": 6379.69
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 4,
+          "pnl": -789.05
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 12,
+          "pnl": 10126.25
+        },
+        {
+          "month": "Out/2024",
+          "trades": 5,
+          "pnl": 858.76
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": 1385.75
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 11,
+          "pnl": -5343.68
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 7,
+          "pnl": 248.19
+        }
+      ],
+      "total_pnl": 6486.22,
+      "total_trades": 45,
+      "pf": 1.36,
+      "wr": 37.8,
+      "max_dd": 8647.89
+    },
+    "delta_pnl": -4061.25,
+    "delta_trades": 0,
+    "melhor": "OFICIAL"
+  },
+  "SM9 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 3,
+          "pnl": -359.16
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 4,
+          "pnl": 1390.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 8,
+          "pnl": 1560.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": -1966.27
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 7,
+          "pnl": 1705.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 11,
+          "pnl": 1116.03
+        }
+      ],
+      "total_pnl": 3445.59,
+      "total_trades": 39,
+      "pf": 1.64,
+      "wr": 71.8,
+      "max_dd": 1966.27
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 3,
+          "pnl": -359.16
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 4,
+          "pnl": 1390.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 8,
+          "pnl": 1560.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 6,
+          "pnl": -1966.27
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 7,
+          "pnl": 1705.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 11,
+          "pnl": 1116.03
+        }
+      ],
+      "total_pnl": 3445.59,
+      "total_trades": 39,
+      "pf": 1.64,
+      "wr": 71.8,
+      "max_dd": 1966.27
+    },
+    "delta_pnl": 0.0,
+    "delta_trades": 0,
+    "melhor": "IGUAL"
+  },
+  "SM9 WDO": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": 776.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 10,
+          "pnl": -1202.51
+        },
+        {
+          "month": "Out/2024",
+          "trades": 8,
+          "pnl": 4058.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 14,
+          "pnl": 5462.46
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 11,
+          "pnl": 1436.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 7,
+          "pnl": 532.0
+        }
+      ],
+      "total_pnl": 11061.95,
+      "total_trades": 51,
+      "pf": 1.94,
+      "wr": 47.1,
+      "max_dd": 2544.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 1,
+          "pnl": 776.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 10,
+          "pnl": -1202.51
+        },
+        {
+          "month": "Out/2024",
+          "trades": 8,
+          "pnl": 4058.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 14,
+          "pnl": 5462.46
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 11,
+          "pnl": 1436.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 7,
+          "pnl": 532.0
+        }
+      ],
+      "total_pnl": 11061.95,
+      "total_trades": 51,
+      "pf": 1.94,
+      "wr": 47.1,
+      "max_dd": 2544.0
+    },
+    "delta_pnl": 0.0,
+    "delta_trades": 0,
+    "melhor": "IGUAL"
+  },
+  "SM10 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 6,
+          "pnl": 600.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 7,
+          "pnl": 1045.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 12,
+          "pnl": 1970.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 7,
+          "pnl": -1205.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 7,
+          "pnl": 1975.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": 125.0
+        }
+      ],
+      "total_pnl": 4510.0,
+      "total_trades": 48,
+      "pf": 1.64,
+      "wr": 35.4,
+      "max_dd": 2855.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 6,
+          "pnl": 600.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 7,
+          "pnl": 1045.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 12,
+          "pnl": 1970.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 7,
+          "pnl": -1205.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 7,
+          "pnl": 1975.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": 125.0
+        }
+      ],
+      "total_pnl": 4510.0,
+      "total_trades": 48,
+      "pf": 1.64,
+      "wr": 35.4,
+      "max_dd": 2855.0
+    },
+    "delta_pnl": 0.0,
+    "delta_trades": 0,
+    "melhor": "IGUAL"
+  },
+  "SM11 WIN": {
+    "oficial": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 13,
+          "pnl": 825.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 15,
+          "pnl": -275.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 13,
+          "pnl": 675.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 10,
+          "pnl": 1980.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 11,
+          "pnl": 4665.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": 735.0
+        }
+      ],
+      "total_pnl": 8605.0,
+      "total_trades": 71,
+      "pf": 1.76,
+      "wr": 32.4,
+      "max_dd": 2695.0
+    },
+    "nova": {
+      "monthly": [
+        {
+          "month": "Mai/2024",
+          "trades": 13,
+          "pnl": 1365.0
+        },
+        {
+          "month": "Ago/2024",
+          "trades": 15,
+          "pnl": -35.0
+        },
+        {
+          "month": "Out/2024",
+          "trades": 13,
+          "pnl": 675.0
+        },
+        {
+          "month": "Dez/2024",
+          "trades": 10,
+          "pnl": 2100.0
+        },
+        {
+          "month": "Fev/2025",
+          "trades": 11,
+          "pnl": 5315.0
+        },
+        {
+          "month": "Jul/2025",
+          "trades": 9,
+          "pnl": 745.0
+        }
+      ],
+      "total_pnl": 10165.0,
+      "total_trades": 71,
+      "pf": 1.89,
+      "wr": 32.4,
+      "max_dd": 2745.0
+    },
+    "delta_pnl": 1560.0,
+    "delta_trades": 0,
+    "melhor": "NOVA"
+  }
+}

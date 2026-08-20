@@ -1,0 +1,58 @@
+{
+  "SM5_WIN": {
+    "label": "WIN",
+    "trades_total": 38,
+    "trades_normal": 19,
+    "trades_boost": 19,
+    "win_rate": 55.3,
+    "profit_factor": 2.38,
+    "pnl_total_reais": 13090.29,
+    "max_drawdown_reais": 2437.0,
+    "max_drawdown_pct": 12.2,
+    "retorno_dd": 5.37,
+    "retorno_capital_pct": 65.5,
+    "aprovada_gate": true,
+    "lot_size_base": 10,
+    "lot_size_boost": 20,
+    "sniper_enabled": true,
+    "params": {
+      "tamanho_min_mult": 0.8,
+      "body_ratio_min": 0.4,
+      "stop_meia_barra_pct": 0.4,
+      "min_payoff_ratio": 1.2,
+      "max_amplitude_megabarra": 1000,
+      "min_amplitude_absoluta": 100,
+      "sniper_enabled": true,
+      "sniper_body_ratio_min": 0.5,
+      "sniper_stop_meia_barra_pct": 0.6,
+      "sniper_min_payoff_ratio": 1.5,
+      "sniper_min_amplitude": 200
+    }
+  },
+  "SM5_WDO": {
+    "label": "WDO",
+    "trades_total": 29,
+    "trades_normal": 29,
+    "trades_boost": 0,
+    "win_rate": 51.7,
+    "profit_factor": 1.54,
+    "pnl_total_reais": 8714.17,
+    "max_drawdown_reais": 6300.0,
+    "max_drawdown_pct": 31.5,
+    "retorno_dd": 1.38,
+    "retorno_capital_pct": 43.6,
+    "aprovada_gate": false,
+    "lot_size_base": 10,
+    "lot_size_boost": null,
+    "sniper_enabled": false,
+    "params": {
+      "tamanho_min_mult": 0.8,
+      "body_ratio_min": 0.3,
+      "stop_meia_barra_pct": 0.6,
+      "min_payoff_ratio": 1.5,
+      "max_amplitude_megabarra": 50,
+      "min_amplitude_absoluta": 5.0,
+      "sniper_enabled": false
+    }
+  }
+}

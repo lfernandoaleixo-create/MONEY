@@ -1,0 +1,350 @@
+nohup: ignoring input
+=== INICIANDO SM1 v2 ===
+================================================================================
+  CALIBRAÇÃO SM1 v2 FINAL — A Clássica + Stop Adaptativo + Trailing BE
+  Início: 2026-07-21 23:41:32
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Trend WIN (SM1_1_CLASSICA_TREND_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Trend WIN
+  Combinações: 64
+  Tempo: 218.1s
+  Resultados com >=5 trades: 64
+    #1: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=12
+    #2: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=16
+    #3: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=20
+    #4: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=25
+    #5: PF=1.53, Trades=48, WR=27.1% | body=0.8, range_mult=1.2, time_stop=25
+  FASE 2 — Clássica Trend WIN
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 383.9s
+  Resultados com >=5 trades: 108
+    #1: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #3: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Trend WDO (SM1_2_CLASSICA_TREND_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Trend WDO
+  Combinações: 64
+  Tempo: 215.1s
+  Resultados com >=5 trades: 64
+    #1: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=12
+    #2: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=16
+    #3: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=20
+    #4: PF=2.17, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=25
+    #5: PF=1.98, Trades=36, WR=25.0% | body=0.65, range_mult=2.0, time_stop=12
+  FASE 2 — Clássica Trend WDO
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 381.1s
+  Resultados com >=5 trades: 108
+    #1: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #3: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=4.70, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Consol WIN (SM1_3_CLASSICA_CONSOL_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Consol WIN
+  Combinações: 64
+  Tempo: 222.9s
+  Resultados com >=5 trades: 0
+  Sem resultados da Fase 1. Pulando.
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Consol WDO (SM1_4_CLASSICA_CONSOL_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Consol WDO
+  Combinações: 64
+  Tempo: 221.3s
+  Resultados com >=5 trades: 0
+  Sem resultados da Fase 1. Pulando.
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Emendada WIN (SM1_9_CLASSICA_EMENDADA_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Emendada WIN
+  Combinações: 64
+  Tempo: 220.2s
+  Resultados com >=5 trades: 64
+    #1: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=12
+    #2: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=16
+    #3: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=20
+    #4: PF=1.57, Trades=35, WR=25.7% | body=0.65, range_mult=2.0, time_stop=25
+    #5: PF=1.53, Trades=48, WR=27.1% | body=0.8, range_mult=1.2, time_stop=25
+  FASE 2 — Clássica Emendada WIN
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 383.6s
+  Resultados com >=5 trades: 108
+    #1: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #3: PF=3.17, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=3.07, Trades=35, WR=20.0%
+         Entrada: body=0.65, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+
+────────────────────────────────────────────────────────────────────────────────
+  Clássica Emendada WDO (SM1_10_CLASSICA_EMENDADA_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Clássica Emendada WDO
+  Combinações: 64
+  Tempo: 216.7s
+  Resultados com >=5 trades: 64
+    #1: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=12
+    #2: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=16
+    #3: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=20
+    #4: PF=1.78, Trades=29, WR=24.1% | body=0.7, range_mult=2.0, time_stop=25
+    #5: PF=1.73, Trades=45, WR=24.4% | body=0.55, range_mult=2.0, time_stop=12
+  FASE 2 — Clássica Emendada WDO
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 378.2s
+  Resultados com >=5 trades: 108
+    #1: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #2: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=12
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #3: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+    #4: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=16
+         Saída:   mult_atr=0.4, mult_range=0.3, trail=1.0
+    #5: PF=3.83, Trades=29, WR=24.1%
+         Entrada: body=0.7, range_mult=2.0, time_stop=20
+         Saída:   mult_atr=0.3, mult_range=0.3, trail=1.0
+
+================================================================================
+  CALIBRAÇÃO SM1 v2 CONCLUÍDA — 47.4 minutos
+================================================================================
+  Clássica Trend WIN:
+    MELHOR: PF=3.17, Trades=35, WR=20.0%
+  Clássica Trend WDO:
+    MELHOR: PF=4.70, Trades=29, WR=24.1%
+  Clássica Consol WIN: SEM RESULTADOS
+  Clássica Consol WDO: SEM RESULTADOS
+  Clássica Emendada WIN:
+    MELHOR: PF=3.17, Trades=35, WR=20.0%
+  Clássica Emendada WDO:
+    MELHOR: PF=3.83, Trades=29, WR=24.1%
+  Resultados salvos em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_sm1_v2
+=== SM1 CONCLUÍDA ===
+=== INICIANDO SM3 v2 ===
+================================================================================
+  CALIBRAÇÃO SM3 v2 FINAL — Momentum + Stop Adaptativo + Trailing BE
+  Início: 2026-07-22 00:28:55
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Voltadinha WIN (SM3_1_MOMENTUM_VOLTADINHA_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Momentum Voltadinha WIN
+  Combinações: 64
+  Tempo: 206.8s
+  Resultados com >=5 trades: 64
+    #1: PF=0.86, Trades=125, WR=26.4% | limiar=1.5, volt_pct=0.3, time_stop=18
+    #2: PF=0.85, Trades=125, WR=26.4% | limiar=1.5, volt_pct=0.3, time_stop=14
+    #3: PF=0.85, Trades=125, WR=26.4% | limiar=1.5, volt_pct=0.4, time_stop=18
+    #4: PF=0.85, Trades=125, WR=26.4% | limiar=1.5, volt_pct=0.5, time_stop=18
+    #5: PF=0.85, Trades=125, WR=27.2% | limiar=1.5, volt_pct=0.3, time_stop=10
+  FASE 2 — Momentum Voltadinha WIN
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 368.4s
+  Resultados com >=5 trades: 108
+    #1: PF=1.10, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, volt_pct=0.3, time_stop=18
+         Saída:   mult_atr=1.5, mult_range=0.3, trail=1.0
+    #2: PF=1.10, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, volt_pct=0.3, time_stop=18
+         Saída:   mult_atr=1.5, mult_range=0.3, trail=1.5
+    #3: PF=1.10, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, volt_pct=0.3, time_stop=18
+         Saída:   mult_atr=1.5, mult_range=0.3, trail=2.0
+    #4: PF=1.10, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, volt_pct=0.3, time_stop=18
+         Saída:   mult_atr=1.5, mult_range=0.5, trail=1.0
+    #5: PF=1.10, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, volt_pct=0.3, time_stop=18
+         Saída:   mult_atr=1.5, mult_range=0.5, trail=1.5
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Voltadinha WDO (SM3_2_MOMENTUM_VOLTADINHA_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Momentum Voltadinha WDO
+  Combinações: 64
+  Tempo: 211.0s
+  Resultados com >=5 trades: 64
+    #1: PF=0.93, Trades=106, WR=32.1% | limiar=2.0, volt_pct=0.2, time_stop=18
+    #2: PF=0.90, Trades=108, WR=31.5% | limiar=2.0, volt_pct=0.3, time_stop=18
+    #3: PF=0.88, Trades=106, WR=29.2% | limiar=2.0, volt_pct=0.2, time_stop=14
+    #4: PF=0.87, Trades=110, WR=30.0% | limiar=2.0, volt_pct=0.5, time_stop=18
+    #5: PF=0.83, Trades=108, WR=27.8% | limiar=2.0, volt_pct=0.3, time_stop=14
+  FASE 2 — Momentum Voltadinha WDO
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 369.8s
+  Resultados com >=5 trades: 108
+    #1: PF=0.88, Trades=106, WR=29.2%
+         Entrada: limiar=2.0, volt_pct=0.2, time_stop=18
+         Saída:   mult_atr=2.0, mult_range=0.7, trail=1.0
+    #2: PF=0.88, Trades=106, WR=29.2%
+         Entrada: limiar=2.0, volt_pct=0.2, time_stop=18
+         Saída:   mult_atr=2.0, mult_range=0.7, trail=1.5
+    #3: PF=0.88, Trades=106, WR=29.2%
+         Entrada: limiar=2.0, volt_pct=0.2, time_stop=18
+         Saída:   mult_atr=2.0, mult_range=0.7, trail=2.0
+    #4: PF=0.86, Trades=106, WR=28.3%
+         Entrada: limiar=2.0, volt_pct=0.2, time_stop=14
+         Saída:   mult_atr=2.0, mult_range=0.7, trail=1.0
+    #5: PF=0.86, Trades=106, WR=28.3%
+         Entrada: limiar=2.0, volt_pct=0.2, time_stop=14
+         Saída:   mult_atr=2.0, mult_range=0.7, trail=1.5
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Susto WIN (SM3_3_MOMENTUM_SUSTO_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Momentum Susto WIN
+  Combinações: 16
+  Tempo: 53.4s
+  Resultados com >=5 trades: 16
+    #1: PF=0.83, Trades=125, WR=28.8% | limiar=1.5, time_stop=14
+    #2: PF=0.83, Trades=125, WR=28.0% | limiar=1.5, time_stop=18
+    #3: PF=0.80, Trades=125, WR=28.8% | limiar=1.5, time_stop=10
+    #4: PF=0.78, Trades=125, WR=28.0% | limiar=1.5, time_stop=8
+    #5: PF=0.60, Trades=102, WR=23.5% | limiar=2.0, time_stop=18
+  FASE 2 — Momentum Susto WIN
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 372.8s
+  Resultados com >=5 trades: 108
+    #1: PF=1.12, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, time_stop=18
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.0
+    #2: PF=1.12, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, time_stop=18
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.5
+    #3: PF=1.12, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, time_stop=18
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=2.0
+    #4: PF=1.08, Trades=125, WR=31.2%
+         Entrada: limiar=1.5, time_stop=14
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.0
+    #5: PF=1.08, Trades=125, WR=31.2%
+         Entrada: limiar=1.5, time_stop=14
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.5
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Susto WDO (SM3_4_MOMENTUM_SUSTO_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Momentum Susto WDO
+  Combinações: 16
+  Tempo: 52.3s
+  Resultados com >=5 trades: 16
+    #1: PF=0.83, Trades=126, WR=34.9% | limiar=1.5, time_stop=8
+    #2: PF=0.81, Trades=126, WR=31.7% | limiar=1.5, time_stop=10
+    #3: PF=0.77, Trades=126, WR=27.0% | limiar=1.5, time_stop=18
+    #4: PF=0.73, Trades=126, WR=28.6% | limiar=1.5, time_stop=14
+    #5: PF=0.70, Trades=97, WR=25.8% | limiar=2.0, time_stop=18
+  FASE 2 — Momentum Susto WDO
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 369.3s
+  Resultados com >=5 trades: 108
+    #1: PF=0.81, Trades=126, WR=31.0%
+         Entrada: limiar=1.5, time_stop=8
+         Saída:   mult_atr=1.0, mult_range=0.3, trail=1.0
+    #2: PF=0.80, Trades=126, WR=31.7%
+         Entrada: limiar=1.5, time_stop=8
+         Saída:   mult_atr=1.0, mult_range=0.3, trail=1.5
+    #3: PF=0.80, Trades=126, WR=31.7%
+         Entrada: limiar=1.5, time_stop=8
+         Saída:   mult_atr=1.0, mult_range=0.3, trail=2.0
+    #4: PF=0.77, Trades=126, WR=33.3%
+         Entrada: limiar=1.5, time_stop=8
+         Saída:   mult_atr=1.2, mult_range=0.3, trail=1.0
+    #5: PF=0.77, Trades=126, WR=33.3%
+         Entrada: limiar=1.5, time_stop=8
+         Saída:   mult_atr=1.2, mult_range=0.3, trail=1.5
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Clonados WIN (SM3_5_MOMENTUM_CLONADOS_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Momentum Clonados WIN
+  Combinações: 16
+  Tempo: 52.9s
+  Resultados com >=5 trades: 16
+    #1: PF=0.83, Trades=125, WR=28.8% | limiar=1.5, time_stop=14
+    #2: PF=0.83, Trades=125, WR=28.0% | limiar=1.5, time_stop=18
+    #3: PF=0.80, Trades=125, WR=28.8% | limiar=1.5, time_stop=10
+    #4: PF=0.78, Trades=125, WR=28.0% | limiar=1.5, time_stop=8
+    #5: PF=0.60, Trades=102, WR=23.5% | limiar=2.0, time_stop=18
+  FASE 2 — Momentum Clonados WIN
+  Combinações: 108 (top 3 entrada × 36 saída)
+  Tempo: 372.0s
+  Resultados com >=5 trades: 108
+    #1: PF=1.12, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, time_stop=18
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.0
+    #2: PF=1.12, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, time_stop=18
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.5
+    #3: PF=1.12, Trades=125, WR=27.2%
+         Entrada: limiar=1.5, time_stop=18
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=2.0
+    #4: PF=1.08, Trades=125, WR=31.2%
+         Entrada: limiar=1.5, time_stop=14
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.0
+    #5: PF=1.08, Trades=125, WR=31.2%
+         Entrada: limiar=1.5, time_stop=14
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.5
+
+================================================================================
+  CALIBRAÇÃO SM3 v2 CONCLUÍDA — 40.5 minutos
+================================================================================
+  Momentum Voltadinha WIN:
+    MELHOR: PF=1.10, Trades=125, WR=27.2%
+  Momentum Voltadinha WDO:
+    MELHOR: PF=0.88, Trades=106, WR=29.2%
+  Momentum Susto WIN:
+    MELHOR: PF=1.12, Trades=125, WR=27.2%
+  Momentum Susto WDO:
+    MELHOR: PF=0.81, Trades=126, WR=31.0%
+  Momentum Clonados WIN:
+    MELHOR: PF=1.12, Trades=125, WR=27.2%
+  Resultados salvos em: /home/ubuntu/projeto_trading/framework/calibracao_resultados_sm3_v2
+=== SM3 CONCLUÍDA ===
+=== TUDO PRONTO ===

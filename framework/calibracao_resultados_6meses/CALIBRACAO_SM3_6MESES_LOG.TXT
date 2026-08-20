@@ -1,0 +1,58 @@
+======================================================================
+CALIBRAÇÃO SM3 — MOMENTUM — 6 MESES REPRESENTATIVOS
+======================================================================
+  Grid voltadinha_win: 100 combinações
+  Grid voltadinha_wdo: 100 combinações
+  Grid susto_win: 25 combinações
+  Grid susto_wdo: 25 combinações
+  Grid saída: 16
+  Instâncias: 5 | Workers: 2
+
+
+======================================================================
+CALIBRANDO: SM3_1_MOMENTUM_VOLTADINHA_WIN — Voltadinha_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (100 combinações)...
+  Tempo: 333s | Válidos: 0/100
+
+======================================================================
+CALIBRANDO: SM3_2_MOMENTUM_VOLTADINHA_WDO — Voltadinha_WDO
+======================================================================
+
+[ETAPA 1] ENTRADA (100 combinações)...
+  Tempo: 325s | Válidos: 0/100
+
+======================================================================
+CALIBRANDO: SM3_3_MOMENTUM_SUSTO_WIN — Susto_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (25 combinações)...
+  Tempo: 82s | Válidos: 0/25
+
+======================================================================
+CALIBRANDO: SM3_4_MOMENTUM_SUSTO_WDO — Susto_WDO
+======================================================================
+
+[ETAPA 1] ENTRADA (25 combinações)...
+  Tempo: 81s | Válidos: 0/25
+
+======================================================================
+CALIBRANDO: SM3_5_MOMENTUM_CLONADOS_WIN — Clonados_WIN
+======================================================================
+
+[ETAPA 1] ENTRADA (25 combinações)...
+  Tempo: 82s | Válidos: 0/25
+
+======================================================================
+RESUMO SM3 — Tempo total: 15.0 min
+======================================================================
+Instância                                Status                     PF  Trades     WR
+-------------------------------------------------------------------------------------
+SM3_1_MOMENTUM_VOLTADINHA_WIN            ERRO                  
+SM3_2_MOMENTUM_VOLTADINHA_WDO            ERRO                  
+SM3_3_MOMENTUM_SUSTO_WIN                 ERRO                  
+SM3_4_MOMENTUM_SUSTO_WDO                 ERRO                  
+SM3_5_MOMENTUM_CLONADOS_WIN              ERRO                  
+
+CALIBRAÇÃO SM3 CONCLUÍDA!

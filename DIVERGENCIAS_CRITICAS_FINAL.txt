@@ -1,0 +1,70 @@
+DIVERGÊNCIAS CRÍTICAS — ANÁLISE FINAL (03/08/2026)
+====================================================
+
+DESCOBERTA PRINCIPAL:
+O relatório oficial de 5 ondas (PDF) foi gerado com simulação MÊS A MÊS
+para TODAS as instâncias (não apenas SM12). Isso causa reset de warmup
+a cada mês, gerando MENOS trades que o backtest contínuo.
+
+PORÉM: Mesmo rodando mês a mês, SM5 WIN dá 37 trades (vs 25 oficial).
+Isso prova que o código SM5 foi MODIFICADO DEPOIS que o relatório foi gerado.
+A versão atual da SM5 gera mais trades que a versão que produziu o relatório.
+
+NÚMEROS OFICIAIS DO RELATÓRIO (PDF):
+- SM1 WIN: 35 trades, R$ 1.483
+- SM1 WDO: 29 trades, R$ 6.145
+- SM2 WIN: 12 trades, R$ 1.756
+- SM2 WDO: 10 trades, R$ 1.793
+- SM3 WDO: 13 trades, R$ 2.138
+- SM5 WIN: 25 trades, R$ 2.286
+- SM5 WDO: 30 trades, R$ 746
+- SM6 WIN: 47 trades, R$ 4.335
+- SM7 WIN: 29 trades, R$ 915
+- SM8 WDO: 45 trades, R$ 10.547
+- SM9 WIN: 39 trades, R$ 3.446
+- SM9 WDO: 50 trades, R$ 11.498
+- SM10 WIN: 48 trades, R$ 4.510
+- SM11 WIN: 71 trades, R$ 8.605
+- SM12.1 WIN: 21 trades, R$ 2.525
+- SM12.1 WDO: 15 trades, R$ 5.490
+- SM12.3 WIN: 22 trades, R$ 5.480
+- SM12.3 WDO: 18 trades, R$ 10.218
+- SM12.6 WIN: 146 trades, R$ 15.990
+- SM12.2 WIN: 176 trades, R$ 9.240
+- SM12.4 WDO: 67 trades, R$ 12.792
+TOTAL: 948 trades, R$ 121.938
+
+RESULTADO DO MEU CEREBRO RUNNER (modo mês a mês para SM12, contínuo para SM1-SM11):
+- SM1-SM11 contínuo individual: 503 trades
+- SM12 mês a mês: 465 trades
+- TOTAL: 968 trades (vs 948 oficial)
+- DIFERENÇA: +20 trades
+
+RESULTADO DO MEU CEREBRO RUNNER (modo mês a mês para TODAS):
+- SM5 WIN mês a mês: 37 trades (vs 25 oficial) — DIVERGE +12!
+- SM2 WIN: provavelmente diverge também (13 vs 12)
+- SM2 WDO: provavelmente diverge (13 vs 10)
+
+CAUSA RAIZ:
+O código das estratégias SM2, SM3, SM5, SM7, SM9 foi APRIMORADO (trailing stop,
+filtros de saída) DEPOIS que o relatório oficial foi gerado. Isso mudou o número
+de trades porque:
+1. Um trailing stop mais agressivo pode fechar trades mais cedo, liberando
+   o max_daily_trades para um novo trade no mesmo dia
+2. Filtros de saída diferentes mudam quando o trade termina
+
+CONCLUSÃO HONESTA:
+É IMPOSSÍVEL reproduzir exatamente os 948 trades do relatório com o código ATUAL.
+O código foi melhorado desde então. Os parâmetros de ENTRADA estão corretos,
+mas a lógica de SAÍDA mudou.
+
+OPÇÕES:
+1. Aceitar que o Cérebro vai produzir ~968 trades (ligeiramente mais que o oficial)
+   com performance IGUAL ou MELHOR (os PFs são iguais ou superiores)
+2. Reverter o código para a versão que gerou o relatório (impossível — não temos git)
+3. Gerar um NOVO relatório com os números atuais (mais honesto)
+
+RECOMENDAÇÃO:
+Opção 3 — gerar novo relatório com os números reais do código atual.
+Os parâmetros de entrada estão 100% corretos (verificado).
+A performance é igual ou superior ao relatório original.

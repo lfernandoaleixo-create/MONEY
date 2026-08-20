@@ -1,0 +1,52 @@
+nohup: ignoring input
+
+============================================================
+CALIBRAÇÃO SM8 — WIN
+============================================================
+Total combinações: 972
+Rodando com 4 workers...
+
+Resultados: 972 testados, 0 aprovados (PF>=1.30, trades>=30)
+
+============================================================
+CALIBRAÇÃO SM8 — WDO
+============================================================
+Total combinações: 972
+Rodando com 4 workers...
+
+Resultados: 972 testados, 3 aprovados (PF>=1.30, trades>=30)
+
+MELHOR: PF=1.36, Trades=45, WR=0.4%, Net=0
+Params: {'stop_buffer_atr': 0.2, 'target_mode': 'rr', 'max_rr': 3.0, 'trail_be_trigger': 1.0, 'expiracao_barras': 2, 'gate_absorcao': False, 'tr_min_bars': 6, 'tr_max_amplitude_atr': 2.5, 'max_bars_to_fail': 2, 'min_breakout_pct': 0.2, 'min_body_pct': 0.4, 'target_rr': 2.0, 'time_stop_bars': 8}
+
+============================================================
+CALIBRAÇÃO SM9 — WIN
+============================================================
+Total combinações: 648
+Rodando com 4 workers...
+
+Resultados: 648 testados, 6 aprovados (PF>=1.30, trades>=30)
+
+MELHOR: PF=1.64, Trades=39, WR=0.7%, Net=0
+Params: {'compression_max_bars': 20, 'entry_mode': 'bilateral_oco', 'entry_buffer_ticks': 1, 'expiracao_barras': 5, 'stop_buffer_atr': 0.1, 'target_mode': 'measured_move', 'target_rr': 2.0, 'trail_be_trigger': 1.0, 'gate_macro': False, 'compression_min_bars': 5, 'compression_max_range_atr': 1.2, 'compression_min_overlap': 0.6, 'target_mm_mult': 1.0, 'time_stop_bars': 7, 'stop_mode': 'estrutural'}
+
+============================================================
+CALIBRAÇÃO SM9 — WDO
+============================================================
+Total combinações: 648
+Rodando com 4 workers...
+
+Resultados: 648 testados, 60 aprovados (PF>=1.30, trades>=30)
+
+MELHOR: PF=1.94, Trades=51, WR=0.5%, Net=0
+Params: {'compression_max_bars': 20, 'entry_mode': 'bilateral_oco', 'entry_buffer_ticks': 1, 'expiracao_barras': 5, 'stop_buffer_atr': 0.1, 'target_mode': 'measured_move', 'target_rr': 2.0, 'trail_be_trigger': 1.0, 'gate_macro': False, 'compression_min_bars': 5, 'compression_max_range_atr': 1.2, 'compression_min_overlap': 0.4, 'target_mm_mult': 2.0, 'time_stop_bars': 4, 'stop_mode': 'estrutural'}
+
+============================================================
+RESUMO FINAL:
+  SM8 WIN: 0 aprovados de 972
+  SM8 WDO: 3 aprovados de 972
+  SM9 WIN: 6 aprovados de 648
+  SM9 WDO: 60 aprovados de 648
+============================================================
+
+Resultados salvos em calibracao_onda3_resultado.json

@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-08-04T22:54:55.636931",
+  "cenarios": {
+    "baseline": {
+      "pnl": 90427.44,
+      "trades": 763
+    },
+    "kelly_puro": {
+      "pnl": 10603.02
+    },
+    "half_kelly": {
+      "pnl": 10603.02
+    },
+    "fernando_risco_diario": {
+      "pnl": 74435.72,
+      "capital_final": 74274.12,
+      "poupanca": 50161.6,
+      "dias_cortados": 20
+    },
+    "hibrido": {
+      "pnl": 81185.44,
+      "capital_final": 83927.96,
+      "poupanca": 47257.47,
+      "dias_cortados": 12
+    }
+  },
+  "kelly_fractions": {
+    "SM10_1_MTR_WIN": 0.0459,
+    "SM11_1_WEDGE_WIN": 0.1335,
+    "SM12_1_TFO_WDO": 0.073,
+    "SM12_1_TFO_WIN": 0.3131,
+    "SM12_2_MC_WIN": 0.0402,
+    "SM12_3_SC_WDO": 0.2088,
+    "SM12_3_SC_WIN": 0.3073,
+    "SM12_4_DL_WDO": 0.0653,
+    "SM12_6_RO_WIN": 0.0532,
+    "SM1_1_CLASSICA_TREND_WIN": 0.1081,
+    "SM1_2_CLASSICA_TREND_WDO": 0.1402,
+    "SM2_1_TDB_TREND_WIN": 0.0,
+    "SM2_2_TDB_TREND_WDO": 0.0681,
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": 0.2487,
+    "SM5_1_SEGUNDA_BARRA_WIN": 0.1619,
+    "SM5_2_SEGUNDA_BARRA_WDO": 0.142,
+    "SM6_1_PULLBACK_TREND_WIN": 0.1136,
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": 0.1456,
+    "SM8_1_RANGE_FADER_WDO": 0.1993,
+    "SM9_1_BREAKOUT_MODE_WIN": 0.3843,
+    "SM9_2_BREAKOUT_MODE_WDO": 0.1604
+  },
+  "edge_lotes": {
+    "SM10_1_MTR_WIN": 5,
+    "SM11_1_WEDGE_WIN": 8,
+    "SM12_1_TFO_WDO": 7,
+    "SM12_1_TFO_WIN": 14,
+    "SM12_2_MC_WIN": 5,
+    "SM12_3_SC_WDO": 15,
+    "SM12_3_SC_WIN": 13,
+    "SM12_4_DL_WDO": 8,
+    "SM12_6_RO_WIN": 6,
+    "SM1_1_CLASSICA_TREND_WIN": 6,
+    "SM1_2_CLASSICA_TREND_WDO": 11,
+    "SM2_1_TDB_TREND_WIN": 9,
+    "SM2_2_TDB_TREND_WDO": 9,
+    "SM3_2_MOMENTUM_VOLTADINHA_WDO": 15,
+    "SM5_1_SEGUNDA_BARRA_WIN": 12,
+    "SM5_2_SEGUNDA_BARRA_WDO": 12,
+    "SM6_1_PULLBACK_TREND_WIN": 7,
+    "SM7_1_MOMENTUM_BREAKOUT_WIN": 6,
+    "SM8_1_RANGE_FADER_WDO": 13,
+    "SM9_1_BREAKOUT_MODE_WIN": 8,
+    "SM9_2_BREAKOUT_MODE_WDO": 8
+  }
+}

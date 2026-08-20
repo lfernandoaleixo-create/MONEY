@@ -1,0 +1,40 @@
+{
+  "WIN": {
+    "trades": 38,
+    "win_rate": 50.0,
+    "profit_factor": 1.4705209405971191,
+    "pnl_pontos": 5275.010265034303,
+    "pnl_reais": 10550.020530068607,
+    "retorno_pct": 52.75010265034303,
+    "max_dd_pontos": 3234.333333333314,
+    "max_dd_reais": 6468.666666666628,
+    "max_dd_pct": 32.34333333333314,
+    "params": {
+      "tamanho_min_mult": 0.8,
+      "body_ratio_min": 0.4,
+      "stop_meia_barra_pct": 0.4,
+      "min_payoff_ratio": 1.2,
+      "max_amplitude_megabarra": 1000,
+      "min_amplitude_absoluta": 100
+    }
+  },
+  "WDO": {
+    "trades": 16,
+    "win_rate": 50.0,
+    "profit_factor": 1.2679053225410797,
+    "pnl_pontos": 2912.666666666624,
+    "pnl_reais": 291266.66666666244,
+    "retorno_pct": 1456.333333333312,
+    "max_dd_pontos": 6896.0,
+    "max_dd_reais": 689600.0,
+    "max_dd_pct": 3447.9999999999995,
+    "params": {
+      "tamanho_min_mult": 1.0,
+      "body_ratio_min": 0.5,
+      "stop_meia_barra_pct": 0.6,
+      "min_payoff_ratio": 1.5,
+      "max_amplitude_megabarra": 50,
+      "min_amplitude_absoluta": 4
+    }
+  }
+}

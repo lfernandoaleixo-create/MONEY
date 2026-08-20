@@ -1,0 +1,32 @@
+======================================================================
+  CALIBRAÇÃO BATCH — SM2 Trade da Bunda (4 instâncias)
+  Período IS: Jul/2023 a Dez/2024
+  Início: 2026-07-20 03:07:20
+======================================================================
+  Preparando IS WIN...
+    → 40500 barras salvas em /tmp/IS_WIN_concat.parquet
+  Preparando IS WDO...
+    → 40500 barras salvas em /tmp/IS_WDO_concat.parquet
+======================================================================
+  CALIBRANDO: SM2_1_TDB_TREND_WIN
+  Asset: WIN | Regime: trend
+======================================================================
+  [1/5] Rodando baseline (parâmetros default)...
+======================================================================
+  CALIBRAÇÃO BATCH — SM2 Trade da Bunda (4 instâncias)
+  Período IS: Jul/2023 a Dez/2024
+  Início: 2026-07-20 03:07:40
+======================================================================
+  Preparando IS WIN...
+    → 40500 barras salvas em /tmp/IS_WIN_concat.parquet
+  Preparando IS WDO...
+    → 40500 barras salvas em /tmp/IS_WDO_concat.parquet
+======================================================================
+  CALIBRANDO: SM2_1_TDB_TREND_WIN
+  Asset: WIN | Regime: trend
+======================================================================
+  [1/5] Rodando baseline (parâmetros default)...
+  Preparando IS WIN...
+    → 40500 barras salvas em /tmp/IS_WIN_concat.parquet
+  Preparando IS WDO...
+    → 40500 barras salvas em /tmp/IS_WDO_concat.parquet

@@ -1,0 +1,66 @@
+INVESTIGAÇÃO DE DIVERGÊNCIAS — DualAssetRunner vs Relatório Oficial
+================================================================
+
+PROBLEMA CENTRAL:
+O DualAssetRunner produz 791 trades vs 948 oficiais (-157 trades).
+Lucro (1 mini): R$ 9.539 vs R$ 12.212 oficial.
+
+DIVERGÊNCIAS POR INSTÂNCIA (trades: oficial vs runner):
+- SM12.2 MC_WIN: 176 vs 126 (-50)
+- SM12.6 RO_WIN: 146 vs 121 (-25)
+- SM12.1 TFO WIN: 21 vs 4 (-17)
+- SM11 WIN: 71 vs 56 (-15)
+- SM12.1 TFO WDO: 15 vs 4 (-11)
+- SM10 WIN: 48 vs 37 (-11)
+- SM6 WIN: 47 vs 36 (-11)
+- SM5 WIN: 25 vs 35 (+10)
+- SM7 WIN: 29 vs 21 (-8)
+- SM12.3 SC WIN: 22 vs 15 (-7)
+- SM9 WIN: 39 vs 35 (-4)
+- SM5 WDO: 30 vs 27 (-3)
+- SM2 WDO: 10 vs 13 (+3)
+
+CAUSA RAIZ IDENTIFICADA PARA SM12.1 TFO:
+O JSON de calibração (calibracao_sm12_bloco_a_resultado.json) diz:
+- SM12_1_TFO_WIN: 21 trades, PF=1.799 com parâmetros:
+  spike_body_pct=0.5, spike_max_bar_index=5, spike_min_bars=2,
+  spike_min_range_atr=0.5, stop_atr_mult=0.8, target_rr=2.5,
+  time_start=09:05:00, time_end=10:30:00, time_stop_bars=20,
+  use_spike_midpoint_stop=True, trail_trigger_mult=1.0, expiracao_barras=2
+
+A factory do Cérebro TEM esses mesmos parâmetros! Então o problema NÃO é a factory.
+O problema é que o BacktestRunner atual produz apenas 4 trades com esses parâmetros,
+mas na época da calibração produzia 21. ALGO MUDOU NO CÓDIGO DA CLASSE SM12_TFO.
+
+HIPÓTESE: O código da classe SM12_TFO foi modificado DEPOIS da calibração
+(possivelmente durante a implementação do Bloco B ou correções posteriores).
+
+PARA SM12.6 RO_WIN:
+JSON diz 136 trades, runner dá 121. Parâmetros:
+  channel_min_bars=10, channel_ema_side_pct=0.55, max_bars_for_signal=5,
+  stop_atr_mult=1.2, target_rr=2.5, time_stop_bars=20,
+  tl_break_ema_cross=True, max_bars_for_tl_break=20,
+  signal_min_body_pct=0.3, use_origin_target=True,
+  trail_trigger_mult=1.0, expiracao_barras=3,
+  time_start=09:30:00, time_end=16:30:00
+
+NOTA: O relatório oficial diz 146 trades para SM12.6 (não 136 do JSON).
+Isso significa que a simulação oficial usou parâmetros DIFERENTES do JSON best.
+Provavelmente usou max_daily_trades=3 em vez de 2, ou time_start mais cedo.
+
+PARA SM12.2 MC_WIN:
+Relatório oficial: 176 trades. Runner: 126 trades.
+JSON Bloco B: best tem 193 trades com PF=1.32.
+Mas a simulação oficial usou parâmetros que deram 176 trades.
+
+CONCLUSÃO PARCIAL:
+1. O relatório oficial foi gerado com scripts de SIMULAÇÃO específicos que usavam
+   parâmetros ligeiramente diferentes dos "best" dos JSONs de calibração.
+2. Além disso, o código das classes SM12 pode ter sido modificado DEPOIS da simulação.
+3. Para SM10, SM11, SM6, SM7 — o problema é similar: a simulação usou uma versão
+   anterior do código ou parâmetros diferentes.
+
+AÇÃO NECESSÁRIA:
+1. Encontrar os scripts de simulação originais que geraram o relatório oficial.
+2. Extrair os parâmetros EXATOS usados nessas simulações.
+3. Verificar se o código das classes foi modificado e reverter se necessário.

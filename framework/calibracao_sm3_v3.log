@@ -1,0 +1,180 @@
+nohup: ignoring input
+================================================================================
+  CALIBRAÇÃO SM3 v3 — ENTRADA INTELIGENTE + STOP ADAPTATIVO CORRIGIDO
+  Início: 2026-07-31 01:34:12
+  Objetivo: PF >= 1.30, WR >= 30%, Trades >= 15
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Voltadinha WIN (SM3_1_MOMENTUM_VOLTADINHA_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Calibração de ENTRADA — Momentum Voltadinha WIN
+  Combinações totais: 720
+  Tempo: 1204.2s (20.1 min)
+  Válidos (>=10 trades): 528
+  PF >= 1.30: 51 | PF >= 1.00: 84
+
+  TOP 10 ENTRADA:
+    #1: PF=2.17, Trades=11, WR=45.5%, PnL=155.5
+         limiar=3.5, volt_pct=0.2, stop=200, ts=25, daily=1
+    #2: PF=2.17, Trades=11, WR=45.5%, PnL=155.5
+         limiar=3.5, volt_pct=0.2, stop=200, ts=25, daily=2
+    #3: PF=2.17, Trades=11, WR=45.5%, PnL=155.5
+         limiar=3.5, volt_pct=0.2, stop=200, ts=25, daily=3
+    #4: PF=2.14, Trades=11, WR=45.5%, PnL=166.5
+         limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+    #5: PF=2.14, Trades=11, WR=45.5%, PnL=166.5
+         limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=2
+    #6: PF=2.14, Trades=11, WR=45.5%, PnL=166.5
+         limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=3
+    #7: PF=2.07, Trades=11, WR=45.5%, PnL=143.5
+         limiar=3.5, volt_pct=0.2, stop=150, ts=8, daily=1
+    #8: PF=2.07, Trades=11, WR=45.5%, PnL=143.5
+         limiar=3.5, volt_pct=0.2, stop=150, ts=8, daily=2
+    #9: PF=2.07, Trades=11, WR=45.5%, PnL=143.5
+         limiar=3.5, volt_pct=0.2, stop=150, ts=8, daily=3
+    #10: PF=2.00, Trades=11, WR=45.5%, PnL=133.5
+         limiar=3.5, volt_pct=0.2, stop=200, ts=12, daily=1
+
+  FASE 2 — Calibração de SAÍDA (Stop Adaptativo) — Momentum Voltadinha WIN
+  Combinações: 240 (top 5 entrada × 48 saída)
+  Tempo: 401.6s (6.7 min)
+  Válidos: 240 | PF >= 1.30: 193
+
+  TOP 10 SAÍDA (STOP ADAPTATIVO):
+    #1: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=0.8
+    #2: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.0
+    #3: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.5
+    #4: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=2.0
+    #5: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.5, trail=0.8
+    #6: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.5, trail=1.0
+    #7: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.5, trail=1.5
+    #8: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.5, trail=2.0
+    #9: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.7, trail=0.8
+    #10: PF=1.79, Trades=11, WR=36.4%, PnL=92.5
+         Entrada: limiar=3.5, volt_pct=0.2, stop=200, ts=8, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.7, trail=1.0
+
+  >>> GATE: LUCRATIVA_NAO_APROVADA | Melhor PF=1.79
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Voltadinha WDO (SM3_2_MOMENTUM_VOLTADINHA_WDO)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Calibração de ENTRADA — Momentum Voltadinha WDO
+  Combinações totais: 720
+  Tempo: 1475.0s (24.6 min)
+  Válidos (>=10 trades): 720
+  PF >= 1.30: 60 | PF >= 1.00: 126
+
+  TOP 10 ENTRADA:
+    #1: PF=1.78, Trades=12, WR=50.0%, PnL=391.2
+         limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+    #2: PF=1.78, Trades=12, WR=50.0%, PnL=391.2
+         limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=2
+    #3: PF=1.78, Trades=12, WR=50.0%, PnL=391.2
+         limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=3
+    #4: PF=1.78, Trades=12, WR=50.0%, PnL=391.2
+         limiar=4.0, volt_pct=0.2, stop=10.0, ts=12, daily=1
+    #5: PF=1.78, Trades=12, WR=50.0%, PnL=391.2
+         limiar=4.0, volt_pct=0.2, stop=10.0, ts=12, daily=2
+    #6: PF=1.78, Trades=12, WR=50.0%, PnL=391.2
+         limiar=4.0, volt_pct=0.2, stop=10.0, ts=12, daily=3
+    #7: PF=1.71, Trades=12, WR=50.0%, PnL=371.2
+         limiar=4.0, volt_pct=0.1, stop=10.0, ts=18, daily=1
+    #8: PF=1.71, Trades=12, WR=50.0%, PnL=371.2
+         limiar=4.0, volt_pct=0.1, stop=10.0, ts=18, daily=2
+    #9: PF=1.71, Trades=12, WR=50.0%, PnL=371.2
+         limiar=4.0, volt_pct=0.1, stop=10.0, ts=18, daily=3
+    #10: PF=1.71, Trades=12, WR=50.0%, PnL=371.2
+         limiar=4.0, volt_pct=0.2, stop=10.0, ts=18, daily=1
+
+  FASE 2 — Calibração de SAÍDA (Stop Adaptativo) — Momentum Voltadinha WDO
+  Combinações: 240 (top 5 entrada × 48 saída)
+  Tempo: 567.4s (9.5 min)
+  Válidos: 240 | PF >= 1.30: 240
+
+  TOP 10 SAÍDA (STOP ADAPTATIVO):
+    #1: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=0.8
+    #2: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.0
+    #3: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=1.5
+    #4: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.0, mult_range=0.7, trail=2.0
+    #5: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.7, trail=0.8
+    #6: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.7, trail=1.0
+    #7: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.7, trail=1.5
+    #8: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=1.5, mult_range=0.7, trail=2.0
+    #9: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=2.0, mult_range=0.7, trail=0.8
+    #10: PF=2.78, Trades=12, WR=50.0%, PnL=551.2
+         Entrada: limiar=4.0, volt_pct=0.1, stop=10.0, ts=12, daily=1
+         Saída:   mult_atr=2.0, mult_range=0.7, trail=1.0
+
+  >>> GATE: LUCRATIVA_NAO_APROVADA | Melhor PF=2.78
+
+────────────────────────────────────────────────────────────────────────────────
+  Momentum Susto WIN (SM3_3_MOMENTUM_SUSTO_WIN)
+────────────────────────────────────────────────────────────────────────────────
+  FASE 1 — Calibração de ENTRADA — Momentum Susto WIN
+  Combinações totais: 240
+  Tempo: 565.4s (9.4 min)
+  Válidos (>=10 trades): 144
+  PF >= 1.30: 0 | PF >= 1.00: 0
+
+  TOP 10 ENTRADA:
+    #1: PF=0.85, Trades=102, WR=41.2%, PnL=-353.0
+         limiar=2.0, stop=300, ts=12, daily=1
+    #2: PF=0.85, Trades=102, WR=41.2%, PnL=-353.0
+         limiar=2.0, stop=300, ts=12, daily=2
+    #3: PF=0.85, Trades=102, WR=41.2%, PnL=-353.0
+         limiar=2.0, stop=300, ts=12, daily=3
+    #4: PF=0.82, Trades=102, WR=35.3%, PnL=-548.0
+         limiar=2.0, stop=300, ts=25, daily=1
+    #5: PF=0.82, Trades=102, WR=35.3%, PnL=-548.0
+         limiar=2.0, stop=300, ts=25, daily=2
+    #6: PF=0.82, Trades=102, WR=35.3%, PnL=-548.0
+         limiar=2.0, stop=300, ts=25, daily=3
+    #7: PF=0.81, Trades=102, WR=39.2%, PnL=-399.0
+         limiar=2.0, stop=300, ts=8, daily=1
+    #8: PF=0.81, Trades=102, WR=39.2%, PnL=-399.0
+         limiar=2.0, stop=300, ts=8, daily=2
+    #9: PF=0.81, Trades=102, WR=39.2%, PnL=-399.0
+         limiar=2.0, stop=300, ts=8, daily=3
+    #10: PF=0.80, Trades=102, WR=38.2%, PnL=-581.0
+         limiar=2.0, stop=300, ts=18, daily=1
+
+  FASE 2 — Calibração de SAÍDA (Stop Adaptativo) — Momentum Susto WIN
+  Combinações: 240 (top 5 entrada × 48 saída)

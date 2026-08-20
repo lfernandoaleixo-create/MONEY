@@ -1,0 +1,338 @@
+{
+  "WIN": {
+    "balanco": {
+      "asset": "WIN",
+      "total_barras": 13824,
+      "range_medio": 142.5198929398148,
+      "range_mediano": 120.0,
+      "range_p75": 175.0,
+      "range_p90": 245.0,
+      "range_p95": 304.2499999999927,
+      "pavio_contra_medio": 37.1851490162037,
+      "pavio_contra_mediano": 30.0,
+      "lower_wick_medio": 37.824435763888886,
+      "lower_wick_mediano": 30.0,
+      "lower_wick_p75": 50.0,
+      "lower_wick_p90": 80.0,
+      "upper_wick_medio": 36.54586226851852,
+      "upper_wick_mediano": 25.0,
+      "upper_wick_p75": 50.0,
+      "upper_wick_p90": 75.0,
+      "body_medio": 68.1495949074074,
+      "body_mediano": 50.0
+    },
+    "excursao": {
+      "asset": "WIN",
+      "total_entradas_simuladas": 2429,
+      "mfe_medio": 383.19884726224785,
+      "mfe_mediano": 265.0,
+      "mfe_p25": 115.0,
+      "mfe_p75": 485.0,
+      "mae_medio": 365.00617538081514,
+      "mae_mediano": 250.0,
+      "mae_p25": 115.0,
+      "mae_p75": 470.0,
+      "mae_p90": 745.0,
+      "bars_to_mfe_medio": 9.807739810621655,
+      "bars_to_mfe_mediano": 9.0,
+      "retrace_antes_mfe_medio": 148.91313297653355,
+      "retrace_antes_mfe_mediano": 100.0,
+      "retrace_antes_mfe_p75": 195.0,
+      "retrace_antes_mfe_p90": 330.0,
+      "ratio_mfe_mae": 1.0498420933904806
+    },
+    "ondas": {
+      "asset": "WIN",
+      "total_swings": 6834,
+      "swing_medio": 220.50409716125256,
+      "swing_mediano": 165.0,
+      "swing_p25": 105.0,
+      "swing_p75": 260.0,
+      "bars_por_swing_medio": 2.022534386889084,
+      "bars_por_swing_mediano": 2.0,
+      "pullback_medio": 128.7956125108601,
+      "pullback_mediano": 125.0,
+      "impulso_medio": 409.84304932735427,
+      "impulso_mediano": 330.0,
+      "ratio_impulso_pullback": 3.1821196494002937
+    },
+    "stop_ideal": {
+      "asset": "WIN",
+      "resultados_por_stop": [
+        {
+          "stop": 50,
+          "alvo_2_1": 100,
+          "wins": 712,
+          "losses": 1717,
+          "timeout": 0,
+          "total": 2429,
+          "win_rate": 0.293124742692466,
+          "expectativa_pts": -6.031288596130093
+        },
+        {
+          "stop": 80,
+          "alvo_2_1": 160,
+          "wins": 793,
+          "losses": 1628,
+          "timeout": 8,
+          "total": 2429,
+          "win_rate": 0.3264717990942775,
+          "expectativa_pts": -1.646768217373399
+        },
+        {
+          "stop": 100,
+          "alvo_2_1": 200,
+          "wins": 787,
+          "losses": 1604,
+          "timeout": 38,
+          "total": 2429,
+          "win_rate": 0.32400164676821736,
+          "expectativa_pts": -2.7995059695347777
+        },
+        {
+          "stop": 120,
+          "alvo_2_1": 240,
+          "wins": 789,
+          "losses": 1560,
+          "timeout": 80,
+          "total": 2429,
+          "win_rate": 0.32482503087690406,
+          "expectativa_pts": -3.062988884314535
+        },
+        {
+          "stop": 150,
+          "alvo_2_1": 300,
+          "wins": 753,
+          "losses": 1482,
+          "timeout": 194,
+          "total": 2429,
+          "win_rate": 0.3100041169205434,
+          "expectativa_pts": -10.498147385755459
+        },
+        {
+          "stop": 180,
+          "alvo_2_1": 360,
+          "wins": 675,
+          "losses": 1396,
+          "timeout": 358,
+          "total": 2429,
+          "win_rate": 0.27789213668176205,
+          "expectativa_pts": -29.938246191848478
+        },
+        {
+          "stop": 200,
+          "alvo_2_1": 400,
+          "wins": 630,
+          "losses": 1333,
+          "timeout": 466,
+          "total": 2429,
+          "win_rate": 0.25936599423631124,
+          "expectativa_pts": -44.380403458213266
+        },
+        {
+          "stop": 250,
+          "alvo_2_1": 500,
+          "wins": 497,
+          "losses": 1175,
+          "timeout": 757,
+          "total": 2429,
+          "win_rate": 0.20461095100864554,
+          "expectativa_pts": -96.54178674351584
+        },
+        {
+          "stop": 300,
+          "alvo_2_1": 600,
+          "wins": 358,
+          "losses": 1013,
+          "timeout": 1058,
+          "total": 2429,
+          "win_rate": 0.14738575545491972,
+          "expectativa_pts": -167.35282009057227
+        },
+        {
+          "stop": 400,
+          "alvo_2_1": 800,
+          "wins": 198,
+          "losses": 778,
+          "timeout": 1453,
+          "total": 2429,
+          "win_rate": 0.08151502675998354,
+          "expectativa_pts": -302.18196788801976
+        },
+        {
+          "stop": 500,
+          "alvo_2_1": 1000,
+          "wins": 103,
+          "losses": 565,
+          "timeout": 1761,
+          "total": 2429,
+          "win_rate": 0.04240428159736517,
+          "expectativa_pts": -436.3935776039522
+        }
+      ]
+    }
+  },
+  "WDO": {
+    "balanco": {
+      "asset": "WDO",
+      "total_barras": 13824,
+      "range_medio": 5.982711226851852,
+      "range_mediano": 5.0,
+      "range_p75": 7.5,
+      "range_p90": 10.5,
+      "range_p95": 13.5,
+      "pavio_contra_medio": 1.5788845486111112,
+      "pavio_contra_mediano": 1.25,
+      "lower_wick_medio": 1.577220775462963,
+      "lower_wick_mediano": 1.0,
+      "lower_wick_p75": 2.0,
+      "lower_wick_p90": 3.5,
+      "upper_wick_medio": 1.5805483217592593,
+      "upper_wick_mediano": 1.0,
+      "upper_wick_p75": 2.0,
+      "upper_wick_p90": 3.5,
+      "body_medio": 2.8249421296296298,
+      "body_mediano": 2.0
+    },
+    "excursao": {
+      "asset": "WDO",
+      "total_entradas_simuladas": 2234,
+      "mfe_medio": 16.022829006266786,
+      "mfe_mediano": 10.5,
+      "mfe_p25": 4.5,
+      "mfe_p75": 19.5,
+      "mae_medio": 15.739704565801253,
+      "mae_mediano": 10.5,
+      "mae_p25": 4.5,
+      "mae_p75": 20.0,
+      "mae_p90": 32.0,
+      "bars_to_mfe_medio": 9.082811101163832,
+      "bars_to_mfe_mediano": 8.0,
+      "retrace_antes_mfe_medio": 5.932632050134289,
+      "retrace_antes_mfe_mediano": 4.0,
+      "retrace_antes_mfe_p75": 8.0,
+      "retrace_antes_mfe_p90": 13.5,
+      "ratio_mfe_mae": 1.017987913259865
+    },
+    "ondas": {
+      "asset": "WDO",
+      "total_swings": 6427,
+      "swing_medio": 9.468336704527774,
+      "swing_mediano": 7.0,
+      "swing_p25": 4.5,
+      "swing_p75": 11.5,
+      "bars_por_swing_medio": 2.1507701882682433,
+      "bars_por_swing_mediano": 2.0,
+      "pullback_medio": 5.1374909703828555,
+      "pullback_mediano": 5.0,
+      "impulso_medio": 17.377748460861916,
+      "impulso_mediano": 14.0,
+      "ratio_impulso_pullback": 3.38253605914696
+    },
+    "stop_ideal": {
+      "asset": "WDO",
+      "resultados_por_stop": [
+        {
+          "stop": 2.0,
+          "alvo_2_1": 4.0,
+          "wins": 611,
+          "losses": 1620,
+          "timeout": 3,
+          "total": 2234,
+          "win_rate": 0.27350044762757386,
+          "expectativa_pts": -0.35899731423455683
+        },
+        {
+          "stop": 3.0,
+          "alvo_2_1": 6.0,
+          "wins": 671,
+          "losses": 1545,
+          "timeout": 18,
+          "total": 2234,
+          "win_rate": 0.30035810205908686,
+          "expectativa_pts": -0.296777081468218
+        },
+        {
+          "stop": 4.0,
+          "alvo_2_1": 8.0,
+          "wins": 697,
+          "losses": 1485,
+          "timeout": 52,
+          "total": 2234,
+          "win_rate": 0.3119964189794091,
+          "expectativa_pts": -0.2560429722470907
+        },
+        {
+          "stop": 5.0,
+          "alvo_2_1": 10.0,
+          "wins": 674,
+          "losses": 1434,
+          "timeout": 126,
+          "total": 2234,
+          "win_rate": 0.3017009847806625,
+          "expectativa_pts": -0.4744852282900629
+        },
+        {
+          "stop": 6.0,
+          "alvo_2_1": 12.0,
+          "wins": 643,
+          "losses": 1369,
+          "timeout": 222,
+          "total": 2234,
+          "win_rate": 0.28782452999104746,
+          "expectativa_pts": -0.8191584601611459
+        },
+        {
+          "stop": 7.0,
+          "alvo_2_1": 14.0,
+          "wins": 592,
+          "losses": 1320,
+          "timeout": 322,
+          "total": 2234,
+          "win_rate": 0.26499552372426144,
+          "expectativa_pts": -1.4350940017905098
+        },
+        {
+          "stop": 8.0,
+          "alvo_2_1": 16.0,
+          "wins": 548,
+          "losses": 1255,
+          "timeout": 431,
+          "total": 2234,
+          "win_rate": 0.24529991047448524,
+          "expectativa_pts": -2.112802148612354
+        },
+        {
+          "stop": 10.0,
+          "alvo_2_1": 20.0,
+          "wins": 431,
+          "losses": 1146,
+          "timeout": 657,
+          "total": 2234,
+          "win_rate": 0.19292748433303492,
+          "expectativa_pts": -4.212175470008953
+        },
+        {
+          "stop": 12.0,
+          "alvo_2_1": 24.0,
+          "wins": 335,
+          "losses": 1005,
+          "timeout": 894,
+          "total": 2234,
+          "win_rate": 0.14995523724261414,
+          "expectativa_pts": -6.601611459265891
+        },
+        {
+          "stop": 15.0,
+          "alvo_2_1": 30.0,
+          "wins": 227,
+          "losses": 795,
+          "timeout": 1212,
+          "total": 2234,
+          "win_rate": 0.10161145926589078,
+          "expectativa_pts": -10.427484333034915
+        }
+      ]
+    }
+  }
+}

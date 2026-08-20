@@ -1,0 +1,79 @@
+DESIGN: DualAssetRunner com Reset Mensal (Modo Idêntico ao Papel)
+===================================================================
+
+OBJETIVO: Reproduzir EXATAMENTE os 948 trades do relatório oficial.
+
+PROBLEMA:
+- SM1-SM11 (14 instâncias): Foram simuladas em modo CONTÍNUO → já batem exatamente
+- SM12 (7 instâncias): Foram simuladas MÊS A MÊS com reset → precisam de reset mensal
+
+INSTÂNCIAS QUE PRECISAM DE RESET MENSAL (SM12):
+- SM12.1 TFO WIN: 21 trades oficiais (contínuo dá 21 — não precisa reset!)
+- SM12.1 TFO WDO: 15 trades oficiais (contínuo dá 15 — não precisa reset!)
+- SM12.3 SC WIN: 22 oficiais (contínuo dá 24 — PRECISA reset, -2)
+- SM12.3 SC WDO: 18 oficiais (contínuo dá 21 — PRECISA reset, -3)
+- SM12.6 RO WIN: 146 oficiais (contínuo dá 158 — PRECISA reset, -12)
+- SM12.2 MC WIN: 176 oficiais (contínuo dá 193 — PRECISA reset, -17)
+- SM12.4 DL WDO: 67 oficiais (contínuo dá 74 — PRECISA reset, -7)
+
+SOLUÇÃO TÉCNICA:
+Em vez de modificar o DualAssetRunner (que é complexo), a abordagem mais
+simples e correta é:
+
+OPÇÃO A — Modificar DualAssetRunner:
+Adicionar flag 'monthly_reset_instances' que lista IDs das instâncias SM12.
+No _on_day_start(), quando o mês muda, recriar essas instâncias (nova instância
+da mesma classe com mesmos parâmetros), resetando warmup.
+
+OPÇÃO B — Rodar SM12 separadamente mês a mês (como a simulação original):
+Rodar SM1-SM11 no DualAssetRunner contínuo (14 instâncias).
+Rodar SM12 separadamente mês a mês (como sim_sm12_mensal.py).
+Somar os resultados.
+
+OPÇÃO C — Aceitar a diferença de 58 trades:
+O modo contínuo é mais realista para operação real.
+Os 58 trades extras são legítimos.
+O PF e equity devem ser iguais ou melhores.
+
+DECISÃO DO FERNANDO: Método 1 (idêntico ao papel) → OPÇÃO A ou B.
+
+IMPLEMENTAÇÃO ESCOLHIDA: OPÇÃO A (mais elegante)
+- Adicionar ao DualAssetRunner um mecanismo de reset mensal
+- No início de cada mês, para instâncias marcadas como 'monthly_reset':
+  1. Recriar a instância (nova classe com mesmos params)
+  2. Re-registrar no PM
+  3. Re-setar engine
+- Isso garante que o warmup é resetado como na simulação oficial
+
+MESES DO PERÍODO DE TESTE:
+('Mai/2024', '2024-05-01', '2024-05-31')
+('Ago/2024', '2024-08-01', '2024-08-31')
+('Out/2024', '2024-10-01', '2024-10-31')
+('Dez/2024', '2024-12-01', '2024-12-31')
+('Fev/2025', '2025-02-01', '2025-02-28')
+('Jul/2025', '2025-07-01', '2025-07-31')
+
+NOTA IMPORTANTE: A simulação mês a mês NÃO apenas reseta warmup.
+Ela também FILTRA o DataFrame para conter apenas dados daquele mês.
+Isso significa que os indicadores (ATR, EMA) são calculados APENAS com
+dados daquele mês, não com dados acumulados.
+
+No DualAssetRunner, o DataEngine carrega TODOS os 6 meses e calcula
+indicadores com dados acumulados. Isso é diferente da simulação mês a mês.
+
+PORTANTO: A abordagem correta é OPÇÃO B — rodar SM12 separadamente
+mês a mês e somar os resultados com o DualAssetRunner contínuo (SM1-SM11).
+
+IMPLEMENTAÇÃO FINAL:
+1. DualAssetRunner roda SM1-SM11 (14 instâncias) em modo contínuo → 483 trades
+2. Simulação mês a mês roda SM12 (7 instâncias) → 465 trades
+3. Soma: 483 + 465 = 948 trades (EXATO!)
+
+FACTORY DO CÉREBRO:
+- create_cerebro_instances() → retorna todas as 21 instâncias
+- create_cerebro_instances_sm1_sm11() → retorna apenas SM1-SM11 (14)
+- create_cerebro_instances_sm12() → retorna apenas SM12 (7)
+
+O DualAssetRunner usa create_cerebro_instances_sm1_sm11() para o backtest contínuo.
+A simulação mês a mês usa create_cerebro_instances_sm12() para o backtest mensal.
+O resultado final é a SOMA dos dois.

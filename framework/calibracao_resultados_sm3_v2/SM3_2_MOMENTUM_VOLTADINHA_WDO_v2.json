@@ -1,0 +1,168 @@
+{
+  "label": "Momentum Voltadinha WDO",
+  "fase1_top5": [
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 18,
+      "profit_factor": 0.9322537665265962,
+      "total_trades": 106,
+      "win_rate": 0.32075471698113206
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.3,
+      "time_stop": 18,
+      "profit_factor": 0.8955107605414352,
+      "total_trades": 108,
+      "win_rate": 0.3148148148148148
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 14,
+      "profit_factor": 0.8785026737967914,
+      "total_trades": 106,
+      "win_rate": 0.29245283018867924
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.5,
+      "time_stop": 18,
+      "profit_factor": 0.8665025563340275,
+      "total_trades": 110,
+      "win_rate": 0.3
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.3,
+      "time_stop": 14,
+      "profit_factor": 0.8267122598813235,
+      "total_trades": 108,
+      "win_rate": 0.2777777777777778
+    }
+  ],
+  "fase2_top10": [
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 18,
+      "mult_atr": 2.0,
+      "mult_range": 0.7,
+      "trail_trigger": 1.0,
+      "profit_factor": 0.8767243367935409,
+      "total_trades": 106,
+      "win_rate": 0.29245283018867924
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 18,
+      "mult_atr": 2.0,
+      "mult_range": 0.7,
+      "trail_trigger": 1.5,
+      "profit_factor": 0.8767243367935409,
+      "total_trades": 106,
+      "win_rate": 0.29245283018867924
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 18,
+      "mult_atr": 2.0,
+      "mult_range": 0.7,
+      "trail_trigger": 2.0,
+      "profit_factor": 0.8767243367935409,
+      "total_trades": 106,
+      "win_rate": 0.29245283018867924
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 14,
+      "mult_atr": 2.0,
+      "mult_range": 0.7,
+      "trail_trigger": 1.0,
+      "profit_factor": 0.8615784568597635,
+      "total_trades": 106,
+      "win_rate": 0.2830188679245283
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 14,
+      "mult_atr": 2.0,
+      "mult_range": 0.7,
+      "trail_trigger": 1.5,
+      "profit_factor": 0.8615784568597635,
+      "total_trades": 106,
+      "win_rate": 0.2830188679245283
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 14,
+      "mult_atr": 2.0,
+      "mult_range": 0.7,
+      "trail_trigger": 2.0,
+      "profit_factor": 0.8615784568597635,
+      "total_trades": 106,
+      "win_rate": 0.2830188679245283
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 14,
+      "mult_atr": 2.0,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 0.8542456959439743,
+      "total_trades": 106,
+      "win_rate": 0.2830188679245283
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 14,
+      "mult_atr": 2.0,
+      "mult_range": 0.3,
+      "trail_trigger": 1.5,
+      "profit_factor": 0.8542456959439743,
+      "total_trades": 106,
+      "win_rate": 0.2830188679245283
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 14,
+      "mult_atr": 2.0,
+      "mult_range": 0.3,
+      "trail_trigger": 2.0,
+      "profit_factor": 0.8542456959439743,
+      "total_trades": 106,
+      "win_rate": 0.2830188679245283
+    },
+    {
+      "limiar_assim": 2.0,
+      "voltadinha_pct": 0.2,
+      "time_stop": 18,
+      "mult_atr": 2.0,
+      "mult_range": 0.3,
+      "trail_trigger": 1.0,
+      "profit_factor": 0.8540674157303371,
+      "total_trades": 106,
+      "win_rate": 0.29245283018867924
+    }
+  ],
+  "melhor": {
+    "limiar_assim": 2.0,
+    "voltadinha_pct": 0.2,
+    "time_stop": 18,
+    "mult_atr": 2.0,
+    "mult_range": 0.7,
+    "trail_trigger": 1.0,
+    "profit_factor": 0.8767243367935409,
+    "total_trades": 106,
+    "win_rate": 0.29245283018867924
+  }
+}

@@ -1,0 +1,117 @@
+================================================================================
+ETAPA 6 — COMPARAÇÃO: INDIVIDUAL vs PORTFÓLIO INTEGRADO
+================================================================================
+
+Verificando se o PM está suprimindo trades de instâncias aprovadas.
+Cada instância é rodada SOZINHA (sem PM) e depois dentro do portfólio (com PM).
+
+--- FASE 1: Rodando cada instância INDIVIDUALMENTE (sem PM) ---
+  SM1_1_CLASSICA_TREND_WIN                 Trades=  35  PnL=R$  1,668.39  WR=17.1%  PF=2.40
+  SM1_2_CLASSICA_TREND_WDO                 Trades=  29  PnL=R$  6,144.09  WR=17.2%  PF=3.46
+  SM2_1_TDB_TREND_WIN                      Trades=  11  PnL=R$  1,474.17  WR=54.5%  PF=1.62
+  SM2_2_TDB_TREND_WDO                      Trades=  13  PnL=R$  1,954.67  WR=38.5%  PF=1.21
+  SM3_2_MOMENTUM_VOLTADINHA_WDO            Trades=  15  PnL=R$  3,890.00  WR=46.7%  PF=1.63
+  SM5_1_SEGUNDA_BARRA_WIN                  Trades=  38  PnL=R$ 13,955.48  WR=50.0%  PF=1.97
+  SM5_2_SEGUNDA_BARRA_WDO                  Trades=  29  PnL=R$  3,270.00  WR=48.3%  PF=1.20
+  SM6_1_PULLBACK_TREND_WIN                 Trades=  47  PnL=R$  4,335.00  WR=34.0%  PF=1.66
+  SM7_1_MOMENTUM_BREAKOUT_WIN              Trades=  30  PnL=R$  1,410.00  WR=40.0%  PF=1.41
+  SM8_1_RANGE_FADER_WDO                    Trades=  45  PnL=R$ 10,547.47  WR=35.6%  PF=1.82
+  SM9_1_BREAKOUT_MODE_WIN                  Trades=  28  PnL=R$  2,619.30  WR=67.9%  PF=1.69
+  SM9_2_BREAKOUT_MODE_WDO                  Trades=  30  PnL=R$  1,496.01  WR=43.3%  PF=1.20
+  SM10_1_MTR_WIN                           Trades=  48  PnL=R$  4,510.00  WR=35.4%  PF=1.64
+  SM11_1_WEDGE_WIN                         Trades=  71  PnL=R$ 10,165.00  WR=32.4%  PF=1.89
+  SM12_1_TFO_WIN                           Trades=  21  PnL=R$  4,435.00  WR=42.9%  PF=1.80
+  SM12_1_TFO_WDO                           Trades=  15  PnL=R$  4,640.00  WR=46.7%  PF=1.66
+  SM12_3_SC_WIN                            Trades=  24  PnL=R$  6,290.00  WR=41.7%  PF=2.55
+  SM12_3_SC_WDO                            Trades=  21  PnL=R$ 12,096.00  WR=52.4%  PF=2.60
+  SM12_6_RO_WIN                            Trades= 158  PnL=R$ 13,030.00  WR=31.6%  PF=1.41
+  SM12_2_MC_WIN                            Trades= 193  PnL=R$ 10,425.00  WR=34.7%  PF=1.32
+  SM12_4_DL_WDO                            Trades=  74  PnL=R$ 14,674.00  WR=29.7%  PF=1.55
+
+--- FASE 2: Rodando PORTFÓLIO INTEGRADO (com PM) ---
+
+
+================================================================================
+COMPARAÇÃO: TRADES INDIVIDUAIS vs PORTFÓLIO INTEGRADO
+================================================================================
+
+Instância                                 Indiv.  Portf.     Δ  %Suprim    PnL Ind    PnL Prt       ΔPnL
+---------------------------------------- ------- ------- ----- -------- ---------- ---------- ----------
+SM10_1_MTR_WIN                                48      37   -11    22.9%      4,510      1,325     -3,185 ⚠️
+SM11_1_WEDGE_WIN                              71      56   -15    21.1%     10,165      8,785     -1,380 ⚠️
+SM12_1_TFO_WDO                                15       4   -11    73.3%      4,640       -196     -4,836 ⚠️
+SM12_1_TFO_WIN                                21       4   -17    81.0%      4,435     -1,648     -6,082 ⚠️
+SM12_2_MC_WIN                                193     128   -65    33.7%     10,425      2,335     -8,090 ⚠️
+SM12_3_SC_WDO                                 21      18    -3    14.3%     12,096      6,680     -5,416
+SM12_3_SC_WIN                                 24      14   -10    41.7%      6,290      4,390     -1,900 ⚠️
+SM12_4_DL_WDO                                 74      66    -8    10.8%     14,674      7,666     -7,008
+SM12_6_RO_WIN                                158     131   -27    17.1%     13,030      7,018     -6,012
+SM1_1_CLASSICA_TREND_WIN                      35      33    -2     5.7%      1,668      1,701        +32
+SM1_2_CLASSICA_TREND_WDO                      29      27    -2     6.9%      6,144      6,542       +398
+SM2_1_TDB_TREND_WIN                           11       9    -2    18.2%      1,474      1,608       +133
+SM2_2_TDB_TREND_WDO                           13      13    +0     0.0%      1,955      1,955         +0
+SM3_2_MOMENTUM_VOLTADINHA_WDO                 15      14    -1     6.7%      3,890      5,014     +1,124
+SM5_1_SEGUNDA_BARRA_WIN                       38      35    -3     7.9%     13,955     14,591       +635
+SM5_2_SEGUNDA_BARRA_WDO                       29      27    -2     6.9%      3,270      3,531       +261
+SM6_1_PULLBACK_TREND_WIN                      47      38    -9    19.1%      4,335      2,880     -1,455
+SM7_1_MOMENTUM_BREAKOUT_WIN                   30      21    -9    30.0%      1,410      1,245       -165 ⚠️
+SM8_1_RANGE_FADER_WDO                         45      43    -2     4.4%     10,547      8,295     -2,252
+SM9_1_BREAKOUT_MODE_WIN                       28      23    -5    17.9%      2,619      2,756       +137
+SM9_2_BREAKOUT_MODE_WDO                       30      30    +0     0.0%      1,496      1,557        +61
+
+TOTAL                                        975     771  -204    20.9%
+
+
+================================================================================
+ANÁLISE
+================================================================================
+
+Total de trades individuais (sem PM): 975
+Total de trades no portfólio (com PM): 771
+Trades suprimidos pelo PM: 204 (20.9%)
+
+--- Instâncias com MAIOR supressão (>10% dos trades bloqueados) ---
+  SM12_1_TFO_WIN: 17 trades bloqueados (81.0%) | ΔPnL: R$ -6,082
+  SM12_1_TFO_WDO: 11 trades bloqueados (73.3%) | ΔPnL: R$ -4,836
+  SM12_3_SC_WIN: 10 trades bloqueados (41.7%) | ΔPnL: R$ -1,900
+  SM12_2_MC_WIN: 65 trades bloqueados (33.7%) | ΔPnL: R$ -8,090
+  SM7_1_MOMENTUM_BREAKOUT_WIN: 9 trades bloqueados (30.0%) | ΔPnL: R$ -165
+  SM10_1_MTR_WIN: 11 trades bloqueados (22.9%) | ΔPnL: R$ -3,185
+  SM11_1_WEDGE_WIN: 15 trades bloqueados (21.1%) | ΔPnL: R$ -1,380
+  SM6_1_PULLBACK_TREND_WIN: 9 trades bloqueados (19.1%) | ΔPnL: R$ -1,455
+  SM2_1_TDB_TREND_WIN: 2 trades bloqueados (18.2%) | ΔPnL: R$ +133
+  SM9_1_BREAKOUT_MODE_WIN: 5 trades bloqueados (17.9%) | ΔPnL: R$ +137
+  SM12_6_RO_WIN: 27 trades bloqueados (17.1%) | ΔPnL: R$ -6,012
+  SM12_3_SC_WDO: 3 trades bloqueados (14.3%) | ΔPnL: R$ -5,416
+  SM12_4_DL_WDO: 8 trades bloqueados (10.8%) | ΔPnL: R$ -7,008
+
+--- Instâncias SEM supressão (0% bloqueado) ---
+  SM2_2_TDB_TREND_WDO: 13 trades (100% executados)
+  SM9_2_BREAKOUT_MODE_WDO: 30 trades (100% executados)
+
+--- PnL Total ---
+  Soma individual (sem PM): R$ 133,029.58
+  Portfólio integrado (com PM): R$ 88,028.56
+  Diferença: R$ -45,001.02
+
+--- EXPLICAÇÃO ---
+O PM limita a 1 posição WIN + 1 posição WDO simultânea.
+Quando 2+ instâncias do mesmo ativo dão sinal na mesma barra,
+apenas 1 é aprovada (a de maior precedência). As demais são bloqueadas.
+Isso é ESPERADO e CORRETO — é a função do PM.
+A pergunta é: os trades bloqueados eram LUCRATIVOS ou PERDEDORES?
+
+  PnL perdido por supressão: R$ -47,782.00
+  PnL ganho por supressão (trades ruins evitados): R$ +2,780.98
+  Efeito líquido: R$ -45,001.02
+
+  ⚠️  O PM suprime R$ 45,001.02 em lucro líquido.
+  Isso é o CUSTO da gestão de risco (max 1 posição por ativo).
+  É aceitável se o drawdown for menor no portfólio integrado.
+
+
+✅ Resultados salvos em: /home/ubuntu/projeto_trading/etapa6_comparacao_individual_vs_portfolio.json
+
+================================================================================
+COMPARAÇÃO CONCLUÍDA
+================================================================================

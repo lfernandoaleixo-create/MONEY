@@ -1,0 +1,27 @@
+{
+  "estrategia": "SM3 — Momentum Voltadinha",
+  "ativo": "Mini Dólar (WDO)",
+  "lotes": 10,
+  "capital": 20000.0,
+  "parametros": {
+    "limiar_assimetria": 4.0,
+    "volatilidade_pct": 0.4,
+    "stop_financeiro": 10.0,
+    "mult_atr": 0.5,
+    "mult_range": 0.7,
+    "trailing_trigger_r": 0.8,
+    "time_stop_bars": 12,
+    "max_daily_trades": 2
+  },
+  "total_trades": 15,
+  "wins": 0,
+  "losses": 0,
+  "win_rate": 0.5,
+  "profit_factor": 2.48,
+  "pnl_reais": 5840.0,
+  "retorno_pct": 29.2,
+  "max_drawdown_reais": 1798.0,
+  "max_drawdown_pct": 9.0,
+  "saldo_final": 25840.0,
+  "gate_aprovada": false
+}

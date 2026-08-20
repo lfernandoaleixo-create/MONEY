@@ -1,0 +1,223 @@
+{
+  "resumo": {
+    "total_trades_individual": 975,
+    "total_trades_portfolio": 771,
+    "trades_suprimidos": 204,
+    "pct_suprimido_global": 20.923076923076923,
+    "pnl_soma_individual": 133029.57977702533,
+    "pnl_portfolio_integrado": 88028.55958395268,
+    "delta_pnl": -45001.02019307265
+  },
+  "por_instancia": [
+    {
+      "instance_id": "SM10_1_MTR_WIN",
+      "trades_individual": 48,
+      "trades_portfolio": 37,
+      "trades_suprimidos": 11,
+      "pct_suprimido": 22.916666666666664,
+      "pnl_individual": 4510.0,
+      "pnl_portfolio": 1325.0,
+      "delta_pnl": -3185.0
+    },
+    {
+      "instance_id": "SM11_1_WEDGE_WIN",
+      "trades_individual": 71,
+      "trades_portfolio": 56,
+      "trades_suprimidos": 15,
+      "pct_suprimido": 21.12676056338028,
+      "pnl_individual": 10165.0,
+      "pnl_portfolio": 8785.0,
+      "delta_pnl": -1380.0
+    },
+    {
+      "instance_id": "SM12_1_TFO_WDO",
+      "trades_individual": 15,
+      "trades_portfolio": 4,
+      "trades_suprimidos": 11,
+      "pct_suprimido": 73.33333333333333,
+      "pnl_individual": 4640.0,
+      "pnl_portfolio": -196.0,
+      "delta_pnl": -4836.0
+    },
+    {
+      "instance_id": "SM12_1_TFO_WIN",
+      "trades_individual": 21,
+      "trades_portfolio": 4,
+      "trades_suprimidos": 17,
+      "pct_suprimido": 80.95238095238095,
+      "pnl_individual": 4435.0,
+      "pnl_portfolio": -1647.5,
+      "delta_pnl": -6082.5
+    },
+    {
+      "instance_id": "SM12_2_MC_WIN",
+      "trades_individual": 193,
+      "trades_portfolio": 128,
+      "trades_suprimidos": 65,
+      "pct_suprimido": 33.67875647668394,
+      "pnl_individual": 10425.0,
+      "pnl_portfolio": 2335.0,
+      "delta_pnl": -8090.0
+    },
+    {
+      "instance_id": "SM12_3_SC_WDO",
+      "trades_individual": 21,
+      "trades_portfolio": 18,
+      "trades_suprimidos": 3,
+      "pct_suprimido": 14.285714285714285,
+      "pnl_individual": 12096.0,
+      "pnl_portfolio": 6680.0,
+      "delta_pnl": -5416.0
+    },
+    {
+      "instance_id": "SM12_3_SC_WIN",
+      "trades_individual": 24,
+      "trades_portfolio": 14,
+      "trades_suprimidos": 10,
+      "pct_suprimido": 41.66666666666667,
+      "pnl_individual": 6290.0,
+      "pnl_portfolio": 4390.0,
+      "delta_pnl": -1900.0
+    },
+    {
+      "instance_id": "SM12_4_DL_WDO",
+      "trades_individual": 74,
+      "trades_portfolio": 66,
+      "trades_suprimidos": 8,
+      "pct_suprimido": 10.81081081081081,
+      "pnl_individual": 14674.0,
+      "pnl_portfolio": 7666.0,
+      "delta_pnl": -7008.0
+    },
+    {
+      "instance_id": "SM12_6_RO_WIN",
+      "trades_individual": 158,
+      "trades_portfolio": 131,
+      "trades_suprimidos": 27,
+      "pct_suprimido": 17.088607594936708,
+      "pnl_individual": 13030.0,
+      "pnl_portfolio": 7017.5,
+      "delta_pnl": -6012.5
+    },
+    {
+      "instance_id": "SM1_1_CLASSICA_TREND_WIN",
+      "trades_individual": 35,
+      "trades_portfolio": 33,
+      "trades_suprimidos": 2,
+      "pct_suprimido": 5.714285714285714,
+      "pnl_individual": 1668.3905038705561,
+      "pnl_portfolio": 1700.654909749981,
+      "delta_pnl": 32.264405879424885
+    },
+    {
+      "instance_id": "SM1_2_CLASSICA_TREND_WDO",
+      "trades_individual": 29,
+      "trades_portfolio": 27,
+      "trades_suprimidos": 2,
+      "pct_suprimido": 6.896551724137931,
+      "pnl_individual": 6144.093508692462,
+      "pnl_portfolio": 6541.593508692462,
+      "delta_pnl": 397.5
+    },
+    {
+      "instance_id": "SM2_1_TDB_TREND_WIN",
+      "trades_individual": 11,
+      "trades_portfolio": 9,
+      "trades_suprimidos": 2,
+      "pct_suprimido": 18.181818181818183,
+      "pnl_individual": 1474.1689544992114,
+      "pnl_portfolio": 1607.5022878325544,
+      "delta_pnl": 133.33333333334303
+    },
+    {
+      "instance_id": "SM2_2_TDB_TREND_WDO",
+      "trades_individual": 13,
+      "trades_portfolio": 13,
+      "trades_suprimidos": 0,
+      "pct_suprimido": 0.0,
+      "pnl_individual": 1954.666666666606,
+      "pnl_portfolio": 1954.666666666606,
+      "delta_pnl": 0.0
+    },
+    {
+      "instance_id": "SM3_2_MOMENTUM_VOLTADINHA_WDO",
+      "trades_individual": 15,
+      "trades_portfolio": 14,
+      "trades_suprimidos": 1,
+      "pct_suprimido": 6.666666666666667,
+      "pnl_individual": 3890.0,
+      "pnl_portfolio": 5014.0,
+      "delta_pnl": 1124.0
+    },
+    {
+      "instance_id": "SM5_1_SEGUNDA_BARRA_WIN",
+      "trades_individual": 38,
+      "trades_portfolio": 35,
+      "trades_suprimidos": 3,
+      "pct_suprimido": 7.894736842105263,
+      "pnl_individual": 13955.482633628912,
+      "pnl_portfolio": 14590.815966962284,
+      "delta_pnl": 635.3333333333721
+    },
+    {
+      "instance_id": "SM5_2_SEGUNDA_BARRA_WDO",
+      "trades_individual": 29,
+      "trades_portfolio": 27,
+      "trades_suprimidos": 2,
+      "pct_suprimido": 6.896551724137931,
+      "pnl_individual": 3270.0035789921867,
+      "pnl_portfolio": 3530.5369123255427,
+      "delta_pnl": 260.53333333335604
+    },
+    {
+      "instance_id": "SM6_1_PULLBACK_TREND_WIN",
+      "trades_individual": 47,
+      "trades_portfolio": 38,
+      "trades_suprimidos": 9,
+      "pct_suprimido": 19.148936170212767,
+      "pnl_individual": 4335.0,
+      "pnl_portfolio": 2880.0,
+      "delta_pnl": -1455.0
+    },
+    {
+      "instance_id": "SM7_1_MOMENTUM_BREAKOUT_WIN",
+      "trades_individual": 30,
+      "trades_portfolio": 21,
+      "trades_suprimidos": 9,
+      "pct_suprimido": 30.0,
+      "pnl_individual": 1410.0,
+      "pnl_portfolio": 1245.0,
+      "delta_pnl": -165.0
+    },
+    {
+      "instance_id": "SM8_1_RANGE_FADER_WDO",
+      "trades_individual": 45,
+      "trades_portfolio": 43,
+      "trades_suprimidos": 2,
+      "pct_suprimido": 4.444444444444445,
+      "pnl_individual": 10547.467486604291,
+      "pnl_portfolio": 8295.467486604291,
+      "delta_pnl": -2252.0
+    },
+    {
+      "instance_id": "SM9_1_BREAKOUT_MODE_WIN",
+      "trades_individual": 28,
+      "trades_portfolio": 23,
+      "trades_suprimidos": 5,
+      "pct_suprimido": 17.857142857142858,
+      "pnl_individual": 2619.295875664102,
+      "pnl_portfolio": 2756.31127671196,
+      "delta_pnl": 137.01540104785818
+    },
+    {
+      "instance_id": "SM9_2_BREAKOUT_MODE_WDO",
+      "trades_individual": 30,
+      "trades_portfolio": 30,
+      "trades_suprimidos": 0,
+      "pct_suprimido": 0.0,
+      "pnl_individual": 1496.0105684070004,
+      "pnl_portfolio": 1557.0105684070004,
+      "delta_pnl": 61.0
+    }
+  ]
+}
